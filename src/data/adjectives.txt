@@ -1,0 +1,108 @@
+A1|big|duży|small|mały|An elephant is big, but a mouse is ___.|little;large
+A1|long|długi|short|krótki|My hair is long, but my brother's hair is ___.
+A1|tall|wysoki|short|niski|Dad is tall, but my little sister is ___.|small
+A1|hot|gorący|cold|zimny|The soup is hot, but the ice cream is ___.
+A1|new|nowy|old|stary (rzecz)|This is my new bike. That one is ___.
+A1|young|młody|old|stary (o osobie)|The baby is young, but Grandpa is ___.
+A1|good|dobry|bad|zły|One film was good. The other one was ___.
+A1|happy|szczęśliwy|sad|smutny|She isn't happy today. She is ___.|unhappy
+A1|fast|szybki|slow|wolny|A rabbit is fast, but a turtle is ___.|;quick
+A1|easy|łatwy|difficult|trudny|Exercise 1 is easy, but exercise 10 is ___.|hard;simple
+A1|clean|czysty|dirty|brudny|My shoes were clean. Now they are ___.
+A1|full|pełny|empty|pusty|Your glass is full, but my glass is ___.
+A1|open|otwarty|closed|zamknięty|The shop is open on Friday. On Sunday it is ___.|shut
+A1|light|jasny|dark|ciemny|My room is light, but the cellar is ___.|;bright
+A1|loud|głośny|quiet|cichy|The party is loud, but the library is ___.|silent;noisy
+A1|wet|mokry|dry|suchy|My coat is wet. Can I have a ___ one?
+A1|hungry|głodny|full|najedzony|I was hungry before lunch. Now I am ___.
+A1|soft|miękki|hard|twardy|The pillow is soft, but the floor is ___.
+A1|heavy|ciężki|light|lekki|The box of books is heavy. The box of feathers is ___.
+A1|strong|silny|weak|słaby|A bear is strong, but a baby bird is ___.
+A1|rich|bogaty|poor|biedny|The king was rich, but the farmer was ___.
+A1|beautiful|piękny|ugly|brzydki|The princess was beautiful, but the monster was ___.|;pretty
+A1|early|wczesny|late|późny|The first bus is early. The last bus is ___.
+A1|left|lewy|right|prawy|I write with my left hand. Tom writes with his ___ hand.
+A1|first|pierwszy|last|ostatni|A is the first letter. Z is the ___ letter.
+A1|high|wysoki (np. o górze)|low|niski (np. o murze)|The mountain is high, but the hill is ___.
+A1|right|poprawny|wrong|błędny|Answer A is right. Answer B is ___.|incorrect;correct
+A1|thin|cienki|thick|gruby (np. o książce)|One book is thin. The dictionary is ___.
+A1|cheap|tani|expensive|drogi|The pencil is cheap, but the computer is ___.
+A1|same|taki sam|different|inny|These two socks aren't the same. They are ___.
+A1|interesting|ciekawy|boring|nudny|The first story was interesting. The second one was ___.
+A1|black|czarny|white|biały|A panda is black and ___.
+A1|sweet|słodki|sour|kwaśny|Honey is sweet, but a lemon is ___.
+A1|near|bliski|far|daleki|The school is near, but the airport is ___.|distant;close
+A1|sick|chory|healthy|zdrowy|He was sick last week. Now he is ___ again.|well;ill
+A1|tired|zmęczony|rested|wypoczęty|I was tired in the evening. In the morning I was ___.
+A2|safe|bezpieczny|dangerous|niebezpieczny|Swimming here is safe. Over there it is ___.|unsafe
+A2|brave|odważny|cowardly|tchórzliwy|The knight was brave, but his servant was ___.|;courageous
+A2|polite|uprzejmy|rude|niegrzeczny|A polite guest says thank you. A ___ guest doesn't.|impolite
+A2|friendly|przyjazny|unfriendly|nieprzyjazny|The dog looks friendly, but the cat looks ___.
+A2|kind|życzliwy|unkind|nieżyczliwy|Be kind to people, even when they are ___.|;nice
+A2|lucky|mający szczęście|unlucky|pechowy|I won, so I was lucky. You lost, so you were ___.
+A2|usual|zwykły|unusual|niezwykły|This isn't the usual answer. It is very ___.
+A2|comfortable|wygodny|uncomfortable|niewygodny|The sofa is comfortable, but this chair is ___.
+A2|possible|możliwy|impossible|niemożliwy|One minute is possible. One second is ___.
+A2|patient|cierpliwy|impatient|niecierpliwy|She waited an hour and stayed patient. He was ___ after a minute.
+A2|careful|ostrożny|careless|nieostrożny|Careful drivers live longer than ___ ones.
+A2|useful|użyteczny|useless|bezużyteczny|A torch is useful at night. Without batteries it is ___.
+A2|modern|nowoczesny|traditional|tradycyjny|The kitchen is modern, but the living room is ___.|old-fashioned
+A2|wide|szeroki|narrow|wąski|The river is wide here, but near the bridge it is ___.
+A2|deep|głęboki|shallow|płytki|Don't swim in the deep part. Stay in the ___ part.
+A2|lazy|leniwy|hard-working|pracowity|My brother is lazy, but my sister is ___.|hardworking
+A2|noisy|hałaśliwy|peaceful|spokojny|The city is noisy, but the village is ___.|quiet;loud
+A2|crowded|zatłoczony|empty|pusty|At noon the beach was crowded. At six in the morning it was ___.
+A2|single|wolnego stanu|married|po ślubie|He was single last year. Now he is ___.
+A2|private|prywatny|public|publiczny|This is a private garden, but the park is ___.
+A2|true|prawdziwy|false|fałszywy|Three sentences are true and one is ___.|untrue
+A2|dead|martwy|alive|żywy|We thought the plant was dead, but it is still ___.
+A2|asleep|śpiący (śpi)|awake|przebudzony (nie śpi)|The baby is asleep, but the parents are ___.
+A2|awful|okropny|wonderful|cudowny|The weather was awful, but the food was ___.|great;terrible
+A2|generous|hojny|mean|skąpy|Generous people share. ___ people keep everything.
+A2|fresh|świeży|stale|czerstwy|Today's bread is fresh. Yesterday's bread is ___.
+A2|raw|surowy|cooked|ugotowany|Some people eat raw fish, but I prefer ___ fish.
+A2|smooth|gładki|rough|szorstki|The table is smooth, but the wall is ___.
+A2|straight|prosty|curly|kręcony|My hair is straight, but my mum's hair is ___.
+A2|sharp|ostry|blunt|tępy|I need a sharp knife. This one is ___.
+A2|tight|ciasny|loose|luźny|These trousers are too tight. I want ___ ones.
+A2|bright|jasny (o świetle)|dim|przyćmiony|The light in the office is bright, but the light in the hall is ___.
+A2|clever|bystry|stupid|głupi|It was a clever plan, not a ___ one.|silly;smart
+A2|funny|zabawny|serious|poważny|The first film was funny. The second one was very ___.
+A2|well-known|znany|unknown|nieznany|The singer is well-known, but the band is ___.|;famous
+A2|calm|spokojny|nervous|zdenerwowany|She was calm before the exam, but I was ___.
+B1|honest|uczciwy|dishonest|nieuczciwy|An honest seller tells you about the problem. A ___ one doesn't.
+B1|responsible|odpowiedzialny|irresponsible|nieodpowiedzialny|Leaving a fire alone in the forest is not responsible. It is ___.
+B1|mature|dojrzały|immature|niedojrzały|For his age he is quite mature, but some of his jokes are ___.
+B1|legal|legalny|illegal|nielegalny|Parking here is legal on Sunday. During the week it is ___.
+B1|regular|regularny|irregular|nieregularny|"Work" is a regular verb, but "go" is ___.
+B1|reliable|niezawodny|unreliable|zawodny|The old car was reliable. The new one is surprisingly ___.
+B1|fair|sprawiedliwy|unfair|niesprawiedliwy|The rules are fair for adults, but they are ___ for children.
+B1|necessary|konieczny|unnecessary|zbędny|Water is necessary. A third pair of sunglasses is ___.
+B1|satisfied|zadowolony|dissatisfied|niezadowolony|Most customers were satisfied. Only two were ___.|unsatisfied
+B1|obedient|posłuszny|disobedient|nieposłuszny|The older dog is obedient, but the puppy is ___.
+B1|selfish|samolubny|unselfish|bezinteresowny|I expected a selfish decision, but hers was completely ___.|selfless
+B1|modest|skromny|arrogant|arogancki|Good scientists are often modest. ___ ones stop learning.|boastful
+B1|optimistic|optymistyczny|pessimistic|pesymistyczny|Anna is optimistic about the project, but Piotr is ___.
+B1|confident|pewny siebie|insecure|niepewny siebie|He looks confident on stage, but at home he feels ___.|unconfident
+B1|flexible|elastyczny|rigid|sztywny|Our old timetable was flexible. The new one is ___.|inflexible
+B1|temporary|tymczasowy|permanent|stały|It started as a temporary job and became a ___ one.
+B1|ancient|starożytny|modern|współczesny|The museum has an ancient part and a ___ part.
+B1|artificial|sztuczny|natural|naturalny|I don't like artificial light. I prefer ___ light.
+B1|visible|widoczny|invisible|niewidoczny|The Moon is visible tonight, but the stars are ___.
+B1|accurate|dokładny|inaccurate|niedokładny|The first map was accurate. The second one was ___.
+B1|efficient|wydajny|inefficient|niewydajny|The new heating is efficient, but the windows make it ___.
+B1|major|poważny, główny|minor|drobny|We fixed the major problems. Only a few ___ ones are left.
+B1|maximum|maksymalny|minimum|minimalny|The maximum speed is 90. The ___ speed is 40.
+B1|previous|poprzedni|next|następny|The previous chapter was sad, but the ___ one is funny.|following
+B1|rare|rzadki|common|powszechny|Snow is rare in Rome, but it is ___ in Oslo.
+B1|complicated|skomplikowany|simple|prosty|The question sounds complicated, but the answer is ___.|easy;complex
+B1|guilty|winny|innocent|niewinny|The police thought he was guilty, but he was ___.
+B1|absent|nieobecny|present|obecny|Two pupils are absent today. The rest are ___.
+B1|voluntary|dobrowolny|compulsory|obowiązkowy|The trip is voluntary, but the maths test is ___.|obligatory;optional
+B1|urban|miejski|rural|wiejski|Urban schools are often bigger than ___ schools.
+B1|tiny|malutki|huge|ogromny|From a plane the houses look tiny, but the lake still looks ___.|enormous
+B1|stressful|stresujący|relaxing|odprężający|My week was stressful, so I need a ___ weekend.
+B1|sociable|towarzyski|shy|nieśmiały|Kuba is sociable, but his twin brother is very ___.|unsociable;outgoing
+B1|strict|surowy, wymagający|lenient|pobłażliwy|Our maths teacher is strict, but the art teacher is ___.
+B1|external|zewnętrzny|internal|wewnętrzny|The external walls are thick, but the ___ walls are thin.
+B1|familiar|znajomy|strange|obcy, dziwny|A familiar voice called my name in a ___ city.|unfamiliar

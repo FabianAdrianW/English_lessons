@@ -1,0 +1,499 @@
+@ present_simple | A1 | Zwierzęta | Max the farm dog
+Max {is|be} a dog. He {lives|live} on a small farm. Every morning he {wakes up|wake up} at six o'clock and {runs|run} to the kitchen. He {eats|eat} his breakfast and {drinks|drink} water.
+Then Max {goes|go} outside with Mr Brown. They {open|open} the gate and {count|count} the sheep. Max {likes|like} the sheep, but the sheep {don't like|not like} Max! In the evening he {sleeps|sleep} next to the fire. He {doesn't sleep|not sleep} in a bed, because he {loves|love} his old red blanket.
+# farm=farma; gate=brama; sheep=owca, owce; outside=na zewnątrz; fire=ogień, kominek; blanket=koc
++ Max lives on a farm.
+- Max wakes up at eight o'clock.
++ The sheep don't like Max.
+- Max sleeps in a bed.
+> Napisz 3–5 zdań o zwykłym dniu zwierzęcia, które znasz.
+
+@ present_simple | A2 | Praca | A night at the bakery
+Marta {works|work} in a small bakery in the centre of town. Her day {starts|start} when most people {go|go} to bed. She {leaves|leave} home at half past eleven and {walks|walk} through the empty streets.
+First she {turns on|turn on} the big oven. It {takes|take} an hour to get hot, so she {makes|make} the dough and {listens|listen} to the radio. She {doesn't use|not use} a machine for the rolls. She {says|say} that hands {know|know} more than machines.
+At five o'clock the first customers {arrive|arrive}. Taxi drivers usually {buy|buy} coffee and something sweet. Nurses from the hospital always {ask|ask} for warm bread. Marta {doesn't finish|not finish} work until seven. Then she {has|have} breakfast, {closes|close} the curtains and {falls|fall} asleep in two minutes.
+# bakery=piekarnia; oven=piec, piekarnik; dough=ciasto (surowe); roll=bułka; customer=klient; nurse=pielęgniarka; curtain=zasłona
+- Marta starts work in the morning.
++ She makes the rolls by hand.
++ Nurses ask for warm bread.
+- Marta finishes work at five o'clock.
+> Opisz dzień osoby, która pracuje w nocy (5–7 zdań).
+
+@ present_simple | B1 | Nauka | Why octopuses are so clever
+An octopus {has|have} three hearts, blue blood and eight arms, and each arm {seems|seem} to think for itself. Scientists {believe|believe} that about two thirds of its nerve cells {sit|sit} in the arms and not in the head. This {means|mean} that one arm can open a shell while the animal {looks|look} for danger somewhere else.
+Octopuses usually {live|live} alone and {don't stay|not stay} in one place for long. When a hungry fish {comes|come} near, an octopus {changes|change} its colour in less than a second. If that {doesn't work|not work}, it {shoots|shoot} out a dark cloud of ink and {swims|swim} away.
+People who {look after|look after} octopuses in aquariums often {tell|tell} funny stories about them. Some animals {open|open} jars from the inside. Others {recognise|recognise} their keepers and {spray|spray} water only at the person they {don't like|not like}. Sadly, most octopuses {don't live|not live} long. Many species {die|die} after one or two years.
+# nerve cell=komórka nerwowa; shell=muszla; ink=atrament; jar=słoik; keeper=opiekun; spray=pryskać; species=gatunek
++ An octopus has three hearts.
+- Most of its nerve cells are in the head.
++ It can change colour very quickly.
+- Octopuses usually live in big groups.
++ Many species live only one or two years.
+> Opisz zwierzę, które cię fascynuje: gdzie żyje, co je, co potrafi (8–10 zdań).
+
+@ present_continuous | A1 | Rodzina | A rainy Sunday
+It {is raining|rain} today. The family {is staying|stay} at home. Mum {is reading|read} a book on the sofa. Dad {is making|make} a pizza. He {is singing|sing}, too!
+Ola and Kuba {are building|build} a castle with blocks. The cat {is watching|watch} them. "What {are you doing|you / do}, Kitty?" asks Ola. The cat {isn't listening|not listen}. It {is looking|look} at the castle. Now it {is jumping|jump}! Oh no! The blocks {are falling|fall} down. Kuba {isn't crying|not cry}. He {is laughing|laugh}.
+# castle=zamek; block=klocek; jump=skakać; fall=spadać; cry=płakać; laugh=śmiać się
++ It is raining.
+- Mum is making a pizza.
++ The children are building a castle.
+- Kuba is crying.
+> Co robią teraz osoby w twoim domu? Napisz 3–5 zdań.
+
+@ present_continuous | A2 | Podróże | A postcard from the train
+Hi Zosia! I {am writing|write} to you from a night train. We {are travelling|travel} from Kraków to the sea, and everybody in our carriage {is sleeping|sleep} except me. My brother {is using|use} my jacket as a pillow, so I {am sitting|sit} here in a T-shirt.
+The train {is going|go} very slowly at the moment. Outside, the sun {is coming up|come up} and a farmer {is driving|drive} his tractor across a field. Two deer {are standing|stand} near the trees. They {aren't running|not run} away. I think they {are waiting|wait} for the train to pass.
+This week we {are staying|stay} with my aunt in Hel. She {is working|work} in a café this summer, so we {are planning|plan} to eat a lot of ice cream. What {are you doing|you / do} in Warsaw? Write back! Basia
+# carriage=wagon; pillow=poduszka; field=pole; deer=jeleń, sarna; pass=przejechać, minąć; aunt=ciocia
++ Basia is writing on a train.
+- Her brother is reading.
+- The deer are running away.
++ Basia's aunt is working in a café this summer.
+> Napisz pocztówkę z podróży: co się dzieje wokół ciebie w tej chwili?
+
+@ present_continuous | B1 | Miasto | The city that is changing its mind
+For fifty years our city built roads for cars. Now it {is changing|change} its mind. Workers {are taking|take} away two lanes of the main street and {are planting|plant} trees in their place. More people {are cycling|cycle} to work, and the transport company {is testing|test} longer trams.
+Not everyone {is celebrating|celebrate}. Some shop owners {are losing|lose} customers because nobody can park near their doors. "We {are trying|try} to survive," says Mr Lis, who sells furniture. "People {aren't carrying|not carry} sofas home on bicycles." The café next door {is having|have} the opposite experience. Its owner {is looking|look} for two new waiters because so many people {are walking|walk} past.
+The mayor {is asking|ask} everybody to be patient. Her team {is collecting|collect} opinions until the end of the month. Meanwhile, the air {is getting|get} cleaner and the birds {are coming|come} back. What {is happening|happen} in your town?
+# lane=pas ruchu; plant=sadzić; survive=przetrwać; owner=właściciel; mayor=burmistrz; patient=cierpliwy; meanwhile=tymczasem
++ Workers are planting trees on the main street.
+- Mr Lis is getting more customers.
++ The café owner is looking for new staff.
+- The mayor isn't interested in people's opinions.
+> Co się teraz zmienia w twojej okolicy? Napisz 8–10 zdań.
+
+@ ps_vs_pc | A1 | Szkoła | Today is different
+I {go|go} to school every day. I usually {wear|wear} a blue T-shirt. But today I {am wearing|wear|c} a pirate hat! We have a costume party. My teacher, Miss Green, always {drinks|drink} tea in the morning. Now she {is drinking|drink|c} orange juice, and she {is dancing|dance|c}!
+Tom usually {sits|sit} next to me. Today he {is sitting|sit|c} with the robots. Look! The robots {are eating|eat|c} cake. Robots {don't eat|not eat} cake! I {like|like} this day. I {want|want} a party every week.
+# wear=mieć na sobie; pirate=pirat; costume party=bal przebierańców; usually=zwykle; juice=sok; next to=obok
++ The child usually wears a blue T-shirt.
+- Miss Green is drinking tea now.
++ The robots are eating cake.
+- Tom is sitting next to the child today.
+> Co zwykle robisz w szkole, a co robisz inaczej dzisiaj? Napisz 3–5 zdań.
+
+@ ps_vs_pc | A2 | Sport | The goalkeeper's diary
+I {play|play} in goal for the Blue Foxes. We {train|train} on Tuesdays and Thursdays, and we usually {have|have} matches on Saturday. Today is Saturday, but I {am not playing|not play|c}. I {am sitting|sit|c} in the changing room and I {am looking|look|c} at my left hand. It {is getting|get|c} bigger and bigger.
+Our coach {knows|know} a lot about injuries. She {says|say} that the hand isn't broken. At the moment she {is calling|call|c} my parents. My friends {are telling|tell|c} jokes because they {want|want} to help.
+I normally {hate|hate} the bench, but this week I {am learning|learn|c} something new. From the bench I can see the whole pitch, and I {understand|understand} the game better. Look, the other goalkeeper {is standing|stand|c} too far from the goal! I {need|need} to remember that.
+# goalkeeper=bramkarz; changing room=szatnia; injury=kontuzja; coach=trener, trenerka; bench=ławka; pitch=boisko
++ The team usually plays on Saturdays.
+- The goalkeeper is playing today.
++ The coach is calling the goalkeeper's parents.
+- The goalkeeper isn't learning anything this week.
+> Opisz swój zwykły tydzień i to, co w tym tygodniu robisz inaczej.
+
+@ ps_vs_pc | B1 | Technologia | Who owns whom?
+My grandfather {owns|own} a phone with buttons. He {charges|charge} it on Sundays and {carries|carry} it only when he {leaves|leave} the house. I {am writing|write|c} this on a phone that {knows|know} where I sleep.
+This month I {am trying|try|c} an experiment. I {am keeping|keep|c} my phone in the kitchen at night, and I {am reading|read|c} paper books again. The first evenings were terrible. Normally I {don't notice|not notice} how often my hand {moves|move} towards the screen, but now I {am counting|count|c}.
+Two weeks later, things {are improving|improve|c}. I usually {need|need} an hour to fall asleep. These days I {am falling|fall|c} asleep in fifteen minutes. My friends {think|think} that I {am becoming|become|c} old-fashioned. My grandfather {disagrees|disagree}. He {says|say} that I {am finally learning|finally / learn|c} how to use a phone.
+# own=posiadać; charge=ładować; notice=zauważać; towards=w kierunku; improve=poprawiać się; old-fashioned=staroświecki
+- The grandfather charges his phone every night.
++ The writer is keeping the phone in the kitchen at night.
++ The writer is falling asleep faster these days.
+- The grandfather thinks the experiment is a bad idea.
+> Jak zwykle korzystasz z telefonu, a co próbujesz teraz zmienić? (8–10 zdań)
+
+@ past_simple | A1 | Wakacje | A day at the beach
+Yesterday we {went|go} to the beach. The sun {was|be} hot and the water {was|be} cold. I {played|play} with a ball and my sister {made|make} a big sandcastle. Dad {slept|sleep} under a green umbrella.
+At one o'clock we {ate|eat} sandwiches. Then a big bird {came|come}. It {took|take} Dad's sandwich! Dad {didn't see|not see} the bird, but we {saw|see} it. We {laughed|laugh} a lot. In the evening we {walked|walk} home. I {had|have} sand in my shoes and I {was|be} very happy.
+# beach=plaża; sandcastle=zamek z piasku; umbrella=parasol; sandwich=kanapka; bird=ptak; sand=piasek
+- They went to the mountains.
++ The sister made a sandcastle.
++ A bird took Dad's sandwich.
+- They went home by car.
+> Napisz 3–5 zdań o swoim najlepszym dniu wakacji.
+
+@ past_simple | A2 | Przygoda | The wrong suitcase
+Last summer Mr Nowak {flew|fly} to Lisbon for a conference. He {arrived|arrive} late, {took|take} a black suitcase from the belt and {caught|catch} a taxi to his hotel. In his room he {opened|open} the suitcase and {found|find} twelve rubber ducks.
+He {didn't know|not know} what to do. There {was|be} no name on the suitcase, but there {was|be} a small card with a phone number. He {called|call} it and a woman {answered|answer}. "{Did you take|you / take} my ducks?" she {asked|ask}. She {was|be} a magician, and she {had|have} a show for children that evening.
+Mr Nowak {brought|bring} the ducks to the theatre at six. The magician {gave|give} him his own suitcase and a free ticket. He {missed|miss} the conference dinner, but he {didn't mind|not mind}. He {laughed|laugh} more that night than in the whole year.
+# suitcase=walizka; belt=taśma (bagażowa); rubber duck=gumowa kaczka; magician=iluzjonistka; theatre=teatr; miss=przegapić; mind=mieć coś przeciwko
+- Mr Nowak went to Lisbon on holiday.
++ There were ducks in the suitcase.
++ The woman was a magician.
+- Mr Nowak went to the conference dinner.
+> Opisz pomyłkę, która skończyła się czymś dobrym (6–8 zdań).
+
+@ past_simple | B1 | Historia | Two Nobel Prizes
+Maria Skłodowska {was born|be born} in Warsaw in 1867. At that time Poland {didn't exist|not exist} on the map, and the university in Warsaw {didn't accept|not accept} women. Maria {joined|join} a secret school instead. Its classes {moved|move} from one flat to another so that the police {didn't find|not find} them.
+She {worked|work} as a private teacher for several years and {saved|save} money. In 1891 she {left|leave} for Paris, where she {studied|study} physics and mathematics. She {lived|live} in a cold room and often {forgot|forget} to eat.
+In 1898 Maria and her husband Pierre {discovered|discover} two new elements. They {called|call} the first one polonium, after her country. They {didn't patent|not patent} their method because they {wanted|want} other scientists to use it. Maria {won|win} the Nobel Prize in 1903 and again in 1911. During the First World War she {drove|drive} cars with X-ray machines to hospitals near the front and {taught|teach} other women to use them.
+# accept=przyjmować; secret=tajny; several=kilka; element=pierwiastek; husband=mąż; patent=opatentować; X-ray=rentgenowski
+- Maria studied at the university in Warsaw.
++ She worked as a private teacher before she went to Paris.
++ The name "polonium" comes from the name of a country.
+- Maria won only one Nobel Prize.
+> Opowiedz o życiu osoby, którą podziwiasz (8–10 zdań).
+
+@ past_continuous | A2 | Tajemnica | Who ate the cake?
+At four o'clock yesterday somebody ate Grandma's cake. Inspector Ania asked everyone the same question: "What {were you doing|you / do} at four?"
+"I {was watching|watch} football," said Grandpa. "I {wasn't thinking|not think} about cake." Mum and Aunt Ewa {were working|work} in the garden. They {were planting|plant} tomatoes and {were talking|talk} about the neighbours. Leo {was doing|do} his homework in his room, and his sister {was playing|play} the violin. Everybody could hear her.
+"And the dog?" asked Ania. "He {was sleeping|sleep} under the table," said Leo. Ania looked at the dog. There was some cream on his nose, and his tail {was moving|move} very fast. "No, Leo," said Ania. "At four o'clock he {wasn't sleeping|not sleep}. He {was eating|eat}!"
+# somebody=ktoś; plant=sadzić; neighbour=sąsiad; violin=skrzypce; cream=krem, śmietana; tail=ogon
++ Grandpa was watching football at four.
+- Mum was planting flowers.
++ Leo's sister was playing the violin.
+- The dog was really sleeping at four o'clock.
+> Co robiły różne osoby w twoim domu wczoraj o 18:00? Napisz 5–7 zdań.
+
+@ past_continuous | B1 | Przyroda | Ten minutes before the storm
+At ten to six the lake looked like glass. A few families {were swimming|swim} near the beach, and an old man {was selling|sell} ice cream from a bicycle. Two students {were trying|try} to put up a tent, although the wind {was getting|get} stronger. Nobody {was paying|pay} attention to the sky.
+Behind the hills something {was happening|happen}. The clouds {were turning|turn} green and purple, and the birds {were flying|fly} low over the water. My uncle, who grew up there, {wasn't enjoying|not enjoy} his coffee any more. He {was watching|watch} the birds.
+At five to six he {was running|run} along the beach. He {was waving|wave} both arms and {was calling|call} people out of the water. Some tourists {were laughing|laugh} at him. By six the rain {was hitting|hit} the lake like small stones, the tent {was floating|float} away, and the same tourists {were standing|stand} in my uncle's kitchen. They {were drinking|drink} his tea, and they {weren't laughing|not laugh} any more.
+# glass=szkło; tent=namiot; attention=uwaga; hill=wzgórze; wave=machać; float=unosić się na wodzie; stone=kamień
++ An old man was selling ice cream.
+- Everybody was looking at the sky.
++ The uncle was watching the birds.
+- The tourists were laughing in the uncle's kitchen.
+> Opisz scenę tuż przed ważnym wydarzeniem: co robili ludzie, co działo się w tle?
+
+@ past_s_vs_c | A2 | Dom | The night visitor
+I {was reading|read|c} in bed when I {heard|hear} a noise in the kitchen. My parents {were sleeping|sleep|c} and it {was raining|rain|c} outside. I {took|take} my torch and {got|get} out of bed.
+While I {was walking|walk|c} down the stairs, something {fell|fall} on the floor. I {opened|open} the door and {turned on|turn on} the light. A hedgehog {was sitting|sit|c} in the middle of the kitchen. It {was eating|eat|c} our cat's food, and the cat {was watching|watch|c} it from the top of the fridge!
+I {was laughing|laugh|c} loudly when Mum {came|come} in. She {put on|put on} her gloves and {carried|carry} the hedgehog to the garden. We {gave|give} it some water and {closed|close} the cat door.
+# noise=hałas; torch=latarka; stairs=schody; hedgehog=jeż; fridge=lodówka; gloves=rękawiczki
++ It was raining that night.
+- The cat was eating its food.
++ Mum carried the hedgehog to the garden.
+- The child was watching TV when the noise started.
+> Co robiłeś/aś, kiedy wydarzyło się coś niespodziewanego? Napisz 5–7 zdań.
+
+@ past_s_vs_c | B1 | Praca | The interview
+I {was going|go|c} to the most important interview of my life when the lift {stopped|stop}. Three of us {were standing|stand|c} inside: me, a tall man with a plant, and a woman who {was eating|eat|c} a banana. The lights {went|go} out.
+For a moment nobody {said|say} anything. Then the man {started|start} to breathe very fast. While the woman {was looking|look|c} for the alarm button, I {asked|ask} him about his plant. He {told|tell} me that its name was Gerald. We {talked|talk} about Gerald for twenty minutes, and slowly the man {calmed down|calm down}.
+When the doors finally {opened|open}, I {was sitting|sit|c} on the floor with a plant on my knees. I {ran|run} to the fourth floor and {apologised|apologise} for being late. The manager {wasn't listening|not listen|c}. She {was smiling|smile|c} at someone behind me. It was the woman with the banana. "This is the one," she {said|say}. "In the lift I {was watching|watch|c} her the whole time." I {got|get} the job.
+# interview=rozmowa kwalifikacyjna; lift=winda; breathe=oddychać; alarm button=przycisk alarmowy; calm down=uspokoić się; knee=kolano; apologise=przepraszać
+- The writer was alone in the lift.
++ The tall man was nervous when the lights went out.
++ The writer talked to the man about his plant.
+- The manager was angry because the writer was late.
+> Opisz sytuację, w której coś przerwało twoje plany (8–10 zdań).
+
+@ present_perfect | A2 | Podróże | Grandma's map
+My grandma {has travelled|travel} all her life. She {has visited|visit} thirty-one countries and she {has kept|keep} a ticket from each one. There is a big map on her wall. She {has put|put} a red pin in every place.
+She {has eaten|eat} soup for breakfast in Vietnam, and she {has slept|sleep} in a tent in the desert. She {has never learned|never / learn} to drive, but she {has ridden|ride} a camel twice. "{Have you ever been|you / ever / be} afraid?" I asked her. "Of course," she said. "But I {have never stayed|never / stay} at home because of it."
+I am ten and I {have been|be} to two countries. I {haven't flown|not fly} in a plane yet. But Grandma {has just bought|just / buy} two tickets to Iceland, and one of them is for me! I {have already packed|already / pack} my bag.
+# pin=pinezka; tent=namiot; desert=pustynia; camel=wielbłąd; afraid=przestraszony; twice=dwa razy; pack=pakować
+- Grandma can drive a car.
++ Grandma has slept in the desert.
++ The child hasn't flown in a plane yet.
+- Grandma has bought tickets to Vietnam.
+> Co już zrobiłeś/aś w życiu, a czego jeszcze nie? Napisz 5–7 zdań.
+
+@ present_perfect | B1 | Środowisko | The river has come back
+For most of the twentieth century our river was brown, and in summer it smelled. Old maps show swimming places, but my parents {have never swum|never / swim} there. Things {have changed|change}. The city {has closed|close} two factories and {has built|build} a modern treatment plant. Volunteers {have removed|remove} more than forty tonnes of rubbish from the banks since 2015.
+The results {have surprised|surprise} even the scientists. Otters {have returned|return}, and a pair of kingfishers {has lived|live} under the old bridge for three years. The water {has been|be} clean enough for swimming since last June, although most people {haven't tried|not try} it yet.
+Not every problem {has disappeared|disappear}. Plastic still arrives after heavy rain, and so far the city {hasn't solved|not solve} this. "We {have made|make} a good start," says Ewa Wolska, who {has led|lead} the project from the beginning. "The river {has given|give} us a second chance."
+# treatment plant=oczyszczalnia ścieków; rubbish=śmieci; bank=brzeg; otter=wydra; kingfisher=zimorodek; solve=rozwiązać
+- The writer's parents have often swum in the river.
++ Volunteers have removed a lot of rubbish.
++ Otters have come back to the river.
+- The city has solved every problem with the river.
+> Co zmieniło się w twojej okolicy w ostatnich latach? (8–10 zdań)
+
+@ past_perfect | B1 | Tajemnica | The letter in the wall
+When we bought the old house, nobody {had lived|live} there for twenty years. The last owner {had left|leave} all the furniture, and mice {had eaten|eat} half of the sofa. On the first day we started to paint the kitchen. Behind the cupboard we found a hole that somebody {had covered|cover} with newspaper.
+Inside there was a letter. A man called Jan {had written|write} it in 1956 to a woman called Helena. He explained that he {had found|find} work in another city and that he {had already bought|already / buy} two train tickets. He asked her to come with him. The envelope was still closed. Helena {had never opened|never / open} it.
+My mother asked the neighbours. An old lady next door {had known|know} them both. Helena {had waited|wait} for a letter all summer, she told us. She thought that Jan {had forgotten|forget} her. We asked why the letter was in the wall. The old lady looked at her hands. "Her father was angry," she said. "We all knew that he {had hidden|hide} something."
+# owner=właściciel; mice=myszy; cupboard=szafka; hole=dziura; envelope=koperta; neighbour=sąsiad; hide=ukrywać
++ The house had been empty for twenty years.
+- Helena had read Jan's letter.
++ Jan had bought two train tickets.
+- The old lady had never met Helena.
+> Opisz znalezisko z przeszłości: co wydarzyło się wcześniej? (8–10 zdań)
+
+@ past_perfect | B2 | Psychologia | The witness who was sure
+Before the trial began, Daniel {had spent|spend} eleven months in prison. A witness {had identified|identify} him from a photograph, and she {had been|be} completely certain. Nobody {had asked|ask} how long she {had actually seen|actually / see} the thief's face. The answer was less than four seconds.
+The psychologist who examined the case noticed something that the police {had missed|miss}. The witness {had met|meet} Daniel before: he {had served|serve} her coffee on the morning of the robbery. Her memory {had kept|keep} the face but {had lost|lose} the place where it belonged. By the time she looked at the photographs, her brain {had already joined|already / join} the two events into one convincing story.
+She {hadn't lied|not lie}. That was the difficult part to explain in court. After each interview the detectives {had praised|praise} her, and her confidence {had grown|grow} every time. When camera footage finally proved that Daniel {had been|be} on the other side of town, the witness wept. She said that she could still see him there.
+# trial=proces sądowy; witness=świadek; certain=pewny; robbery=napad; convincing=przekonujący; confidence=pewność siebie; footage=nagranie; wept=płakała
+- The witness had seen the thief's face for several minutes.
++ Daniel had served the witness coffee that morning.
+- The witness had lied to the police.
++ The detectives had made her more confident.
++ The footage showed that Daniel was innocent.
+> Czy wspomnieniom można ufać? Opisz sytuację, w której ktoś zapamiętał coś inaczej (10–12 zdań).
+
+@ future_simple | A1 | Marzenia | My yellow house
+One day I {will live|live} in a yellow house near a forest. I {will have|have} three dogs and a very slow turtle. My house {won't have|not have} stairs. It {will have|have} a slide!
+I {will be|be} a cook. I {will make|make} pancakes for all my friends. My brother {will be|be} an astronaut. He {will fly|fly} to the Moon and he {will send|send} me a photo. Mum and Dad {will visit|visit} me every Sunday. They {won't wash|not wash} the dishes. My robot {will do|do} it! {Will you come|you / come} to my house, too?
+# forest=las; turtle=żółw; stairs=schody; slide=zjeżdżalnia; cook=kucharz, kucharka; pancake=naleśnik; dishes=naczynia
++ The house will be near a forest.
+- The house will have stairs.
++ The brother will fly to the Moon.
+- Mum and Dad will wash the dishes.
+> Jaki będzie twój dom w przyszłości? Napisz 3–5 zdań.
+
+@ future_simple | A2 | Listy | A letter to myself
+Dear me, I am fourteen and I am writing this letter in a very noisy classroom. You {will read|read} it when you are an adult. I think your hair {will be|be} grey, sorry. You {will probably live|probably / live} in another country, because you love maps.
+I'm sure that people {won't drive|not drive} cars any more. Cars {will drive|drive} people. Doctors {will find|find} cures for many diseases, but they {won't find|not find} a cure for Monday mornings. Children {will still hate|still / hate} tests.
+I promise you three things. I {will learn|learn} to swim. I {will call|call} Grandma more often. And I {won't forget|not forget} Kasia's birthday again. {Will you remember|you / remember} this day? Maybe you {will laugh|laugh} at my handwriting. Please don't throw this letter away. I {will be|be} very angry!
+# noisy=hałaśliwy; adult=dorosły; cure=lekarstwo; disease=choroba; promise=obiecywać; handwriting=pismo odręczne; throw away=wyrzucić
++ The writer is fourteen.
+- The writer thinks that children will like tests.
++ The writer promises to learn to swim.
+- The writer remembered Kasia's last birthday.
+> Napisz list do siebie za 20 lat (6–8 zdań).
+
+@ future_simple | B1 | Praca | Will a robot take your job?
+Experts disagree about the future of work, but many of them expect one thing: machines {will take over|take over} tasks, not whole jobs. A nurse of the future {will probably spend|probably / spend} less time on forms, because software {will complete|complete} them. The software {won't hold|not hold} a patient's hand, though.
+Some changes {will come|come} quickly. Warehouses {will need|need} fewer people at night, and shops {will use|use} more automatic tills. Other jobs {will survive|survive} longer. A robot {won't repair|not repair} an old bathroom in a flat where every pipe is in the wrong place. Plumbers {will sleep|sleep} well.
+What about you? You {will probably change|probably / change} your profession at least once. You {won't learn|not learn} everything at school, so you {will study|study} as an adult, too. That {will be|be} tiring at times, but it {will give|give} you something that your grandparents didn't have: a second chance to choose. {Will it be|it / be} easy? Probably not.
+# task=zadanie; form=formularz; warehouse=magazyn; till=kasa; pipe=rura; plumber=hydraulik; profession=zawód
+- The text says that machines will take over all jobs.
++ Nurses will probably spend less time on forms.
+- Plumbers will lose their jobs first.
++ People will also study as adults.
+> Jak będzie wyglądał twój zawód (albo wymarzony zawód) za 20 lat? (8–10 zdań)
+
+@ going_to | A1 | Urodziny | Grandpa's birthday
+It is Friday. Tomorrow is Grandpa's birthday. We {are going to have|have} a party! Mum {is going to bake|bake} a chocolate cake. I {am going to put|put} seventy candles on it. Dad {is going to buy|buy} balloons.
+My sister {is going to play|play} the piano and I {am going to sing|sing}. The dog {isn't going to sing|not sing}, I hope! We {are going to give|give} Grandpa a new hat. He {is going to be|be} so happy. Shh! It {is going to be|be} a surprise!
+# birthday=urodziny; bake=piec; candle=świeczka; balloon=balon; hat=kapelusz; surprise=niespodzianka
++ Mum is going to bake a cake.
+- Dad is going to play the piano.
++ They are going to give Grandpa a hat.
+- Grandpa knows about the party.
+> Co zamierzasz zrobić w ten weekend? Napisz 3–5 zdań.
+
+@ going_to | A2 | Podróże | Three friends and a very old van
+Next Saturday Ola, Igor and Sam {are going to leave|leave} for Albania in a van that is older than they are. They {are going to drive|drive} through five countries, and they {aren't going to use|not use} motorways.
+Ola has a notebook with all the plans. She {is going to cook|cook} every evening, and the boys {are going to wash|wash} the dishes. Igor {is going to film|film} the trip. Sam {isn't going to drive|not drive}, because he hasn't got a licence. He {is going to read|read} the map. That worries everyone.
+"Where {are you going to sleep|you / sleep}?" asks Ola's mum. "We {are going to sleep|sleep} in the van," says Igor. "And if it breaks down, we {are going to push|push} it!" Look at those black clouds. It {is going to rain|rain}. The adventure {is going to start|start} earlier than they think.
+# van=furgonetka; motorway=autostrada; licence=prawo jazdy; worry=martwić; break down=zepsuć się; push=pchać; adventure=przygoda
+- The van is new.
++ Igor is going to film the trip.
+- Sam is going to drive the van.
++ They are going to sleep in the van.
+> Zaplanuj podróż z przyjaciółmi: kto co zamierza zrobić? (6–8 zdań)
+
+@ going_to | B1 | Społeczność | The empty shop
+The shop on the corner of our street has been empty for two years. Last month the council announced that it {is going to sell|sell} the building, and since then nobody has talked about anything else. One company {is going to offer|offer} a lot of money. It {is going to open|open} another supermarket there, and it {isn't going to keep|not keep} the old front.
+A group of neighbours has a different idea. They {are going to ask|ask} the council to rent the place to them. They {are going to turn|turn} it into a workshop where people can repair bikes, lamps and clothes. My father {is going to teach|teach} people how to sew. He {isn't going to take|not take} any money for it.
+The meeting is on Thursday, and it {is going to be|be} loud. "{Are they going to listen|they / listen} to us?" my father asks every evening. I honestly don't know. But over two hundred people have signed our letter, and the mayor needs votes in spring. I think that we {are going to win|win}.
+# council=rada miasta, urząd; announce=ogłosić; rent=wynajmować; workshop=warsztat; sew=szyć; sign=podpisać; vote=głos (w wyborach)
++ A company is going to open a supermarket there.
+- The company is going to keep the old front.
++ The writer's father is going to teach sewing.
+- The writer thinks that the neighbours are going to lose.
+> Co ty i twoi sąsiedzi moglibyście zmienić w okolicy? Opisz plan (8–10 zdań).
+
+@ can_could | A1 | Zwierzęta | What can animals do?
+A fish {can swim|swim}, but it {can't walk|not walk}. A bird {can fly|fly}. A penguin is a bird, but it {can't fly|not fly}. It {can swim|swim} very fast! A cheetah {can run|run} faster than a car in the city. An owl {can see|see} at night.
+My parrot {can talk|talk}. It {can say|say} "hello" and "cheese". {Can elephants jump|elephants / jump}? No! And what about me? I {can run|run}, I {can swim|swim} and I {can read|read} this story. {Can you help|you / help} my parrot? It {can't find|not find} the cheese.
+# penguin=pingwin; cheetah=gepard; owl=sowa; at night=w nocy; parrot=papuga; cheese=ser
+- A penguin can fly.
++ An owl can see at night.
++ The parrot can say "cheese".
+- Elephants can jump.
+> Co potrafisz, a czego nie potrafisz? Napisz 3–5 zdań.
+
+@ can_could | A2 | Rodzina | When Dad was six
+My dad {can fix|fix} a bike, he {can cook|cook} and he {can speak|speak} three languages. But when he was six, he {couldn't tie|not tie} his shoes. He {couldn't say|not say} the letter "r" and he {couldn't sleep|not sleep} without a light.
+He had other talents. He {could climb|climb} every tree in the village, and he {could whistle|whistle} louder than the postman. He {could eat|eat} eleven pancakes for lunch! Grandma still talks about it.
+Yesterday at the lake I was sad because my friends swim better than me. "I have a secret," said Dad. "When I was ten, I {couldn't swim|not swim}." Now he {can swim|swim} across the whole lake! "{Could you teach|you / teach} me?" I asked. "Of course," he said. "And you {can teach|teach} me how to use my new phone."
+# fix=naprawiać; tie=wiązać; climb=wspinać się; whistle=gwizdać; postman=listonosz; across=przez, na drugą stronę
++ Dad can speak three languages now.
+- When he was six, he could tie his shoes.
++ When he was six, he could climb trees.
+- Dad can't swim now.
+> Co umiałeś/aś jako małe dziecko, a czego nie? Co umiesz teraz? (5–7 zdań)
+
+@ can_could | B1 | Komunikacja | A café without words
+Most of the waiters in this café are deaf. They {can't hear|not hear} the music, but they {can feel|feel} it through the floor, and they {can read|read} a guest's face faster than anyone I know. There is a card on every table, so visitors {can learn|learn} the signs for "water", "thank you" and "delicious".
+The owner, Lena, used to work in an office where she {couldn't follow|not follow} the meetings. Her colleagues promised to write things down for her, but they often forgot. She {could do|do} the job perfectly well. She simply {couldn't join|not join} the conversation. "Here it's the other way round," she explains with her hands, while her brother translates. "You {can't talk|not talk} to us, so you have to try."
+I tried. At first I {couldn't remember|not remember} a single sign. "{Could I have|I / have} the recipe for this cake?" I wrote on a napkin at the end. Lena laughed and signed something very slowly, so that I {could understand|understand}: "No. But you {can come|come} back tomorrow."
+# deaf=niesłyszący; guest=gość; sign=znak (języka migowego); colleague=współpracownik; join=dołączyć; recipe=przepis; napkin=serwetka
++ The waiters can read people's faces very well.
+- Lena couldn't do her old job.
++ Lena's brother translates for her.
+- Lena gave the writer the recipe.
+> Opisz sytuację, w której nie mogłeś/aś się z kimś dogadać. Co pomogło? (8–10 zdań)
+
+@ must_have_to | A1 | Szkoła | The jungle school
+Welcome to the jungle school! Miss Lion is the teacher. Here are the rules. You {must be|must + be} quiet. You {must listen|must + listen} to Miss Lion. You {mustn't eat|must + not eat} your friends!
+The monkeys {have to wash|have to + wash} their hands. The crocodile {has to brush|have to + brush} his teeth. He {has to open|have to + open} his mouth, but the dentist is afraid! The fish {don't have to wear|not have to + wear} shoes. On Friday the animals {don't have to study|not have to + study}. They play football. But the elephant {mustn't sit|must + not sit} on the ball!
+# rule=zasada; quiet=cichy; monkey=małpa; brush=szczotkować; dentist=dentysta; wear=nosić
++ The animals must be quiet.
+- The crocodile doesn't have to brush his teeth.
++ On Friday the animals play football.
+- The elephant has to sit on the ball.
+> Napisz 3–5 zasad dla swojej klasy albo swojego pokoju.
+
+@ must_have_to | A2 | Praca | My first day at the pool
+Today is my first day as a lifeguard. My boss, Iza, gives me a red T-shirt and a long list. I {have to arrive|have to + arrive} thirty minutes before the pool opens. I {have to check|have to + check} the water and the first-aid box. I {must watch|must + watch} the swimmers all the time, and I {mustn't use|must + not use} my phone. That is the most important rule.
+The guests have rules, too. They {have to take|have to + take} a shower first. A child under seven {has to swim|have to + swim} with an adult. People {mustn't run|must + not run} near the water, and they {mustn't bring|must + not bring} glass bottles.
+"{Do I have to wear|I / have to + wear} this hat?" I ask. "No, you {don't have to wear|not have to + wear} it," says Iza. "But look at the sun." At twelve o'clock my nose is red. Iza {doesn't have to say|not have to + say} anything. I put the hat on.
+# lifeguard=ratownik; boss=szef, szefowa; first-aid box=apteczka; shower=prysznic; adult=dorosły; glass=szklany
++ The lifeguard mustn't use a phone at work.
+- Guests don't have to take a shower.
+- The lifeguard has to wear the hat.
++ At twelve o'clock the lifeguard puts the hat on.
+> Jakie zasady obowiązują w pracy lub miejscu, które znasz? (5–7 zdań)
+
+@ must_have_to | B1 | Kosmos | House rules, 400 kilometres up
+Astronauts on the International Space Station {have to follow|have to + follow} a very detailed timetable. They {have to exercise|have to + exercise} for about two hours every day, because muscles and bones become weak without gravity. They {don't have to carry|not have to + carry} heavy bags, which sounds nice, but the body pays for it.
+Eating is another problem. Crumbs can float into the equipment, so the crew {has to use|have to + use} tortillas instead of bread. Salt and pepper {have to be|have to + be} liquid for the same reason. If the alarm sounds, everybody {must react|must + react} at once. They {mustn't ignore|must + not ignore} it, even in the middle of the night.
+There is one small advantage. Astronauts {don't have to do|not have to + do} the laundry. There is no washing machine on board, so old clothes leave the station with the rubbish and burn up in the atmosphere. On the other hand, a new astronaut {has to learn|have to + learn} how to sleep in a bag on the wall. {Do you have to be|you / have to + be} a superhero to live like this? No, but you {have to be|have to + be} very tidy.
+# timetable=plan dnia; gravity=grawitacja; crumb=okruszek; equipment=sprzęt; crew=załoga; liquid=płynny; laundry=pranie; tidy=porządny
++ Astronauts have to exercise every day.
+- They have to use normal bread.
+- They have to wash their clothes on board.
++ They mustn't ignore the alarm.
+> Opisz zasady życia w niezwykłym miejscu (statek, baza polarna, latarnia). Co trzeba, czego nie wolno, czego nie trzeba?
+
+@ should | A2 | Zdrowie | Doctor Owl answers your letters
+"Dear Doctor Owl, I can't sleep. I play computer games in bed until midnight. What {should I do|I / do}? Tired Tiger"
+Dear Tiger, you {shouldn't play|not play} games in bed. You {should turn off|turn off} the screen an hour before you go to sleep. You {should read|read} a book. Your room {should be|be} dark and cool. And you {shouldn't drink|not drink} cola in the evening!
+"Dear Doctor Owl, my best friend doesn't talk to me. I told everyone his secret. Sorry Squirrel"
+Dear Squirrel, friends {shouldn't tell|not tell} secrets. You {should say|say} sorry, and you {should do|do} it today. You {shouldn't send|not send} a message. You {should talk|talk} to him face to face. {Should you bring|you / bring} him some nuts? Yes, that is always a good idea.
+# owl=sowa; midnight=północ; screen=ekran; cool=chłodny; secret=sekret; squirrel=wiewiórka; nut=orzech
+- Tiger should play games in bed.
++ Tiger's room should be dark.
+- Squirrel should send a message.
++ Squirrel should say sorry today.
+> Przyjaciel ma problem ze snem albo z nauką. Napisz mu list z radami (5–7 zdań).
+
+@ should | B1 | Zakupy | The three-day rule
+A friend of mine has a rule for shopping. If she wants something expensive, she waits three days. "You {should give|give} your brain time to get bored," she says. Most of the time it does.
+Shops know this, and they don't want you to wait. That's why you {should be|be} careful when you see a clock that counts down or a message like "only two left". You {shouldn't make|not make} a decision while someone is hurrying you. You {should also check|also / check} the old price, because some sales are not real sales.
+What {should you do|you / do} if you have already bought too much? First, you {shouldn't feel|not feel} stupid. It happens to everyone. You {should find out|find out} how long you have to return the thing, and you {should keep|keep} the receipt. Parents {should talk|talk} about this with their children, too. Children {shouldn't learn|not learn} about money only from adverts.
+# brain=mózg; careful=ostrożny; decision=decyzja; hurry=popędzać; sale=wyprzedaż; return=zwrócić; receipt=paragon; advert=reklama
++ The writer's friend waits before she buys expensive things.
+- You should decide quickly when only two things are left.
++ You should keep the receipt.
+- Children should learn about money only from adverts.
+> Jakie rady dałbyś/dałabyś komuś, kto wydaje za dużo? (8–10 zdań)
+
+@ have_got | A1 | Opis | My funny monster
+I {have got|mieć} a monster under my bed. His name is Bob. He {has got|mieć} green hair and three eyes. He {has got|mieć} a big mouth, but he {hasn't got|nie mieć} teeth. He {has got|mieć} four arms and two left feet.
+Bob {has got|mieć} a sister. She {has got|mieć} pink hair and she {hasn't got|nie mieć} a nose. They {have got|mieć} a small car, but they {haven't got|nie mieć} a garage. The car is under my bed, too! {Have you got|you / mieć} a monster?
+# monster=potwór; hair=włosy; mouth=usta; teeth=zęby; feet=stopy; garage=garaż
++ Bob has got three eyes.
+- Bob has got big teeth.
++ Bob's sister has got pink hair.
+- The monsters have got a garage.
+> Wymyśl potwora i opisz go w 3–5 zdaniach (I have got… / He has got…).
+
+@ have_got | A2 | Dom | The smallest flat in town
+Julia and Marek {have got|mieć} a new flat. It is on the fifth floor and it is very, very small. It {hasn't got|nie mieć} a bedroom, but it {has got|mieć} a bed that comes out of the wall. The kitchen {has got|mieć} one cupboard, and the bathroom {hasn't got|nie mieć} a door yet.
+"We {haven't got|nie mieć} much space, but we {have got|mieć} a balcony," says Julia. From the balcony you can see the whole city. Marek {has got|mieć} an idea for every problem. The table {has got|mieć} wheels, the chairs hang on the wall, and the cat {has got|mieć} its own shelf above the window.
+Their friends are surprised. "{Have you got|you / mieć} room for guests?" they ask. "We {have got|mieć} two cups," says Marek, "so you can come one at a time."
+# flat=mieszkanie; cupboard=szafka; space=przestrzeń; wheel=kółko; shelf=półka; guest=gość; cup=filiżanka, kubek
+- The flat has got a bedroom.
++ The flat has got a balcony.
++ The table has got wheels.
+- Julia and Marek have got ten cups.
+> Opisz swoje mieszkanie lub pokój: co ma, a czego nie ma? (5–7 zdań)
+
+@ would_like_to | A1 | Jedzenie | At the animal café
+"Good morning! What {would you like to eat|you / eat}?" asks the waiter. He is a penguin. "I {would like to have|have} a carrot cake," says the rabbit. "And my children {would like to drink|drink} apple juice."
+The bear is very hungry. "I {would like to eat|eat} ten pancakes with honey, please. And I {would like to sit|sit} near the window." The mouse is small and shy. "{Would you like to try|you / try} our cheese soup?" asks the penguin. "Yes, please!" says the mouse.
+The cat comes in. "I {would like to meet|meet} the mouse," she says. "Sorry," says the penguin. "The mouse {wouldn't like to meet|not meet} you!"
+# waiter=kelner; carrot=marchewka; rabbit=królik; honey=miód; shy=nieśmiały; soup=zupa
++ The waiter is a penguin.
+- The rabbit would like to have cheese soup.
++ The bear would like to sit near the window.
+- The mouse would like to meet the cat.
+> Jesteś w kawiarni. Napisz 3–5 zdań: co chciałbyś/chciałabyś zjeść i zrobić?
+
+@ would_like_to | A2 | Marzenia | Ten things before thirty
+Our teacher gave us a strange task: "Write down ten things that you {would like to do|do} before you are thirty." At first I wrote only one: I {would like to see|see} the northern lights. Then the ideas came quickly.
+I {would like to learn|learn} to play the drums, although my neighbours {wouldn't like to hear|not hear} that. I {would like to work|work} in another country for a year. My friend Nina {would like to open|open} a bookshop with a cat in it. Filip {would like to become|become} a pilot, but he {wouldn't like to live|not live} in hotels.
+Our teacher read the lists and smiled. "And you?" asked Nina. "What {would you like to do|you / do}?" The teacher looked out of the window. "I'm thirty-four," he said. "But I {would like to finish|finish} my list."
+# task=zadanie; northern lights=zorza polarna; drums=perkusja; neighbour=sąsiad; bookshop=księgarnia; become=zostać (kimś)
++ The writer would like to see the northern lights.
+- The neighbours would like to hear the drums.
++ Nina would like to open a bookshop.
+- The teacher has finished his list.
+> Co chciałbyś/chciałabyś zrobić w ciągu najbliższych 10 lat? (6–8 zdań)
+
+@ conditionals | A2 | Przyroda | One small pot
+Mr Kowal gives every child in the class a small pot. "Listen," he says. "If you {water|water} a plant, it {grows|grow}. If you {forget|forget} about it, it {dies|die}. It's very simple."
+Ola takes the pot home. "If I {put|put} it on the balcony, it {will get|get|c} a lot of sun," she thinks. "But if the night {is|be} cold, the plant {won't survive|not survive|c}." So she puts it in the kitchen. Her little brother is interested, too. "If you {touch|touch} it, I {will be|be|c} very angry!" says Ola.
+After two weeks there is a small green leaf. "If it {gets|get} bigger, we {will need|need|c} a new pot," says Mum. "And if we {have|have} tomatoes in August, I {will make|make|c} soup."
+# pot=doniczka; water=podlewać; plant=roślina; survive=przeżyć; touch=dotykać; leaf=liść
++ If you forget about a plant, it dies.
+- Ola puts the pot on the balcony.
++ If the plant gets bigger, they will need a new pot.
+- Mum will make tomato soup in winter.
+> Napisz 5–7 zdań z „if” o tym, co zrobisz w weekend, zależnie od pogody.
+
+@ conditionals | B1 | Ekologia | Bees on the roof
+If you {climb|climb} to the roof of our school, you {find|find} something unexpected: six beehives. Bees are calm animals. If you {move|move} slowly, they {ignore|ignore} you. If you {wave|wave} your arms, they {get|get} nervous.
+The club started because of apples. If bees {don't visit|not visit} an apple tree, it {produces|produce} very little fruit, and the gardens near the school had almost none. Now the pupils are getting ready for winter. "If we {take|take} too much honey, the bees {won't have|not have|c} enough food," explains Tymek, who is fifteen. "And if this winter {is|be} very long, we {will give|give|c} them sugar."
+Next year the school is going to repair the roof, so the bees need a new home. The club has a plan. "If the headteacher {agrees|agree}, we {will move|move|c} them to the library roof," says Tymek. "If she {doesn't agree|not agree}, we {will invite|invite|c} her for breakfast." He puts a jar of honey on the table.
+# roof=dach; beehive=ul; calm=spokojny; pupil=uczeń; honey=miód; headteacher=dyrektorka, dyrektor; jar=słoik
++ If you move slowly, the bees ignore you.
+- Apple trees produce more fruit if bees don't visit them.
++ If the winter is very long, the pupils will give the bees sugar.
+- If the headteacher agrees, the bees will stay on the school roof.
+> Co się stanie, jeśli nic nie zrobimy z wybranym problemem w okolicy? A jeśli coś zrobimy? (8–10 zdań)
+
+@ passive | A2 | Jedzenie | How is chocolate made?
+Chocolate {is made|make} from cocoa beans. The beans {are grown|grow} in hot countries, for example in Ghana and Ecuador. The fruit {is picked|pick} by hand and {is opened|open} with a big knife. Then the beans {are dried|dry} in the sun and {are sent|send} to factories by ship.
+In the factory the beans {are roasted|roast} and {are mixed|mix} with sugar and milk. The warm chocolate {is poured|pour} into forms. At the end every bar {is wrapped|wrap} in paper.
+The first cocoa drinks in America {weren't mixed|not mix} with sugar. They {were made|make} with water and chilli! The first modern chocolate bar {was sold|sell} in England in 1847. How many bars {are eaten|eat} in your house every week?
+# cocoa bean=ziarno kakaowca; knife=nóż; dry=suszyć; roast=prażyć; pour=wlewać; wrap=zawijać; bar=tabliczka
++ Cocoa beans are grown in hot countries.
+- The fruit is picked by robots.
+- The first cocoa drinks were made with sugar.
++ The first modern chocolate bar was sold in England.
+> Opisz, jak robi się twoją ulubioną potrawę lub rzecz (5–7 zdań w stronie biernej).
+
+@ passive | B1 | Historia | The empty wall
+On 21 August 1911 the Mona Lisa {was stolen|steal} from the Louvre in Paris. The empty place on the wall {wasn't reported|not report} until the next day, because the guards thought that the painting was with a photographer. The museum {was closed|close} for a week, and many people {were questioned|question}. Even the young Pablo Picasso {was interviewed|interview} by the police.
+For two years nothing {was found|find}. Strangely, crowds of visitors came to look at the empty wall. Postcards {were printed|print} and songs {were written|write} about the missing smile.
+The painting {was discovered|discover} in Florence in December 1913. The thief, Vincenzo Peruggia, had worked at the museum. He {was arrested|arrest} when he tried to sell the picture, and he {was sent|send} to prison for a few months. Today the Mona Lisa {is protected|protect} by special glass, and it {is seen|see} by millions of people every year.
+# guard=strażnik; question=przesłuchiwać; crowd=tłum; missing=zaginiony; thief=złodziej; prison=więzienie; glass=szkło
+- The guards noticed the theft at once and called the police.
++ Picasso was interviewed by the police.
++ People came to see the empty wall.
+- The painting was discovered in Paris.
+> Opisz znane wydarzenie historyczne, używając strony biernej (8–10 zdań).
+
+@ passive | B2 | Język i media | Mistakes were made
+"Mistakes {were made|make}." The sentence is short, polite and almost empty. Something went wrong, it admits, but whose fault was it? The passive {is taught|teach} in schools as a piece of grammar, yet every day it {is used|use} as a place to hide.
+Compare two headlines. "Company loses customers' files" points a finger. "Customers' files {were lost|lose}" points at the floor. Both {are considered|consider} correct, and both may be true, but readers {are guided|guide} towards different feelings. In some experiments, people blamed a person less when an accident {was described|describe} without naming anyone.
+It would be unfair to blame the structure itself. In a laboratory report, "the samples {were heated|heat} for an hour" is better than "I heated the samples", since nobody cares who stood next to the machine. And sometimes the author is simply unknown: the song {was written|write} centuries ago, the window {was broken|break} at night. So the passive deserves attention rather than fear. The next time you {are told|tell} that a decision {was taken|take}, ask one small question: by whom?
+# admit=przyznawać; fault=wina; headline=nagłówek; blame=obwiniać; sample=próbka; century=wiek, stulecie; deserve=zasługiwać; whom=kogo, kim
++ The passive can hide who is responsible.
+- The writer thinks that the passive is always wrong.
++ The passive is useful in laboratory reports.
+- Both headlines create the same feeling.
+> Znajdź lub wymyśl trzy nagłówki w stronie biernej i napisz, co ukrywają (10–12 zdań).
+
+@ mix | A1 | Zwierzęta | The lost kitten
+Lena {lives|live} near a park. Today she {is walking|walk} there with her dad. "Look, Dad! A kitten {is sitting|sit} under the tree!" The kitten is grey and it {has got|mieć (have got)} a white nose.
+"{Can we take|we / can + take} it home?" asks Lena. "We {must ask|must + ask} first," says Dad. A boy {is running|run} to them. "That's Pixel! He {ran|run} away yesterday. I {was|be} so sad!" The boy smiles at Lena. "{Would you like to hold|you / would like + hold} him?" he asks.
+Now Lena and the boy are friends. Tomorrow they {are going to play|going to + play} in the park. And Pixel? He {will sleep|will + sleep}!
+# near=blisko; kitten=kotek; under=pod; run away=uciec; hold=trzymać; tomorrow=jutro
++ The kitten is sitting under a tree.
+- The kitten has got a black nose.
++ The kitten ran away yesterday.
+- Lena is going to play in the park today.
+> Napisz 4–6 zdań o swoim zwierzaku lub zwierzaku kolegi: jaki jest, co robi teraz, co zrobił wczoraj.
+
+@ mix | A2 | Przygoda | A message in a bottle
+I {was walking|walk} along the beach in Łeba when I {saw|see} a green bottle. There {was|be} a piece of paper inside. I {couldn't open|can + not open} the bottle, so I {asked|ask} my uncle for help. He {has got|mieć (have got)} strong hands and he {loves|love} mysteries.
+The letter {was written|write (passive)} in 2009. The writer, Elsa, was nine years old then. "If you {find|find} this, please write to me," it said. I {have never received|never / receive} a letter from another country, so I was very excited. "You {should answer|should + answer} her," said my uncle.
+I {wrote|write} to the old address. Two weeks later a postcard {came|come}. Elsa {works|work} on a ship now! At the moment she {is sailing|sail} to Gdańsk. We {are going to meet|going to + meet} her on Sunday. I think she {will laugh|will + laugh} when she sees the bottle.
+# bottle=butelka; mystery=tajemnica; receive=otrzymać; excited=podekscytowany; address=adres; ship=statek; sail=płynąć
++ The writer found the bottle on a beach.
+- The writer opened the bottle without help.
++ Elsa was nine when she wrote the letter.
+- Elsa works in a school now.
+> Napisz krótką historię o niezwykłym znalezisku (7–9 zdań, co najmniej trzy różne czasy).
+
+@ mix | B1 | Kultura | The last cinema on Long Street
+The Aurora cinema {was opened|open (passive)} in 1951, and my great-grandmother {sold|sell} the first tickets. By the time I was born, most people {had stopped|stop} coming. The roof {was|be} broken, and the owner {was thinking|think} about closing the place.
+Since then a lot {has changed|change}. Last year, while an electrician {was repairing|repair} the old projector, a group of volunteers {cleaned|clean} the whole hall. Now films {are shown|show (passive)} there every Friday. You {don't have to pay|not have to + pay} much, but you {have to bring|have to + bring} your own cushion.
+Tonight a pianist {is going to play|going to + play} live music to a silent film. I {have already bought|already / buy} our tickets. My great-grandmother is ninety-four now. If she {feels|feel} well enough, she {will sit|will + sit} in the first row. She {would like to see|would like + see} the projector again. "You {shouldn't cry|should + not cry}," I told her this morning. "I never {cry|cry} in the cinema," she {said|say}. "Only after the film."
+# great-grandmother=prababcia; owner=właściciel; volunteer=wolontariusz; cushion=poduszka; silent film=film niemy; row=rząd
++ The great-grandmother sold tickets in 1951.
+- The cinema is closed now.
++ You have to bring your own cushion.
+- The writer hasn't bought the tickets yet.
+> Opisz miejsce, które się zmieniło: jakie było, co się wydarzyło, jakie jest i jakie będzie (10–12 zdań).
