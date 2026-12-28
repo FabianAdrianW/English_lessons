@@ -3,7 +3,7 @@ import { ArrowLeftRight, BookOpen, FileText, ListChecks, Zap } from "lucide-reac
 import readingsRaw from "./data/readings.txt?raw";
 import adjectivesRaw from "./data/adjectives.txt?raw";
 import { parseAdjectives, parseReadings } from "./lib/content.js";
-import { useCustomReadings, useStats } from "./lib/store.js";
+import { readLocal, useCustomReadings, useStats, writeLocal } from "./lib/store.js";
 import { stopSpeech } from "./lib/speech.js";
 import Worksheet from "./components/Worksheet.jsx";
 import Verbs from "./components/Verbs.jsx";
@@ -12,6 +12,8 @@ import { ReadingList, ReadingView } from "./components/Readings.jsx";
 
 const READINGS = parseReadings(readingsRaw);
 const ADJECTIVES = parseAdjectives(adjectivesRaw);
+
+const FILTER_KEY = "engmaster_reading_filter_v1";
 
 const TABS = [
   ["zestawy", "Zestawy", ListChecks],
@@ -42,7 +44,8 @@ export default function App() {
   const hash = useHash();
   const { stats, updateStats, cloud } = useStats();
   const { custom, addReading, removeReading } = useCustomReadings();
-  const [filter, setFilter] = useState({ level: "all", structure: "all" });
+  const [filter, setFilter] = useState(() => ({ level: readLocal(FILTER_KEY)?.level ?? "all", structure: "all" }));
+  useEffect(() => writeLocal(FILTER_KEY, { level: filter.level }), [filter.level]); // wybrany poziom zostaje na następny raz
   const readings = useMemo(() => [...custom, ...READINGS], [custom]);
   const reading = hash.startsWith("r-") ? readings.find(r => r.id === hash.slice(2)) : null;
   const view = hash.startsWith("r-") ? "czytanki" : TABS.some(([id]) => id === hash) ? hash : "zestawy";

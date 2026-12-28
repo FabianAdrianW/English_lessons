@@ -18,6 +18,31 @@ export function parseText(text) {
 
 export const plainText = text => parseText(text).map(p => (typeof p === "string" ? p : p.form)).join("");
 
+export const wordCount = r => r.paragraphs.map(plainText).join(" ").split(/\s+/).length;
+
+// Dzieli akapit tak, żeby słówka ze słowniczka można było dotknąć. Łapie też proste odmiany (cat -> cats, bake -> baking).
+export function splitByGlossary(text, glossary) {
+  const entries = glossary.map(([en, pl]) => {
+    const [, head, extra] = en.toLowerCase().match(/^([^(]+?)\s*(?:\((.+)\))?$/) ?? [null, en.toLowerCase()];
+    const safe = x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    // odmienia się jedno słowo: "calm down" -> "calmed down", "alarm button" -> "alarm buttons"
+    const inflect = w => {
+      const double = /[bdgklmnprt]$/.test(w) ? `${safe(w)}${w.at(-1)}(?:ed|ing)` : null;
+      const plain = `${safe(w).replace(/e$/, "e?").replace(/y$/, "(?:y|i)")}(?:s|es|d|ed|ing)?`;
+      return double ? `(?:${double}|${plain})` : plain;
+    };
+    const words = head.split(" ");
+    const forms = [inflect(words[0]) + words.slice(1).map(w => ` ${safe(w)}`).join(""), words.slice(0, -1).map(w => `${safe(w)} `).join("") + inflect(words.at(-1))];
+    if (extra) forms.push(safe(extra));
+    const src = forms.join("|");
+    return { pl, re: new RegExp(`^(?:${src})$`, "i"), src };
+  });
+  if (!entries.length) return [text];
+  entries.sort((a, b) => b.src.length - a.src.length);
+  const all = new RegExp(`\\b(${entries.map(e => e.src).join("|")})\\b`, "gi");
+  return text.split(all).map((part, i) => (i % 2 ? { word: part, pl: entries.find(e => e.re.test(part))?.pl ?? "" } : part));
+}
+
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export function parseReadings(raw) {

@@ -266,7 +266,7 @@ export default function Verbs({ stats, updateStats }) {
 
                 <button
                   onClick={() => generateVerbTest()}
-                  className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs flex items-center gap-1"
+                  className="px-3 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shadow-xs flex items-center gap-1"
                 >
                   <Shuffle className="w-3.5 h-3.5" />
                   <span>Losuj nowy zestaw</span>
@@ -317,7 +317,7 @@ export default function Verbs({ stats, updateStats }) {
                             className={`text-xs font-semibold px-1.5 py-0.5 rounded ${
                               v.irregular
                                 ? "bg-amber-100 text-amber-800"
-                                : "bg-slate-100 text-slate-500"
+                                : "bg-slate-100 text-slate-600"
                             }`}
                           >
                             {v.irregular ? "nieregularny" : "regularny"}
@@ -552,7 +552,7 @@ export default function Verbs({ stats, updateStats }) {
 
                         {isHidden ? (
                           <td colSpan={5} className="py-2 px-3">
-                            <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-md bg-slate-100 text-slate-500 text-xs font-semibold border border-slate-200">
+                            <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-md bg-slate-100 text-slate-600 text-xs font-semibold border border-slate-200">
                               <EyeOff className="w-3 h-3" />
                               <span>•••••  Kliknij wiersz, aby odkryć formy angielskie</span>
                             </span>

@@ -221,7 +221,7 @@ export default function Worksheet({ stats, updateStats, openReadings }) {
                       </div>
                       <span
                         className={`block text-xs truncate ${
-                          isActive ? "text-indigo-200" : "text-slate-500"
+                          isActive ? "text-indigo-100" : "text-slate-500"
                         }`}
                       >
                         {g.subtitle}
@@ -236,7 +236,7 @@ export default function Worksheet({ stats, updateStats, openReadings }) {
                           ? "bg-indigo-500 text-white"
                           : best >= 80
                           ? "bg-emerald-100 text-emerald-700"
-                          : "bg-slate-100 text-slate-500"
+                          : "bg-slate-100 text-slate-600"
                       }`}
                     >
                       {best}%
@@ -332,7 +332,7 @@ export default function Worksheet({ stats, updateStats, openReadings }) {
                     key={cnt}
                     onClick={() => handleCountChange(cnt)}
                     className={`px-2 py-1 rounded-md text-xs font-bold transition-all ${
-                      questionCount === cnt ? "bg-white text-indigo-700 shadow-xs" : "text-slate-500 hover:text-slate-800"
+                      questionCount === cnt ? "bg-white text-indigo-700 shadow-xs" : "text-slate-600 hover:text-slate-900"
                     }`}
                   >
                     {cnt} zadań
@@ -391,7 +391,7 @@ export default function Worksheet({ stats, updateStats, openReadings }) {
 
               <button
                 onClick={() => loadNewWorksheet()}
-                className="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition-all flex items-center gap-1"
+                className="px-2.5 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold shadow-xs transition-all flex items-center gap-1"
                 title="Wylosuj nowy zestaw zadań z bazy 100 czasowników"
               >
                 <Shuffle className="w-3.5 h-3.5" />
@@ -686,7 +686,7 @@ export default function Worksheet({ stats, updateStats, openReadings }) {
                   loadNewWorksheet();
                   window.scrollTo({ top: 0, behavior: "smooth" });
                 }}
-                className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-1.5"
+                className="px-4 py-2 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-1.5"
               >
                 <Shuffle className="w-4 h-4" />
                 <span>Nowy zestaw</span>

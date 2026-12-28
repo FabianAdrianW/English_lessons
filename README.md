@@ -5,7 +5,7 @@ Aplikacja do ćwiczenia angielskiego dla Polaków, poziomy A1–B2. Interfejs po
 | Zakładka | Co robi |
 | --- | --- |
 | Zestawy | 18 struktur gramatycznych, losowane arkusze po 25 lub 30 zadań, ściągawki |
-| Czytanki | 46 tekstów przypisanych do struktury i poziomu: czytanie, podświetlanie form, luki, prawda/fałsz, pisanie |
+| Czytanki | 92 dłuższe teksty (A1 ok. 230 słów, B1 ok. 440) przypisane do struktury i poziomu: czytanie z tłumaczeniem słówek po dotknięciu, podświetlanie form, luki akapit po akapicie, prawda/fałsz, pisanie |
 | Czasowniki | test i tabela 100 czasowników (V1, V2, V3, -ing) |
 | Przymiotniki | 108 par przeciwieństw: test, łączenie w pary, lista |
 
@@ -40,7 +40,7 @@ Max {lives|live} on a small farm. The sheep {don't like|not like} him!
 
 - Nagłówek: id struktury (z `src/data/grammar.js`), poziom, temat, tytuł.
 - `{forma|podpowiedź}` daje podświetlenie i lukę. `{is reading|read|c}` ma drugi kolor (Continuous w zakładkach VS, `will` w okresach warunkowych).
-- `#` słowniczek, `+` zdanie prawdziwe, `-` fałszywe, `>` zadanie pisemne.
+- `#` słowniczek (nieregularną formę dopisz w nawiasie: `dig (dug)=kopać`), `+` zdanie prawdziwe, `-` fałszywe, `>` zadanie pisemne.
 
 **Para przymiotników** – `src/data/adjectives.txt`:
 

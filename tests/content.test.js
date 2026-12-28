@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { parseReadings, parseAdjectives, parseText, plainText, LEVELS } from "../src/lib/content.js";
+import { parseReadings, parseAdjectives, parseText, plainText, splitByGlossary, LEVELS } from "../src/lib/content.js";
 import { GRAMMAR_STRUCTURES } from "../src/data/grammar.js";
 
 const readings = parseReadings(readFileSync(new URL("../src/data/readings.txt", import.meta.url), "utf8"));
@@ -24,10 +24,12 @@ test("czytanki są kompletne", () => {
     assert.ok(r.paragraphs.flatMap(parseText).filter(p => p.form).length >= 8, `${r.title}: za mało form`);
     assert.ok(r.questions.length >= 4 && r.questions.some(q => q[1]) && r.questions.some(q => !q[1]), r.title);
     assert.ok(r.writing, r.title);
+    const words = text.split(/\s+/).length;
+    assert.ok(words >= { A1: 150, A2: 250, B1: 330, B2: 420 }[r.level], `${r.title}: tylko ${words} słów`);
     for (const g of r.glossary) {
       assert.equal(g.length, 2, `${r.title}: ${g}`);
       const stem = g[0].toLowerCase().split(" ")[0].replace(/(y|e)$/, "");
-      assert.ok((text + " " + r.title).toLowerCase().includes(stem), `${r.title}: brak "${g[0]}" w tekście`);
+      assert.ok((text + " " + r.title).toLowerCase().includes(stem) || splitByGlossary(text, [g]).length > 1, `${r.title}: brak "${g[0]}" w tekście`);
     }
   }
 });

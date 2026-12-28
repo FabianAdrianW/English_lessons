@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle2, Eye, RefreshCw, Sparkles, S
 import { GRAMMAR_STRUCTURES, structById } from "../data/grammar.js";
 import { isAnswerCorrect } from "../lib/answers.js";
 import { askJson, readingPrompt, useClaude, writingPrompt } from "../lib/claude.js";
-import { cleanGenerated, LEVELS, parseText, plainText } from "../lib/content.js";
+import { cleanGenerated, LEVELS, parseText, plainText, splitByGlossary, wordCount } from "../lib/content.js";
 import { speak, stopSpeech } from "../lib/speech.js";
 import { Btn, fieldClass, LevelTag, Notice, plainInput, Score, Segmented } from "./ui.jsx";
 
@@ -47,7 +47,7 @@ export function ReadingList({ readings, stats, filter, setFilter, onGenerated })
                 <li key={r.id}>
                   <a href={`#r-${r.id}`} className="flex h-full items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-indigo-400 hover:bg-indigo-50/40">
                     <span>
-                      <span className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={r.level} />{r.topic}{r.custom && <span className="font-semibold text-violet-700">od Claude</span>}</span>
+                      <span className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={r.level} />{r.topic}<span className="text-slate-500">{wordCount(r)} słów</span>{r.custom && <span className="font-semibold text-violet-700">od Claude</span>}</span>
                       <span className="mt-1.5 block font-semibold text-slate-900">{r.title}</span>
                     </span>
                     {done && <span className="flex shrink-0 items-center gap-1 text-sm font-semibold text-emerald-700"><CheckCircle2 className="h-4 w-4" />{done.best}%</span>}
@@ -115,9 +115,10 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
   const g = structById(reading.structure);
   const [mode, setMode] = useState("read"); // 'read' | 'forms' | 'gaps'
   const [gaps, setGaps] = useState({});
-  const [gapsChecked, setGapsChecked] = useState(false);
-  const [gapsRevealed, setGapsRevealed] = useState(false);
+  const [checkedSteps, setCheckedSteps] = useState({}); // { [akapit]: "checked" | "revealed" }
   const [truth, setTruth] = useState({});
+  const [step, setStep] = useState(0); // akapit w trybie luk
+  const [shownWords, setShownWords] = useState({});
   const [slow, setSlow] = useState(false);
   const [line, setLine] = useState(-1);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -129,7 +130,24 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
     return reading.paragraphs.map(p => parseText(p).map(part => (typeof part === "string" ? part : { ...part, n: n++ })));
   }, [reading]);
   const forms = paragraphs.flat().filter(p => typeof p !== "string");
-  const gapScore = forms.filter(f => isAnswerCorrect(gaps[f.n], [f.form])).length;
+  const right = f => isAnswerCorrect(gaps[f.n], [f.form]);
+  const gapScore = forms.filter(right).length;
+  const gapSteps = paragraphs.map((parts, i) => [i, parts.filter(p => typeof p !== "string")]).filter(([, list]) => list.length);
+  const [stepPar, stepForms] = gapSteps[step];
+  const gapsChecked = Boolean(checkedSteps[step]);
+  const stepScore = stepForms.filter(right).length;
+  const allChecked = gapSteps.every((_, i) => checkedSteps[i]);
+
+  const checkStep = (how = "checked") => {
+    const next = { ...checkedSteps, [step]: how };
+    setCheckedSteps(next);
+    // wynik liczy się po całym tekście i tylko bez podglądania
+    if (gapSteps.every((_, i) => next[i] === "checked")) save(Math.round((100 * gapScore) / forms.length));
+  };
+  const goTo = i => {
+    setStep(i);
+    document.getElementById("reading-text")?.scrollIntoView({ block: "start" });
+  };
   const answered = Object.keys(truth).length;
   const truthScore = reading.questions.filter(([, right], i) => truth[i] === right).length;
 
@@ -159,7 +177,7 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
     e.preventDefault();
     const all = [...document.querySelectorAll("input[data-gap]")];
     const following = all[all.indexOf(e.target) + 1];
-    following ? following.focus() : setGapsChecked(true);
+    following ? following.focus() : checkStep();
   };
 
   const siblings = readings.filter(r => r.structure === reading.structure);
@@ -169,7 +187,7 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
     <main className="mx-auto w-full max-w-6xl flex-1 space-y-5 p-3 sm:p-5">
       <a href="#czytanki" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-indigo-700 hover:underline"><ArrowLeft className="h-4 w-4" />Wszystkie czytanki</a>
       <div>
-        <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={reading.level} />{g.name} · {reading.topic}</p>
+        <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={reading.level} />{g.name} · {reading.topic} · {wordCount(reading)} słów</p>
         <h2 className="mt-1 text-3xl font-bold leading-tight text-slate-900">{reading.title}</h2>
       </div>
 
@@ -180,7 +198,17 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
       </div>
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)] lg:items-start">
-        <article className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6">
+        <article id="reading-text" className="scroll-mt-20 rounded-xl border border-slate-200 bg-white p-4 sm:p-6">
+          {mode === "gaps" && (
+            <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label="Akapity">
+              <span className="mr-1 text-sm font-semibold text-slate-600">Akapit {step + 1} z {gapSteps.length}</span>
+              {gapSteps.map((_, i) => (
+                <button key={i} type="button" aria-label={`Akapit ${i + 1}`} aria-current={i === step ? "step" : undefined} onClick={() => goTo(i)}
+                  className={`h-10 w-10 rounded-full border text-sm font-bold ${i === step ? "border-indigo-600 bg-indigo-600 text-white" : checkedSteps[i] ? "border-emerald-300 bg-emerald-100 text-emerald-800" : "border-slate-200 bg-white text-slate-600 hover:border-indigo-400"}`}>{i + 1}</button>
+              ))}
+            </div>
+          )}
+          {mode === "read" && reading.glossary.length > 0 && <p className="mb-3 text-sm text-slate-600">Dotknij podkreślonego słowa, żeby zobaczyć tłumaczenie.</p>}
           {mode === "forms" && g.isVs && (
             <p className="mb-3 flex flex-wrap gap-2 text-sm">
               <mark className="rounded bg-emerald-100 px-1.5 text-emerald-900">{g.vsLeft.title}</mark>
@@ -194,11 +222,22 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
             </p>
           )}
           <div className={`max-w-[68ch] space-y-4 text-lg text-slate-800 ${mode === "gaps" ? "leading-[2.6]" : "leading-relaxed"}`} lang="en">
-            {paragraphs.map((parts, i) => (
+            {paragraphs.map((parts, i) => (mode === "gaps" && i !== stepPar ? null :
               <p key={i} className={line === i + 1 ? "-mx-2 rounded bg-amber-50 px-2" : ""}>
-                {parts.map((part, k) => {
+                {mode === "read" && splitByGlossary(plainText(reading.paragraphs[i]), reading.glossary).map((part, k) => {
                   if (typeof part === "string") return part;
-                  if (mode === "read") return part.form;
+                  const key = `${i}-${k}`;
+                  return (
+                    <React.Fragment key={k}>
+                      <span role="button" tabIndex={0} aria-expanded={Boolean(shownWords[key])} onClick={() => setShownWords({ ...shownWords, [key]: !shownWords[key] })}
+                        onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setShownWords({ ...shownWords, [key]: !shownWords[key] }); } }}
+                        className="cursor-pointer rounded underline decoration-indigo-400 decoration-dotted decoration-2 underline-offset-4 hover:bg-indigo-50">{part.word}</span>
+                      {shownWords[key] && <span lang="pl" className="ml-1 rounded bg-indigo-100 px-1.5 text-base text-indigo-900">{part.pl}</span>}
+                    </React.Fragment>
+                  );
+                })}
+                {mode !== "read" && parts.map((part, k) => {
+                  if (typeof part === "string") return part;
                   if (mode === "forms") return <mark key={k} className={`rounded px-1 font-semibold ${part.second ? "bg-sky-100 text-sky-900" : "bg-emerald-100 text-emerald-900"}`}>{part.form}</mark>;
                   const ok = isAnswerCorrect(gaps[part.n], [part.form]);
                   return (
@@ -208,7 +247,7 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
                         data-gap
                         aria-label={`Luka ${part.n + 1}, podpowiedź: ${part.base}`}
                         value={gaps[part.n] ?? ""}
-                        onChange={e => { setGaps({ ...gaps, [part.n]: e.target.value }); setGapsChecked(false); }}
+                        onChange={e => { setGaps({ ...gaps, [part.n]: e.target.value }); if (checkedSteps[step] === "checked") setCheckedSteps({ ...checkedSteps, [step]: undefined }); }}
                         onKeyDown={next}
                         style={{ width: `${Math.max(part.form.length, 6) + 3}ch` }}
                         className={`max-w-full text-base ${fieldClass(gapsChecked && (ok ? "ok" : "bad"))}`}
@@ -223,18 +262,24 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
           </div>
           {mode === "gaps" && (
             <div className="mt-5 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-4">
-              <Btn tone="main" icon={Check} onClick={() => { setGapsChecked(true); if (!gapsRevealed) save(Math.round((100 * gapScore) / forms.length)); }}>Sprawdź luki</Btn>
-              {gapsChecked && gapScore < forms.length && (
-                <Btn tone="retry" icon={RefreshCw} onClick={() => { setGaps(Object.fromEntries(forms.filter(f => isAnswerCorrect(gaps[f.n], [f.form])).map(f => [f.n, gaps[f.n]]))); setGapsChecked(false); }}>Powtórz błędne</Btn>
+              {!gapsChecked && <Btn tone="main" icon={Check} onClick={() => checkStep()}>Sprawdź akapit</Btn>}
+              {gapsChecked && step + 1 < gapSteps.length && <Btn tone="main" onClick={() => goTo(step + 1)}>Następny akapit<ArrowRight className="h-4 w-4" /></Btn>}
+              {gapsChecked && stepScore < stepForms.length && (
+                <Btn tone="retry" icon={RefreshCw} onClick={() => {
+                  const wrong = new Set(stepForms.filter(f => !right(f)).map(f => String(f.n)));
+                  setGaps(Object.fromEntries(Object.entries(gaps).filter(([n]) => !wrong.has(n))));
+                  if (checkedSteps[step] === "checked") setCheckedSteps({ ...checkedSteps, [step]: undefined });
+                }}>Popraw błędne</Btn>
               )}
-              <Btn icon={Eye} onClick={() => { setGapsRevealed(true); setGapsChecked(true); }}>Pokaż odpowiedzi</Btn>
-              {gapsChecked && <Score got={gapScore} max={forms.length} />}
+              {!gapsChecked && <Btn icon={Eye} onClick={() => checkStep("revealed")}>Pokaż odpowiedzi</Btn>}
+              {gapsChecked && <Score got={stepScore} max={stepForms.length} />}
+              {allChecked && <span className="text-sm font-semibold text-slate-700">Cały tekst: {gapScore}/{forms.length}</span>}
             </div>
           )}
         </article>
 
         {reading.glossary.length > 0 && (
-          <aside className="rounded-xl border border-slate-200 bg-white p-4">
+          <aside className="rounded-xl lg:sticky lg:top-20 border border-slate-200 bg-white p-4">
             <h3 className="font-bold text-slate-900">Słowniczek</h3>
             <dl className="mt-2 divide-y divide-slate-100">
               {reading.glossary.map(([en, pl]) => (
