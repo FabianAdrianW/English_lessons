@@ -2,7 +2,8 @@
 
 const SPELLING = [
   [/\blearnt\b/g, "learned"], [/\bgotten\b/g, "got"], [/\btraveled\b/g, "travelled"], [/\btraveling\b/g, "travelling"],
-  [/\brecognize/g, "recognise"], [/\bapologize/g, "apologise"], [/\bcolor/g, "colour"]
+  [/\brecognize/g, "recognise"], [/\bapologize/g, "apologise"], [/\bcolor/g, "colour"],
+  [/\bburnt\b/g, "burned"], [/\bdreamt\b/g, "dreamed"], [/\bspilt\b/g, "spilled"], [/\bsmelt\b/g, "smelled"], [/\bmom\b/g, "mum"]
 ];
 
 // 's to "is" albo "has", 'd to "would" albo "had": zwracamy wszystkie możliwe odczyty.

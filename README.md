@@ -4,10 +4,12 @@ Aplikacja do ćwiczenia angielskiego dla Polaków, poziomy A1–B2. Interfejs po
 
 | Zakładka | Co robi |
 | --- | --- |
-| Zestawy | 18 struktur gramatycznych, losowane arkusze po 25 lub 30 zadań, ściągawki |
-| Czytanki | 92 dłuższe teksty (A1 ok. 230 słów, B1 ok. 440) przypisane do struktury i poziomu: czytanie z tłumaczeniem słówek po dotknięciu, podświetlanie form, luki akapit po akapicie, prawda/fałsz, pisanie |
-| Czasowniki | test i tabela 100 czasowników (V1, V2, V3, -ing) |
-| Przymiotniki | 108 par przeciwieństw: test, łączenie w pary, lista |
+| Lekcja | wybierasz poziom, czas i do 3 dodatków (spójniki, przeciwieństwa, przyimki, modalne, zwroty, phrasal verbs, idiomy…), a aplikacja układa kroki: sam czas, czas + dodatek po jednym słowie, wszystko razem, czytanka, czasowniki z czytanki, podsumowanie |
+| Czytanki | 92 teksty przypisane do struktury i poziomu: tłumaczenie po dotknięciu, podświetlanie czasowników i spójników, luki, prawda/fałsz, pisanie, ćwiczenie czasowników z tekstu |
+| Słownictwo | test i tabela 100 czasowników, 108 par przymiotników |
+| Szybki arkusz | 18 struktur, losowane arkusze po 25 lub 30 zadań do ćwiczenia samych form |
+
+Bank własnych zdań do dodatków jest dla Past Simple (A1, A2, B1). Dla pozostałych czasów zdania układa Claude w artefakcie i zapisuje na koncie.
 
 ## Dwa sposoby działania
 
@@ -26,6 +28,29 @@ npm run build   # jeden plik dist/index.html
 `dist/index.html` to cały artefakt. Wymaga funkcji `sample`, `tts`, `db` i `user`.
 
 ## Dodawanie treści
+
+**Zdania do lekcji** – `src/data/lessons/<struktura>_<poziom>.txt`. Nowy plik sam pojawi się w aplikacji:
+
+```
+@ past_simple | A2
+
+## tense
+We {found|find} a frog. = Znaleźliśmy żabę.
+
+## conj | when | kiedy, gdy | 3
+? Krótka zasada.
+! Przykład {shown|show} [when] the block {opened|open}.
+The dog {hid|hide} [when] the storm {started|start}. = Pies schował się, kiedy zaczęła się burza. ~ inna poprawna wersja
+& The storm started. The dog hid.
+~ When the storm started, the dog hid.
+```
+
+- `{forma|podpowiedź}` czas, `[słowo]` dodatek, `<got up|get up>` jedno i drugie naraz.
+- `## dodatek | słowo | znaczenie | ile zdań na start` (2 łatwe, 3 średnie, 5 trudne). Id dodatków są w `src/data/addons.js`.
+- `=` tłumaczenie, `~` inna poprawna odpowiedź, `&` zdania do połączenia w jedno.
+- Luki, rozsypanka, tłumaczenie, wybór i „popraw błąd” powstają same z jednego zdania.
+
+**Czasownik** – `src/data/verbs-extra.txt`: `bite bit bitten = gryźć`, regularne `bake = piec`.
 
 **Czytanka** – `src/data/readings.txt`:
 

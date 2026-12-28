@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useClaude } from "./claude.js";
 
 export const readLocal = key => {
@@ -69,18 +69,18 @@ export function useStats() {
   return { stats, updateStats, cloud };
 }
 
-// Czytanki od Claude: każda to osobny dokument na koncie, z kopią w przeglądarce.
-export function useCustomReadings() {
+// Rzeczy od Claude (czytanki, zdania do lekcji): każda to osobny dokument na koncie, z kopią w przeglądarce.
+function useSyncedList(name, key) {
   const { db, uid } = useClaude();
-  const [list, setList] = useState(() => readLocal(CUSTOM_KEY) ?? []);
+  const [list, setList] = useState(() => readLocal(key) ?? []);
   const latest = useRef(list);
   latest.current = list;
-  const col = db && uid ? db.collection("data/users/" + uid + "/lists/readings") : null;
+  const col = db && uid ? db.collection("data/users/" + uid + "/lists/" + name) : null;
 
   const save = next => {
     latest.current = next;
     setList(next);
-    writeLocal(CUSTOM_KEY, next);
+    writeLocal(key, next);
   };
 
   useEffect(() => {
@@ -102,14 +102,49 @@ export function useCustomReadings() {
   }, [db, uid]);
 
   return {
-    custom: list,
-    addReading: r => {
-      save([r, ...latest.current]);
+    list,
+    add: r => {
+      save([r, ...latest.current.filter(x => x.id !== r.id)]);
       col?.doc(r.id).set({ ...r, saved: true }).catch(() => {});
     },
-    removeReading: id => {
+    remove: id => {
       save(latest.current.filter(r => r.id !== id));
       col?.doc(id).delete().catch(() => {});
     }
   };
+}
+
+export function useCustomReadings() {
+  const { list, add, remove } = useSyncedList("readings", CUSTOM_KEY);
+  return { custom: list, addReading: add, removeReading: remove };
+}
+
+// Zdania od Claude do dodatków, których nie ma w banku. Klucz: struktura-poziom-dodatek.
+export function useCustomWords() {
+  const { list, add } = useSyncedList("sentences", "engmaster_custom_sentences_v1");
+  const byKey = useMemo(() => Object.fromEntries(list.map(d => {
+    try {
+      return [d.id, JSON.parse(d.json)];
+    } catch {
+      return [d.id, []];
+    }
+  })), [list]);
+  return { wordsFor: key => byKey[key] ?? [], saveWords: (key, words) => add({ id: key, created: Date.now(), json: JSON.stringify(words) }) };
+}
+
+// Bieżąca lekcja. Zostaje w tej przeglądarce do ułożenia następnej, historii nie ma.
+const LESSON_KEY = "engmaster_lesson_v1";
+export function useLesson() {
+  const [lesson, setLesson] = useState(() => {
+    const l = readLocal(LESSON_KEY);
+    return l?.v === 1 && Array.isArray(l.steps) ? l : null;
+  });
+  const latest = useRef(lesson);
+  const update = useCallback(next => {
+    const value = typeof next === "function" ? next(latest.current) : next;
+    latest.current = value;
+    setLesson(value);
+    writeLocal(LESSON_KEY, value);
+  }, []);
+  return [lesson, update];
 }

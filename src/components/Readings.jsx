@@ -5,6 +5,8 @@ import { isAnswerCorrect } from "../lib/answers.js";
 import { askJson, readingPrompt, useClaude, writingPrompt } from "../lib/claude.js";
 import { cleanGenerated, LEVELS, parseText, plainText, splitByGlossary, wordCount } from "../lib/content.js";
 import { speak, stopSpeech } from "../lib/speech.js";
+import { verbsFromReading } from "../lib/verbs.js";
+import { splitLinkers } from "./marks.jsx";
 import { Btn, fieldClass, LevelTag, Notice, plainInput, Score, Segmented } from "./ui.jsx";
 
 const selectClass = "min-h-11 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/40";
@@ -111,7 +113,8 @@ function NewReading({ filter, onGenerated }) {
   );
 }
 
-export function ReadingView({ reading, readings, stats, updateStats, onRemove }) {
+// embedded: krok lekcji (bez powrotu do listy i następnej czytanki)
+export function ReadingView({ reading, readings, stats, updateStats, onRemove, verbs, embedded = false, onVerbs }) {
   const g = structById(reading.structure);
   const [mode, setMode] = useState("read"); // 'read' | 'forms' | 'gaps'
   const [gaps, setGaps] = useState({});
@@ -119,6 +122,8 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
   const [truth, setTruth] = useState({});
   const [step, setStep] = useState(0); // akapit w trybie luk
   const [shownWords, setShownWords] = useState({});
+  const [marks, setMarks] = useState({ verbs: true, linkers: true }); // co podświetlić
+  const verbCount = useMemo(() => verbsFromReading(reading, verbs).length, [reading, verbs]);
   const [slow, setSlow] = useState(false);
   const [line, setLine] = useState(-1);
   const [confirmDelete, setConfirmDelete] = useState(false);
@@ -180,24 +185,25 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
     following ? following.focus() : checkStep();
   };
 
+  const Tag = embedded ? "div" : "main";
   const siblings = readings.filter(r => r.structure === reading.structure);
   const nextReading = siblings[siblings.findIndex(r => r.id === reading.id) + 1] ?? readings[readings.findIndex(r => r.id === reading.id) + 1];
 
   return (
-    <main className="mx-auto w-full max-w-6xl flex-1 space-y-5 p-3 sm:p-5">
-      <a href="#czytanki" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-indigo-700 hover:underline"><ArrowLeft className="h-4 w-4" />Wszystkie czytanki</a>
+    <Tag className={embedded ? "space-y-5" : "mx-auto w-full max-w-6xl flex-1 space-y-5 p-3 sm:p-5"}>
+      {!embedded && <a href="#czytanki" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-indigo-700 hover:underline"><ArrowLeft className="h-4 w-4" />Wszystkie czytanki</a>}
       <div>
-        <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={reading.level} />{g.name} · {reading.topic} · {wordCount(reading)} słów</p>
-        <h2 className="mt-1 text-3xl font-bold leading-tight text-slate-900">{reading.title}</h2>
+        <p className="flex flex-wrap items-center gap-2 text-sm text-slate-600"><LevelTag level={reading.level} />{g.name}, {reading.topic.toLowerCase()}, {wordCount(reading)} słów</p>
+        <h2 className="mt-1 font-en text-3xl font-bold leading-tight text-slate-900" lang="en">{reading.title}</h2>
       </div>
 
       <div className="flex flex-wrap items-center gap-2">
-        <Segmented label="Tryb czytanki" value={mode} onChange={setMode} options={[["read", "Czytaj"], ["forms", "Podświetl formy"], ["gaps", "Uzupełnij luki"]]} />
+        <Segmented label="Tryb czytanki" value={mode} onChange={setMode} options={[["read", "Czytaj"], ["forms", "Podświetl"], ["gaps", "Uzupełnij luki"]]} />
         {mode !== "gaps" && <Btn icon={line >= 0 ? Square : Volume2} onClick={listen}>{line >= 0 ? "Zatrzymaj" : "Posłuchaj"}</Btn>}
         {mode !== "gaps" && <Btn aria-pressed={slow} onClick={() => setSlow(!slow)} className={slow ? "ring-2 ring-indigo-500" : ""}>Wolniej</Btn>}
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)] lg:items-start">
+      <div className={`grid gap-5 ${embedded ? "" : "lg:grid-cols-[minmax(0,1.9fr)_minmax(0,1fr)] lg:items-start"}`}>
         <article id="reading-text" className="scroll-mt-20 rounded-xl border border-slate-200 bg-white p-4 sm:p-6">
           {mode === "gaps" && (
             <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label="Akapity">
@@ -209,19 +215,25 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
             </div>
           )}
           {mode === "read" && reading.glossary.length > 0 && <p className="mb-3 text-sm text-slate-600">Dotknij podkreślonego słowa, żeby zobaczyć tłumaczenie.</p>}
+          {mode === "forms" && (
+            <div role="group" aria-label="Co podświetlić" className="mb-4 flex flex-wrap gap-2">
+              <button type="button" aria-pressed={marks.verbs} onClick={() => setMarks({ ...marks, verbs: !marks.verbs })} className={`min-h-11 rounded-md border px-4 font-semibold text-slate-900 ${marks.verbs ? "border-[#c79e00] bg-tense" : "border-slate-400 bg-white"}`}>Czasowniki</button>
+              <button type="button" aria-pressed={marks.linkers} onClick={() => setMarks({ ...marks, linkers: !marks.linkers })} className={`min-h-11 rounded-md border px-4 font-semibold text-slate-900 ${marks.linkers ? "border-[#d9679d] bg-extra" : "border-slate-400 bg-white"}`}>Spójniki</button>
+            </div>
+          )}
           {mode === "forms" && g.isVs && (
             <p className="mb-3 flex flex-wrap gap-2 text-sm">
-              <mark className="rounded bg-emerald-100 px-1.5 text-emerald-900">{g.vsLeft.title}</mark>
+              <mark className="rounded bg-tense px-1.5 text-slate-900">{g.vsLeft.title}</mark>
               <mark className="rounded bg-sky-100 px-1.5 text-sky-900">{g.vsRight.title}</mark>
             </p>
           )}
           {mode === "forms" && reading.structure === "conditionals" && (
             <p className="mb-3 flex flex-wrap gap-2 text-sm">
-              <mark className="rounded bg-emerald-100 px-1.5 text-emerald-900">Present Simple</mark>
+              <mark className="rounded bg-tense px-1.5 text-slate-900">Present Simple</mark>
               <mark className="rounded bg-sky-100 px-1.5 text-sky-900">will + V1</mark>
             </p>
           )}
-          <div className={`max-w-[68ch] space-y-4 text-lg text-slate-800 ${mode === "gaps" ? "leading-[2.6]" : "leading-relaxed"}`} lang="en">
+          <div className={`max-w-[68ch] space-y-4 font-en text-lg text-slate-900 ${mode === "gaps" ? "leading-[2.6]" : "leading-relaxed"}`} lang="en">
             {paragraphs.map((parts, i) => (mode === "gaps" && i !== stepPar ? null :
               <p key={i} className={line === i + 1 ? "-mx-2 rounded bg-amber-50 px-2" : ""}>
                 {mode === "read" && splitByGlossary(plainText(reading.paragraphs[i]), reading.glossary).map((part, k) => {
@@ -237,8 +249,10 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
                   );
                 })}
                 {mode !== "read" && parts.map((part, k) => {
-                  if (typeof part === "string") return part;
-                  if (mode === "forms") return <mark key={k} className={`rounded px-1 font-semibold ${part.second ? "bg-sky-100 text-sky-900" : "bg-emerald-100 text-emerald-900"}`}>{part.form}</mark>;
+                  if (typeof part === "string") return mode === "forms" && marks.linkers
+                    ? splitLinkers(part).map((x, n) => (typeof x === "string" ? x : <mark key={`${k}-${n}`} className="rounded bg-extra px-0.5 text-inherit">{x.linker}</mark>))
+                    : part;
+                  if (mode === "forms") return marks.verbs ? <mark key={k} className={`rounded px-0.5 ${part.second ? "bg-sky-200" : "bg-tense"} text-slate-900`}>{part.form}</mark> : part.form;
                   const ok = isAnswerCorrect(gaps[part.n], [part.form]);
                   return (
                     <span key={k} className="inline-flex flex-wrap items-center gap-1 align-middle leading-normal">
@@ -279,9 +293,9 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
         </article>
 
         {reading.glossary.length > 0 && (
-          <aside className="rounded-xl lg:sticky lg:top-20 border border-slate-200 bg-white p-4">
+          <aside className={`rounded-xl border border-slate-200 bg-white p-4 ${embedded ? "" : "lg:sticky lg:top-20"}`}>
             <h3 className="font-bold text-slate-900">Słowniczek</h3>
-            <dl className="mt-2 divide-y divide-slate-100">
+            <dl className={embedded ? "mt-2 grid gap-x-8 sm:grid-cols-2" : "mt-2 divide-y divide-slate-100"}>
               {reading.glossary.map(([en, pl]) => (
                 <div key={en} className="flex items-center justify-between gap-3 py-1.5">
                   <dt className="flex items-center gap-1 font-semibold text-slate-900" lang="en">
@@ -320,15 +334,24 @@ export function ReadingView({ reading, readings, stats, updateStats, onRemove })
 
       {reading.writing && <Writing key={reading.id} reading={reading} />}
 
-      <div className="flex flex-wrap items-center justify-between gap-3">
+      {verbCount > 0 && (
+        <section className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 sm:px-6">
+          <p className="text-lg font-semibold text-slate-900">Różne czasowniki w tym tekście: {verbCount}</p>
+          {onVerbs
+            ? <button type="button" onClick={onVerbs} className="min-h-13 rounded-lg bg-indigo-600 px-6 text-lg font-bold text-white hover:bg-indigo-700">Przećwicz czasowniki z tekstu</button>
+            : <a href={`#v-${reading.id}`} className="inline-flex min-h-13 items-center rounded-lg bg-indigo-600 px-6 text-lg font-bold text-white hover:bg-indigo-700">Przećwicz czasowniki z tekstu</a>}
+        </section>
+      )}
+
+      {!embedded && <div className="flex flex-wrap items-center justify-between gap-3">
         {reading.custom ? (
           confirmDelete
             ? <span className="flex flex-wrap items-center gap-2 text-sm">Usunąć tę czytankę? <Btn className="text-rose-700" onClick={() => onRemove(reading.id)}>Tak, usuń</Btn><Btn onClick={() => setConfirmDelete(false)}>Zostaw</Btn></span>
             : <Btn icon={Trash2} onClick={() => setConfirmDelete(true)}>Usuń czytankę</Btn>
         ) : <span />}
         {nextReading && <a href={`#r-${nextReading.id}`} className="inline-flex min-h-11 items-center gap-1.5 rounded-lg bg-slate-900 px-4 text-sm font-semibold text-white hover:bg-slate-700">Następna: {nextReading.title}<ArrowRight className="h-4 w-4 shrink-0" /></a>}
-      </div>
-    </main>
+      </div>}
+    </Tag>
   );
 }
 
