@@ -1,0 +1,131 @@
+@ present_simple | A1
+
+## time | every day | codziennie
+? Mówi, że coś się powtarza. Podobnie: every morning, every week, every summer.
+! My dog {eats|eat} my homework [every day].
+We {play|play} chess [every evening]. = Gramy w szachy co wieczór.
+Grandpa {feeds|feed} the ducks [every morning]. = Dziadek co rano karmi kaczki.
+My sister {washes|wash} her hair [every day]. = Moja siostra codziennie myje włosy.
+The bus {stops|stop} here [every hour]. = Autobus zatrzymuje się tu co godzinę.
+They {go|go} to the lake [every summer]. = Co roku w lecie jeżdżą nad jezioro.
+Our teacher {gives|give} us a test [every week]. = Nasza nauczycielka co tydzień robi nam test.
+The baby {cries|cry} [every night]. = Dziecko płacze co noc.
+Dad {drinks|drink} coffee [every morning]. = Tata co rano pije kawę.
+I {don't clean|not clean} my room [every day]. = Nie sprzątam pokoju codziennie.
+He {doesn't work|not work} [every Saturday]. = Nie pracuje w każdą sobotę.
+{Do you read|you / read} [every night]? = Czytasz co wieczór?
+What {does she eat|she / eat} [every morning]? = Co ona je co rano?
+
+## time | always | zawsze
+? Stoi przed czasownikiem, ale po am, is, are.
+! Mum [always] {finds|find} my socks.
+My brother [always] {sings|sing} in the shower. = Mój brat zawsze śpiewa pod prysznicem.
+Our cat [always] {sleeps|sleep} on the TV. = Nasz kot zawsze śpi na telewizorze.
+They [always] {sit|sit} next to the window. = Zawsze siadają przy oknie.
+Grandma [always] {makes|make} too many pancakes. = Babcia zawsze robi za dużo naleśników.
+We [always] {walk|walk} to school. = Zawsze chodzimy do szkoły pieszo.
+The shop [always] {closes|close} at six. = Sklep zawsze zamyka się o szóstej.
+He {is|be} [always] hungry. = On jest zawsze głodny.
+She [always] {wins|win}. = Ona zawsze wygrywa.
+The door {isn't|not be} [always] open. = Drzwi nie zawsze są otwarte.
+I {don't|not} [always] {understand|understand} my teacher. = Nie zawsze rozumiem moją nauczycielkę.
+{Is he|he / be} [always] so loud? = Czy on jest zawsze taki głośny?
+Why {are you|you / be} [always] late? = Dlaczego zawsze się spóźniasz?
+
+## time | usually | zwykle
+? Prawie zawsze, ale zdarzają się wyjątki.
+! We [usually] {have|have} lunch at two.
+Dad [usually] {cooks|cook} on Sundays. = Tata zwykle gotuje w niedziele.
+I [usually] {go|go} to bed at nine. = Zwykle chodzę spać o dziewiątej.
+The train [usually] {comes|come} on time. = Pociąg zwykle przyjeżdża na czas.
+My friends [usually] {play|play} outside. = Moi przyjaciele zwykle bawią się na dworze.
+She [usually] {wears|wear} blue shoes. = Ona zwykle nosi niebieskie buty.
+Our dog [usually] {barks|bark} at the postman. = Nasz pies zwykle szczeka na listonosza.
+The park {is|be} [usually] quiet. = Park jest zwykle cichy.
+You [usually] {eat|eat} two apples. = Zwykle jesz dwa jabłka.
+The soup {isn't|not be} [usually] so salty. = Zupa zwykle nie jest taka słona.
+We {aren't|not be} [usually] at home on Friday. = W piątek zwykle nie ma nas w domu.
+What time {do you|you / do} [usually] {get|get} up? = O której zwykle wstajesz?
+Where {does he|he / do} [usually] {sit|sit}? = Gdzie on zwykle siada?
+
+## time | sometimes | czasami
+? Od czasu do czasu. Może stać na początku zdania albo przed czasownikiem.
+! [Sometimes] my cat {watches|watch} TV with me.
+My uncle [sometimes] {sleeps|sleep} in his car. = Mój wujek czasami śpi w samochodzie.
+We [sometimes] {eat|eat} breakfast in bed. = Czasami jemy śniadanie w łóżku.
+She [sometimes] {forgets|forget} her keys. = Ona czasami zapomina kluczy.
+The teacher [sometimes] {tells|tell} us jokes. = Nauczyciel czasami opowiada nam dowcipy.
+[Sometimes] I {talk|talk} to my plants. = Czasami rozmawiam z moimi roślinami.
+They [sometimes] {visit|visit} us in winter. = Czasami odwiedzają nas zimą.
+[Sometimes] it {snows|snow} in May. = Czasami w maju pada śnieg.
+[Sometimes] he {doesn't answer|not answer}. = Czasami nie odpowiada.
+[Sometimes] we {don't have|not have} any milk. = Czasami nie mamy mleka.
+[Sometimes] the bus {doesn't stop|not stop} here. = Czasami autobus się tu nie zatrzymuje.
+[Sometimes] I {don't want|not want} to get up. = Czasami nie chcę wstawać.
+[Sometimes] my phone {doesn't work|not work}. = Czasami mój telefon nie działa.
+{Do you|you / do} [sometimes] {feel|feel} sad? = Czy czasami jest ci smutno?
+{Does your dad|your dad / do} [sometimes] {cook|cook}? = Czy twój tata czasami gotuje?
+
+## time | never | nigdy
+? Zdanie z never jest twierdzące. Nie dodajemy don't ani doesn't.
+! My brother [never] {closes|close} the door.
+I [never] {drink|drink} coffee. = Nigdy nie piję kawy.
+She [never] {eats|eat} meat. = Ona nigdy nie je mięsa.
+Our teacher {is|be} [never] angry. = Nasz nauczyciel nigdy nie jest zły.
+They [never] {say|say} hello. = Nigdy nie mówią dzień dobry.
+The baby [never] {sleeps|sleep} at night. = Dziecko nigdy nie śpi w nocy.
+We [never] {watch|watch} horror films. = Nigdy nie oglądamy horrorów.
+Grandpa [never] {uses|use} his phone. = Dziadek nigdy nie używa telefonu.
+{Are you|you / be} [never] tired? = Nigdy nie jesteś zmęczony?
+{Is she|she / be} [never] at home? = Nigdy nie ma jej w domu?
+{Do they|they / do} [never] {argue|argue}? = Nigdy się nie kłócą?
+{Does he|he / do} [never] {call|call} you? = Nigdy do ciebie nie dzwoni?
+{Do you|you / do} [never] {eat|eat} breakfast? = Nigdy nie jesz śniadania?
+
+## time | before | przed
+? Before + rzeczownik: before school, before lunch, before bed.
+! I {brush|brush} my teeth [before] bed.
+We {meet|meet} our friends [before] school. = Spotykamy się z przyjaciółmi przed szkołą.
+Dad {runs|run} five kilometres [before] work. = Tata biega pięć kilometrów przed pracą.
+She {feeds|feed} the cat [before] breakfast. = Ona karmi kota przed śniadaniem.
+The team {trains|train} [before] the match. = Drużyna trenuje przed meczem.
+They {wash|wash} their hands [before] lunch. = Myją ręce przed obiadem.
+My sister {drinks|drink} milk [before] bed. = Moja siostra pije mleko przed snem.
+The singer {eats|eat} an apple [before] every concert. = Piosenkarz je jabłko przed każdym koncertem.
+I {don't eat|not eat} sweets [before] dinner. = Nie jem słodyczy przed kolacją.
+He {doesn't talk|not talk} [before] his first coffee. = On się nie odzywa przed pierwszą kawą.
+What {do you do|you / do} [before] school? = Co robisz przed szkołą?
+{Do they pray|they / pray} [before] meals? = Modlą się przed posiłkami?
+We {don't run|not run} [before] lunch. = Nie biegamy przed obiadem.
+
+## time | after | po
+? After + rzeczownik: after school, after dinner, after work.
+! We {play|play} football [after] school.
+Mum {reads|read} the news [after] dinner. = Mama czyta wiadomości po kolacji.
+I {do|do} my homework [after] lunch. = Odrabiam lekcje po obiedzie.
+Grandpa {sleeps|sleep} [after] lunch. = Dziadek śpi po obiedzie.
+The boys {go|go} to the park [after] school. = Chłopcy chodzą po szkole do parku.
+She {has|have} a piano lesson [after] school. = Ona ma po szkole lekcję gry na pianinie.
+The dog {jumps|jump} into the bath [after] every walk. = Pies wskakuje do wanny po każdym spacerze.
+They {drink|drink} tea [after] dinner. = Piją herbatę po kolacji.
+We {don't watch|not watch} TV [after] nine. = Nie oglądamy telewizji po dziewiątej.
+He {doesn't wash|not wash} the dishes [after] lunch. = On nie zmywa po obiedzie.
+Where {do you go|you / go} [after] school? = Dokąd chodzisz po szkole?
+{Does she call|she / call} you [after] work? = Dzwoni do ciebie po pracy?
+What {does he eat|he / eat} [after] football? = Co on je po piłce?
+
+## time | in the morning | rano
+? In the morning, in the evening, ale at night. Z dniami tygodnia: on Mondays.
+! I {am|be} a zombie [in the morning].
+The birds {sing|sing} [in the morning]. = Ptaki śpiewają rano.
+Owls {hunt|hunt} [at night]. = Sowy polują w nocy.
+We {have|have} English [on Mondays]. = W poniedziałki mamy angielski.
+Mum {works|work} [in the evening]. = Mama pracuje wieczorem.
+The museum {opens|open} [on Sundays]. = Muzeum jest otwarte w niedziele.
+My grandparents {watch|watch} TV [in the evening]. = Moi dziadkowie oglądają wieczorem telewizję.
+The baker {starts|start} work [at night]. = Piekarz zaczyna pracę w nocy.
+She {swims|swim} [on Fridays]. = Ona pływa w piątki.
+I {don't like|not like} milk [in the morning]. = Rano nie lubię mleka.
+The bus {doesn't run|not run} [at night]. = Autobus nie jeździ w nocy.
+{Do you have|you / have} lessons [on Saturdays]? = Masz lekcje w soboty?
+What {does he do|he / do} [in the evening]? = Co on robi wieczorem?

@@ -765,3 +765,87 @@ We <didn't take a photo|not take a photo> of the queen. = Nie zrobiliśmy zdjęc
 <Did you take a photo|you / take a photo> of the cake? = Zrobiłeś zdjęcie tortu?
 Where <did she take this photo|she / take this photo>? = Gdzie zrobiła to zdjęcie?
 <Did he take a photo|he / take a photo> of the car? = Zrobił zdjęcie samochodu?
+
+## time | yesterday | wczoraj
+? Zakończony czas, więc Past Simple. Też: yesterday morning, yesterday evening.
+! I {ate|eat} seven pancakes [yesterday].
+We {saw|see} a rainbow [yesterday]. = Widzieliśmy wczoraj tęczę.
+Dad {fixed|fix} my bike [yesterday]. = Tata naprawił wczoraj mój rower.
+The cat {jumped|jump} into the bath [yesterday]. = Kot wskoczył wczoraj do wanny.
+My friends {came|come} to my house [yesterday]. = Moi przyjaciele przyszli wczoraj do mnie.
+She {had|have} a birthday party [yesterday]. = Ona miała wczoraj przyjęcie urodzinowe.
+It {was|be} very windy [yesterday]. = Wczoraj było bardzo wietrznie.
+They {baked|bake} bread [yesterday morning]. = Piekli wczoraj rano chleb.
+Our teacher {told|tell} us a secret [yesterday]. = Nasza nauczycielka zdradziła nam wczoraj sekret.
+I {didn't go|not go} to school [yesterday]. = Nie poszedłem wczoraj do szkoły.
+The sun {didn't shine|not shine} [yesterday]. = Wczoraj nie świeciło słońce.
+Where {were you|you / be} [yesterday evening]? = Gdzie byłeś wczoraj wieczorem?
+What {did she cook|she / cook} [yesterday]? = Co ona wczoraj ugotowała?
+
+## time | last week | w zeszłym tygodniu
+? Last + okres, bez in i bez the: last night, last year, last summer.
+! Our dog {ran|run} away [last night], and he came back with a friend.
+We {went|go} to the mountains [last winter]. = Zeszłej zimy pojechaliśmy w góry.
+My tooth {fell|fall} out [last week]. = W zeszłym tygodniu wypadł mi ząb.
+They {moved|move} to a new house [last year]. = W zeszłym roku przeprowadzili się do nowego domu.
+Grandpa {caught|catch} a huge fish [last summer]. = Zeszłego lata dziadek złowił ogromną rybę.
+She {broke|break} her leg [last month]. = W zeszłym miesiącu złamała nogę.
+The wind {blew|blow} down our tree [last night]. = Zeszłej nocy wiatr przewrócił nasze drzewo.
+You {won|win} the race [last year]. = Wygrałeś wyścig w zeszłym roku.
+I {didn't sleep|not sleep} [last night]. = Nie spałem zeszłej nocy.
+We {didn't have|not have} snow [last winter]. = Zeszłej zimy nie mieliśmy śniegu.
+{Did you visit|you / visit} your aunt [last weekend]? = Odwiedziłeś w zeszły weekend ciocię?
+Where {did they live|they / live} [last year]? = Gdzie mieszkali w zeszłym roku?
+My cousins {didn't come|not come} [last Christmas]. = Moi kuzyni nie przyjechali na ostatnie Boże Narodzenie.
+
+## time | then | potem
+? Porządkuje historię: First…, then…, and then…
+! He {looked|look} left, [then] he {looked|look} right, and he {forgot|forget} where to go.
+We {had|have} dinner, and [then] we {played|play} cards. = Zjedliśmy kolację, a potem graliśmy w karty.
+She {opened|open} the window, and [then] she {closed|close} it again. = Otworzyła okno, a potem znowu je zamknęła.
+The bell {rang|ring}, and [then] everybody {ran|run} out. = Zadzwonił dzwonek, a potem wszyscy wybiegli.
+First I {washed|wash} the dog, and [then] I {washed|wash} the floor. = Najpierw umyłem psa, a potem umyłem podłogę.
+The boy {fell|fall}, and [then] he {laughed|laugh}. = Chłopiec upadł, a potem się zaśmiał.
+They {found|find} a cave, and [then] they {heard|hear} a noise. = Znaleźli jaskinię, a potem usłyszeli hałas.
+He {knocked|knock}, and [then] he {didn't wait|not wait}. = Zapukał, a potem nie zaczekał.
+She {smiled|smile}, and [then] she {didn't say|not say} anything. = Uśmiechnęła się, a potem nic nie powiedziała.
+We {got|get} there, and [then] the car {didn't start|not start}. = Dojechaliśmy, a potem samochód nie zapalił.
+I {bought|buy} a ticket, and [then] the bus {didn't come|not come}. = Kupiłem bilet, a potem autobus nie przyjechał.
+He {called|call} me, and [then] he {didn't speak|not speak}. = Zadzwonił do mnie, a potem się nie odezwał.
+What {did you do|you / do} [then]? = Co wtedy zrobiłeś?
+Where {did they go|they / go} [then]? = Dokąd potem poszli?
+You {lost|lose} the key, and [then] what {did you do|you / do}? = Zgubiłeś klucz i co potem zrobiłeś?
+{Did she cry|she / cry} [then]? = Czy wtedy płakała?
+{Did the dog bark|the dog / bark} [then]? = Czy pies wtedy szczekał?
+
+## time | before | przed
+? Before + rzeczownik: before school, before lunch.
+! I {met|meet} my friends [before] school.
+She {ate|eat} a banana [before] the race. = Zjadła banana przed wyścigiem.
+We {walked|walk} the dog [before] breakfast. = Wyprowadziliśmy psa przed śniadaniem.
+Dad {cleaned|clean} the house [before] the party. = Tata posprzątał dom przed imprezą.
+They {arrived|arrive} [before] six. = Przyjechali przed szóstą.
+Mum {cut|cut} my hair [before] the wedding. = Mama obcięła mi włosy przed weselem.
+The children {washed|wash} their hands [before] lunch. = Dzieci umyły ręce przed obiadem.
+He {drank|drink} some water [before] the match. = Napił się wody przed meczem.
+I {didn't eat|not eat} anything [before] school. = Nic nie zjadłem przed szkołą.
+He {didn't read|not read} the book [before] the test. = Nie przeczytał książki przed testem.
+{Did you call|you / call} me [before] lunch? = Dzwoniłeś do mnie przed obiadem?
+What {did she say|she / say} [before] the lesson? = Co powiedziała przed lekcją?
+Where {did you put|you / put} your bag [before] the match? = Gdzie położyłeś torbę przed meczem?
+
+## time | after | po
+? After + rzeczownik: after school, after the film.
+! We {bought|buy} ice cream [after] school.
+He {slept|sleep} [after] lunch. = Spał po obiedzie.
+The boys {played|play} outside [after] dinner. = Chłopcy bawili się po kolacji na dworze.
+She {felt|feel} better [after] the holiday. = Po wakacjach poczuła się lepiej.
+Grandma {told|tell} us a story [after] supper. = Po kolacji babcia opowiedziała nam bajkę.
+The streets {were|be} wet [after] the storm. = Po burzy ulice były mokre.
+I {washed|wash} the plates [after] breakfast. = Umyłem talerze po śniadaniu.
+They {sang|sing} [after] the match. = Śpiewali po meczu.
+We {didn't go|not go} home [after] the film. = Nie poszliśmy do domu po filmie.
+She {didn't call|not call} [after] work. = Nie zadzwoniła po pracy.
+What {did you do|you / do} [after] school? = Co robiłeś po szkole?
+{Were you|you / be} tired [after] the trip? = Byłeś zmęczony po wycieczce?
+Why {did they laugh|they / laugh} [after] the test? = Dlaczego śmiali się po teście?

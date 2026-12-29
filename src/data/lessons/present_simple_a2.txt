@@ -1,0 +1,103 @@
+@ present_simple | A2
+
+## time | often | często
+? Stoi przed czasownikiem, po am, is, are. Pytanie o częstość: How often…?
+! My neighbour [often] {borrows|borrow} our ladder.
+We [often] {eat|eat} dinner on the balcony. = Często jemy kolację na balkonie.
+She [often] {loses|lose} her umbrella. = Ona często gubi parasol.
+My parents [often] {argue|argue} about the car. = Moi rodzice często kłócą się o samochód.
+The lift [often] {breaks|break} down. = Winda często się psuje.
+Our teacher [often] {forgets|forget} our names. = Nasz nauczyciel często zapomina naszych imion.
+They [often] {travel|travel} by train. = Często podróżują pociągiem.
+The trains {are|be} [often] full. = Pociągi są często pełne.
+He [often] {buys|buy} things he doesn't need. = Często kupuje rzeczy, których nie potrzebuje.
+I {don't|not} [often] {eat|eat} out. = Nieczęsto jem na mieście.
+She {isn't|not be} [often] ill. = Ona rzadko choruje.
+How [often] {do you visit|you / visit} your grandparents? = Jak często odwiedzasz dziadków?
+How [often] {does the bus come|the bus / come}? = Jak często przyjeżdża autobus?
+
+## time | once a week | raz w tygodniu
+? Once = raz, twice = dwa razy, three times = trzy razy. Dalej a day, a week, a month.
+! My dad {goes|go} to the gym [once a year].
+I {water|water} the plants [once a week]. = Podlewam rośliny raz w tygodniu.
+She {calls|call} her mother [twice a day]. = Dzwoni do mamy dwa razy dziennie.
+They {clean|clean} the pool [once a month]. = Czyszczą basen raz w miesiącu.
+The doctor {visits|visit} our village [twice a week]. = Lekarz odwiedza naszą wieś dwa razy w tygodniu.
+We {have|have} PE [three times a week]. = Mamy WF trzy razy w tygodniu.
+My uncle {shaves|shave} [once a week]. = Mój wujek goli się raz w tygodniu.
+The clock {stops|stop} [twice a day]. = Zegar staje dwa razy dziennie.
+He {doesn't wash|not wash} the car [once a week], but [once a year]. = Nie myje samochodu raz w tygodniu, tylko raz w roku.
+We {don't meet|not meet} [every week], only [once a month]. = Nie spotykamy się co tydzień, tylko raz w miesiącu.
+She {doesn't take|not take} the tablets [twice a day]. = Nie bierze tabletek dwa razy dziennie.
+The shop {doesn't open|not open} [seven days a week]. = Sklep nie jest otwarty siedem dni w tygodniu.
+They {don't train|not train} [three times a week] in winter. = Zimą nie trenują trzy razy w tygodniu.
+{Do you brush|you / brush} your teeth [twice a day]? = Myjesz zęby dwa razy dziennie?
+{Does he see|he / see} his son [once a month]? = Widuje syna raz w miesiącu?
+
+## time | at the weekend | w weekend
+? W brytyjskim angielskim at the weekend, w amerykańskim on the weekend.
+! We {don't|not} {set|set} an alarm [at the weekend].
+My sister {works|work} in a café [at the weekend]. = Moja siostra pracuje w weekendy w kawiarni.
+They {sleep|sleep} until noon [at the weekend]. = W weekendy śpią do południa.
+Dad {bakes|bake} bread [at the weekend]. = Tata piecze w weekendy chleb.
+We {visit|visit} my grandparents [at the weekend]. = W weekendy odwiedzamy moich dziadków.
+The city {is|be} empty [at the weekend]. = W weekendy miasto jest puste.
+He {repairs|repair} old bikes [at the weekend]. = W weekendy naprawia stare rowery.
+The kids {stay|stay} with their father [at the weekend]. = Dzieci są w weekendy u ojca.
+I {don't check|not check} my email [at the weekend]. = W weekendy nie sprawdzam poczty.
+The library {isn't|not be} open [at the weekend]. = Biblioteka nie jest otwarta w weekendy.
+What {do you do|you / do} [at the weekend]? = Co robisz w weekendy?
+{Does the bus run|the bus / run} [at the weekend]? = Czy ten autobus jeździ w weekendy?
+He {doesn't shave|not shave} [at the weekend]. = On się nie goli w weekendy.
+
+## time | then | potem
+? Porządkuje czynności: First…, then…, after that…
+! First I {feed|feed} the dog, and [then] I {eat|eat}.
+She {opens|open} one eye, and [then] she {goes|go} back to sleep. = Otwiera jedno oko, a potem znowu zasypia.
+First you {boil|boil} the water, and [then] you {add|add} the pasta. = Najpierw gotujesz wodę, a potem dodajesz makaron.
+He {says|say} sorry, and [then] he {does|do} it again. = Przeprasza, a potem robi to znowu.
+We {read|read} the text, and [then] we {answer|answer} the questions. = Czytamy tekst, a potem odpowiadamy na pytania.
+The bus {goes|go} to the station and [then] to the hospital. = Autobus jedzie na dworzec, a potem do szpitala.
+First the teacher {speaks|speak}, and [then] we {write|write}. = Najpierw mówi nauczycielka, a potem piszemy.
+I {don't eat|not eat} first and [then] cook! = Nie jem najpierw, a potem gotuję!
+We {have|have} lunch, and [then] we {don't work|not work} for an hour. = Jemy obiad, a potem przez godzinę nie pracujemy.
+He {calls|call} you, and [then] he {doesn't say|not say} anything. = Dzwoni do ciebie, a potem nic nie mówi.
+She {starts|start} a book, and [then] she {doesn't finish|not finish} it. = Zaczyna książkę, a potem jej nie kończy.
+They {promise|promise} to come, and [then] they {don't come|not come}. = Obiecują, że przyjdą, a potem nie przychodzą.
+What {do you do|you / do} [then]? = Co wtedy robisz?
+First you {mix|mix} the eggs, and what {do you add|you / add} [then]? = Najpierw mieszasz jajka, a co dodajesz potem?
+{Do we turn|we / turn} left and [then] right? = Skręcamy w lewo, a potem w prawo?
+{Does he shower|he / shower} first and [then] have breakfast? = Najpierw bierze prysznic, a potem je śniadanie?
+{Do they talk|they / talk} first and [then] think? = Najpierw mówią, a potem myślą?
+
+## time | before I go | zanim (+ zdanie)
+? Before może łączyć dwa zdania: before I go, before she leaves.
+! I {check|check} the door twice [before] I {go|go} to bed.
+We {turn|turn} off the lights [before] we {leave|leave}. = Gasimy światła, zanim wyjdziemy.
+She {reads|read} the last page [before] she {buys|buy} a book. = Czyta ostatnią stronę, zanim kupi książkę.
+The dog {turns|turn} around three times [before] it {lies|lie} down. = Pies kręci się trzy razy, zanim się położy.
+Dad {warms|warm} up the car [before] we {get|get} in. = Tata rozgrzewa samochód, zanim wsiądziemy.
+They {ask|ask} the price [before] they {order|order}. = Pytają o cenę, zanim zamówią.
+My grandmother {tastes|taste} the soup [before] she {serves|serve} it. = Moja babcia próbuje zupy, zanim ją poda.
+You {pay|pay} [before] you {sit|sit} down. = Płacisz, zanim usiądziesz.
+He {doesn't knock|not knock} [before] he {comes|come} in. = Nie puka, zanim wejdzie.
+I {don't think|not think} [before] I {speak|speak}. = Nie myślę, zanim coś powiem.
+What {do you do|you / do} [before] you {go|go} to sleep? = Co robisz, zanim zaśniesz?
+{Does she practise|she / practise} [before] she {plays|play}? = Ćwiczy, zanim zagra?
+He {doesn't look|not look} [before] he {crosses|cross} the road. = On się nie rozgląda, zanim przejdzie przez ulicę.
+
+## time | after I finish | po tym jak, gdy już (+ zdanie)
+? After może łączyć dwa zdania: after I finish, after he gets home.
+! I {eat|eat} a whole pizza [after] I {swim|swim}.
+We {wash|wash} up [after] we {eat|eat}. = Zmywamy, gdy już zjemy.
+He {takes|take} a nap [after] he {gets|get} home. = Ucina sobie drzemkę, gdy wróci do domu.
+The children {play|play} outside [after] they {do|do} their homework. = Dzieci bawią się na dworze, gdy odrobią lekcje.
+Mum {rests|rest} [after] she {finishes|finish} work. = Mama odpoczywa, gdy skończy pracę.
+The cat {sleeps|sleep} for hours [after] it {eats|eat}. = Kot śpi godzinami, gdy już zje.
+They {lock|lock} the gate [after] everybody {leaves|leave}. = Zamykają bramę, gdy wszyscy wyjdą.
+You {feel|feel} better [after] you {talk|talk} to her. = Czujesz się lepiej, gdy z nią porozmawiasz.
+She {doesn't clean|not clean} the kitchen [after] she {cooks|cook}. = Nie sprząta kuchni, gdy już coś ugotuje.
+We {don't swim|not swim} [after] we {have|have} lunch. = Nie pływamy, gdy już zjemy obiad.
+What {do you do|you / do} [after] you {finish|finish} school? = Co robisz, gdy skończysz lekcje?
+{Does he call|he / call} you [after] he {lands|land}? = Dzwoni do ciebie, gdy wyląduje?
+They {don't wash|not wash} their hands [after] they {touch|touch} the dog. = Nie myją rąk po tym, jak dotkną psa.

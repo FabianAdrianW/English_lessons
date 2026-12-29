@@ -1,0 +1,50 @@
+@ going_to | B1
+
+## time | when | kiedy, gdy
+? Po when nie ma going to ani will: when I finish.
+! He {is going to regret|regret} that tattoo [when] he {gets|get} older.
+I {am going to take|take} a year off [when] I {graduate|graduate}. = Zrobię sobie rok przerwy, kiedy skończę studia.
+She {is going to be|be} furious [when] she {finds|find} out. = Będzie wściekła, kiedy się dowie.
+We {are going to celebrate|celebrate} [when] the results {arrive|arrive}. = Będziemy świętować, kiedy przyjdą wyniki.
+They {are going to downsize|downsize} [when] the kids {move|move} out. = Zamienią dom na mniejszy, kiedy dzieci się wyprowadzą.
+The manager {is going to speak|speak} to you [when] he {gets|get} back. = Kierownik porozmawia z tobą, kiedy wróci.
+My grandparents {are going to travel|travel} [when] they {retire|retire}. = Moi dziadkowie zamierzają podróżować, kiedy przejdą na emeryturę.
+The dog {is going to panic|panic} [when] the fireworks {start|start}. = Pies wpadnie w panikę, kiedy zaczną się fajerwerki.
+I {am not going to lie|not lie} [when] they {ask|ask} me. = Nie zamierzam kłamać, kiedy mnie zapytają.
+He {isn't going to be|not be} pleased [when] he {sees|see} the bill. = Nie będzie zadowolony, kiedy zobaczy rachunek.
+What {are you going to say|you / say} [when] she {calls|call}? = Co powiesz, kiedy zadzwoni?
+{Are they going to stay|they / stay} here [when] they {finish|finish}? = Czy zostaną tutaj, kiedy skończą?
+Where {is she going to work|she / work} [when] the factory {closes|close}? = Gdzie będzie pracować, kiedy zamkną fabrykę?
+
+## time | as soon as | gdy tylko
+? Po as soon as też nie ma going to ani will.
+! I {am going to quit|quit} [as soon as] I {win|win} the lottery.
+We {are going to leave|leave} [as soon as] the rain {stops|stop}. = Wyjedziemy, gdy tylko deszcz przestanie padać.
+She {is going to apply|apply} [as soon as] they {open|open} the course. = Złoży podanie, gdy tylko otworzą kurs.
+They {are going to buy|buy} a flat [as soon as] prices {fall|fall}. = Kupią mieszkanie, gdy tylko spadną ceny.
+The team {is going to announce|announce} it [as soon as] he {signs|sign}. = Drużyna to ogłosi, gdy tylko podpisze umowę.
+He {is going to call|call} his lawyer [as soon as] he {gets|get} home. = Zadzwoni do prawnika, gdy tylko wróci do domu.
+My sister {is going to move|move} out [as soon as] she {finds|find} a room. = Moja siostra wyprowadzi się, gdy tylko znajdzie pokój.
+You {are going to feel|feel} it [as soon as] you {stand|stand} up. = Poczujesz to, gdy tylko wstaniesz.
+We {aren't going to celebrate|not celebrate} [as soon as] we {score|score}. = Nie będziemy świętować zaraz po strzeleniu gola.
+I {am not going to reply|not reply} [as soon as] he {writes|write}. = Nie zamierzam odpisywać, gdy tylko napisze.
+{Are you going to tell|you / tell} them [as soon as] they {arrive|arrive}? = Powiesz im, gdy tylko przyjadą?
+{Is he going to resign|he / resign} [as soon as] the project {ends|end}? = Czy złoży wypowiedzenie, gdy tylko projekt się skończy?
+What {are they going to do|they / do} [as soon as] school {finishes|finish}? = Co zamierzają zrobić, gdy tylko skończy się szkoła?
+
+## time | sooner or later | prędzej czy później
+? Coś na pewno się stanie, nie wiadomo tylko kiedy.
+! Somebody {is going to notice|notice} the elephant [sooner or later].
+They {are going to find|find} out [sooner or later]. = Prędzej czy później się dowiedzą.
+She {is going to forgive|forgive} you [sooner or later]. = Prędzej czy później ci wybaczy.
+The roof {is going to collapse|collapse} [sooner or later]. = Dach prędzej czy później się zawali.
+We {are going to need|need} a bigger flat [sooner or later]. = Prędzej czy później będziemy potrzebować większego mieszkania.
+He {is going to make|make} a mistake [sooner or later]. = Prędzej czy później popełni błąd.
+Your luck {is going to run|run} out [sooner or later]. = Prędzej czy później szczęście cię opuści.
+[Sooner or later] they {aren't going to believe|not believe} you. = Prędzej czy później ci nie uwierzą.
+[Sooner or later] I {am not going to help|not help} you. = Prędzej czy później ci nie pomogę.
+[Sooner or later] she {isn't going to answer|not answer}. = Prędzej czy później nie odbierze.
+[Sooner or later] the car {isn't going to start|not start}. = Prędzej czy później samochód nie zapali.
+[Sooner or later] we {aren't going to have|not have} a choice. = Prędzej czy później nie będziemy mieć wyboru.
+{Is he going to pay|he / pay} [sooner or later]? = Czy on prędzej czy później zapłaci?
+{Are we going to meet|we / meet} them [sooner or later]? = Czy prędzej czy później ich spotkamy?

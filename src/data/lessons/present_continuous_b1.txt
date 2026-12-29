@@ -1,0 +1,69 @@
+@ present_continuous | B1
+
+## time | these days | w dzisiejszych czasach, ostatnio
+? Mówi o zmianie albo o czymś typowym dla obecnego okresu.
+! My grandmother {is learning|learn} to code [these days].
+People {are reading|read} fewer newspapers [these days]. = Ludzie czytają dziś mniej gazet.
+He {is spending|spend} a lot of time alone [these days]. = Spędza ostatnio dużo czasu sam.
+We {are eating|eat} less meat [these days]. = Jemy ostatnio mniej mięsa.
+The kids {are growing|grow} so fast [these days]. = Dzieci tak szybko teraz rosną.
+She {is working|work} two jobs [these days]. = Pracuje ostatnio na dwa etaty.
+Prices {are rising|rise} everywhere [these days]. = Ceny wszędzie teraz rosną.
+My cousins {are travelling|travel} a lot [these days]. = Moi kuzyni dużo ostatnio podróżują.
+I {am not going|not go} out much [these days]. = Niewiele ostatnio wychodzę.
+They {aren't getting|not get} on well [these days]. = Nie dogadują się ostatnio.
+What {are you listening|you / listen} to [these days]? = Czego ostatnio słuchasz?
+{Is he dating|he / date} anyone [these days]? = Czy on się teraz z kimś spotyka?
+She {isn't sleeping|not sleep} well [these days]. = Ona źle ostatnio sypia.
+
+## time | currently | obecnie
+? Formalne now. Często w wiadomościach, w pracy i w CV.
+! I {am|be} [currently] {living|live} on coffee.
+The company {is|be} [currently] {looking|look} for a designer. = Firma szuka obecnie projektanta.
+We {are|be} [currently] {renovating|renovate} the kitchen. = Remontujemy obecnie kuchnię.
+She {is|be} [currently] {writing|write} her second novel. = Pisze obecnie swoją drugą powieść.
+They {are|be} [currently] {testing|test} a new vaccine. = Testują obecnie nową szczepionkę.
+The team {is|be} [currently] {leading|lead} by two goals. = Drużyna prowadzi obecnie dwoma golami.
+My brother {is|be} [currently] {studying|study} in Lisbon. = Mój brat studiuje obecnie w Lizbonie.
+Our website {is|be} [currently] {having|have} problems. = Nasza strona ma obecnie problemy.
+The trains {aren't|not be} [currently] {running|run}. = Pociągi obecnie nie kursują.
+I {am not|not be} [currently] {looking|look} for a job. = Nie szukam obecnie pracy.
+What {are you|you / be} [currently] {working|work} on? = Nad czym obecnie pracujesz?
+{Is the hotel|the hotel / be} [currently] {accepting|accept} guests? = Czy hotel przyjmuje obecnie gości?
+He {isn't|not be} [currently] {playing|play} because of his knee. = Obecnie nie gra z powodu kolana.
+
+## time | always complaining | ciągle (irytacja)
+? Always + Continuous wyraża irytację: He is always losing things.
+! You {are|be} [always] {losing|lose} your keys!
+She {is|be} [always] {complaining|complain} about the weather. = Ona ciągle narzeka na pogodę.
+They {are|be} [always] {arguing|argue} about money. = Oni ciągle kłócą się o pieniądze.
+My flatmate {is|be} [always] {eating|eat} my food. = Mój współlokator ciągle zjada moje jedzenie.
+He {is|be} [always] {interrupting|interrupt} me. = On ciągle mi przerywa.
+Our printer {is|be} [always] {breaking|break} down. = Nasza drukarka ciągle się psuje.
+The neighbours {are|be} [always] {having|have} parties. = Sąsiedzi ciągle urządzają imprezy.
+The dog {is|be} [always] {digging|dig} holes. = Pies ciągle kopie dziury.
+I {am not|not be} [always] {checking|check} my phone! = Nie sprawdzam ciągle telefonu!
+We {aren't|not be} [always] {laughing|laugh} at you. = Nie śmiejemy się ciągle z ciebie.
+Why {are you|you / be} [always] {shouting|shout}? = Dlaczego ciągle krzyczysz?
+{Is he|he / be} [always] {borrowing|borrow} money? = Czy on ciągle pożycza pieniądze?
+She {isn't|not be} [always] {posting|post} photos of her lunch. = Ona nie wrzuca ciągle zdjęć swojego obiadu.
+
+## time | more and more | coraz bardziej, coraz więcej
+? Zmiana, która właśnie trwa. Podobnie: better and better, colder and colder.
+! My brother {is getting|get} [taller and taller].
+It {is getting|get} [colder and colder]. = Robi się coraz zimniej.
+Her English {is getting|get} [better and better]. = Jej angielski jest coraz lepszy.
+[More and more] people {are working|work} from home. = Coraz więcej ludzi pracuje z domu.
+The film {is getting|get} [more and more] boring. = Film robi się coraz nudniejszy.
+The queue {is getting|get} [longer and longer]. = Kolejka robi się coraz dłuższa.
+[More and more] tourists {are visiting|visit} our town. = Coraz więcej turystów odwiedza nasze miasto.
+The days {aren't getting|not get} [shorter and shorter] yet. = Dni jeszcze nie robią się coraz krótsze.
+He {isn't getting|not get} [more and more] patient. = On nie staje się coraz bardziej cierpliwy.
+The questions {aren't getting|not get} [easier and easier]. = Pytania nie robią się coraz łatwiejsze.
+My back {isn't getting|not get} [better and better]. = Z moimi plecami nie jest coraz lepiej.
+We {aren't getting|not get} [younger and younger]. = Nie robimy się coraz młodsi.
+{Is it getting|it / get} [darker and darker]? = Czy robi się coraz ciemniej?
+{Are flats getting|flats / get} [more and more] expensive? = Czy mieszkania robią się coraz droższe?
+{Is the noise getting|the noise / get} [louder and louder]? = Czy hałas robi się coraz głośniejszy?
+Why {is he getting|he / get} [more and more] nervous? = Dlaczego robi się coraz bardziej nerwowy?
+{Are they winning|they / win} [more and more] matches? = Czy wygrywają coraz więcej meczów?

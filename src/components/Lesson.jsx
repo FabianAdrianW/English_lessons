@@ -7,7 +7,6 @@ import { blockDone, blockMastered, blockTasks, canDraw, checkTask, cleanWords, i
 import { useCustomWords } from "../lib/store.js";
 import { speak } from "../lib/speech.js";
 import { ReadingView } from "./Readings.jsx";
-import { VerbPractice } from "./VerbPractice.jsx";
 import { Chip, Marked } from "./marks.jsx";
 import { plainInput } from "./ui.jsx";
 
@@ -110,9 +109,6 @@ export function LessonRun({ lesson, update, at, readings, stats, updateStats, ve
         {step.kind === "reading" && (reading
           ? <ReadingView key={reading.id} embedded reading={reading} readings={readings} stats={stats} updateStats={updateStats} verbs={verbs} onVerbs={next} />
           : <Missing next={next} />)}
-        {step.kind === "verbs" && (reading
-          ? <VerbPractice key={reading.id} reading={reading} index={verbs} value={lesson.verbs} onChange={v => update(l => ({ ...l, verbs: v }))} footer={<button type="button" className={secondary} onClick={next}>Przejdź do podsumowania</button>} />
-          : <Missing next={next} />)}
         {step.kind === "summary" && <Summary lesson={lesson} update={update} reading={readings.find(r => lesson.steps.some(s => s.reading === r.id))} />}
       </main>
     </div>
@@ -126,13 +122,14 @@ const Missing = ({ next }) => (
 /* ---------- Lista zadań: jeden temat, działy jak w arkuszu (docs/BIBLE.md) ---------- */
 
 const given = (task, v) => {
+  if (task.type === "forms") return (v ?? []).join(", ");
   if (task.type === "gap") { let i = 0; return plain(task.parts.map(p => (typeof p === "string" || p.k === "add" ? p : { form: v?.[i++]?.trim() || "…" }))); }
   if (task.type === "order") return (v ?? []).map(i => task.chunks[i]).join(" ");
   if (task.type === "choice") return plain(task.parts.map((p, i) => (i === task.slot ? { form: v || "…" } : p)));
   return v ?? "";
 };
 
-function Block({ lesson, update, step, block, next, nextName, verbs }) {
+export function Block({ lesson, update, step, block, next, nextName, verbs }) {
   const ai = useClaude();
   const { wordsFor, saveWords } = useCustomWords();
   const [note, setNote] = useState("");
@@ -247,15 +244,15 @@ function Block({ lesson, update, step, block, next, nextName, verbs }) {
                 </div>
               </div>
               <ol className="divide-y divide-slate-100 px-4 sm:px-6">
-                {x.tasks.map(t => {
+                {x.tasks.map((t, row) => {
                   const { v, state } = get(t);
                   num += 1;
                   return (
-                    <li key={t.id} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 py-4">
+                    <li key={t.id} className="relative grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 py-4">
                       <span className="pt-0.5 font-semibold text-slate-600">{num}.</span>
                       <div className="space-y-2.5">
-                        <div className="flex items-start justify-between gap-3">
-                          <h3 className="pt-0.5 text-sm font-semibold text-slate-600">{HEAD(t, word)}</h3>
+                        <div className={`flex items-start justify-between gap-3 ${row && t.v1 ? "absolute right-0 top-4" : ""}`}>
+                          <h3 className={`pt-0.5 text-sm font-semibold text-slate-600 ${row && t.v1 ? "sr-only" : ""}`}>{HEAD(t, word)}</h3>
                           {!state && <button type="button" className={`${small} -my-2 shrink-0 font-medium`} onClick={() => settle([t], "reveal")}><Eye className="h-4 w-4" />Pokaż<span className="sr-only"> odpowiedź</span></button>}
                         </div>
                         <Task task={t} v={v} state={state} onChange={y => type(t, y)} />
@@ -266,10 +263,10 @@ function Block({ lesson, update, step, block, next, nextName, verbs }) {
                             {why[t.id] && <p className="my-1.5 max-w-[65ch] rounded-lg bg-indigo-50 px-3 py-2 text-slate-800">{why[t.id]}</p>}
                             <div className="-ml-2 flex flex-wrap items-center">
                               {state === "ok" && <span className="inline-flex items-center gap-1.5 px-2 text-sm font-semibold text-ok"><Check className="h-4 w-4" />Dobrze</span>}
-                              <button type="button" className={small} onClick={() => speak(t.answer)}><Volume2 className="h-4 w-4" />Posłuchaj</button>
+                              <button type="button" className={small} onClick={() => speak(t.answer.replaceAll("/", ", "))}><Volume2 className="h-4 w-4" />Posłuchaj</button>
                               {state === "bad" && <button type="button" className={small} onClick={() => reopen(t)}><RefreshCw className="h-4 w-4" />Popraw</button>}
-                              {state === "bad" && t.type !== "choice" && isFilled(t, v) && <button type="button" className={small} onClick={() => settle([t], "accept")}><Check className="h-4 w-4" />Uznaj odpowiedź</button>}
-                              {state === "bad" && ai.sample && !why[t.id] && isFilled(t, v) && <button type="button" className={small} onClick={() => explain(t)}><Sparkles className="h-4 w-4" />Wyjaśnij</button>}
+                              {state === "bad" && !["choice", "forms", "mean"].includes(t.type) && isFilled(t, v) && <button type="button" className={small} onClick={() => settle([t], "accept")}><Check className="h-4 w-4" />Uznaj odpowiedź</button>}
+                              {state === "bad" && ai.sample && !["forms", "mean"].includes(t.type) && !why[t.id] && isFilled(t, v) && <button type="button" className={small} onClick={() => explain(t)}><Sparkles className="h-4 w-4" />Wyjaśnij</button>}
                             </div>
                           </div>
                         )}
@@ -314,6 +311,12 @@ function Intro({ word, tense, step, block, lesson }) {
       <div className="space-y-1 font-en text-lg leading-loose sm:text-xl sm:leading-loose" lang="en">{word.models.map((m, i) => <p key={i}><Marked parts={m} /></p>)}</div>
     </div>
   );
+  if (step.id === "verbs") return (
+    <div className="space-y-1">
+      <h1 className="text-3xl font-bold leading-snug text-slate-900 sm:text-4xl">Czasowniki z czytanki</h1>
+      <p className="font-en text-lg text-slate-600" lang="en">{step.title}</p>
+    </div>
+  );
   if (step.id === "tense") return (
     <div className="space-y-2.5">
       <h1 className="text-3xl font-bold leading-snug text-slate-900 sm:text-4xl"><Chip tone="bg-tense" className="box-decoration-clone">{tense.name}</Chip></h1>
@@ -344,7 +347,9 @@ const HEAD = (t, word) => ({
   build: "Zbuduj zdanie po angielsku",
   join: word ? `Powiedz to samo, używając: ${word.label}` : "Połącz w jedno zdanie",
   fix: "Znajdź i popraw błąd",
-  choice: "Wybierz, co pasuje"
+  choice: "Wybierz, co pasuje",
+  forms: "Wpisz drugą i trzecią formę",
+  mean: "Jaki to czasownik? Wpisz pierwszą formę"
 }[t.type]);
 
 const box = state => (state === "ok" ? "border-ok bg-ok-soft" : state === "bad" ? "border-bad bg-bad-soft" : "border-slate-400 bg-white focus:border-indigo-600");
@@ -372,6 +377,27 @@ function Task({ task: t, v, state, onChange }) {
       </p>
     );
   }
+
+  if (t.type === "forms") return (
+    <div className="grid gap-x-4 gap-y-2 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)] sm:items-end sm:pr-24">
+      <p className="leading-tight"><span className="font-en text-2xl font-bold text-slate-900" lang="en">{t.v1}</span><br /><span className="text-slate-600">{t.pl}</span></p>
+      <div className="grid grid-cols-2 gap-3">
+        {["Past Simple", "III forma"].map((label, i) => (
+          <label key={label} className="block text-sm font-medium text-slate-600">{label}
+            <input {...plainInput} lang="en" disabled={locked} aria-label={`${t.v1}, ${label}`} value={v?.[i] ?? ""} onChange={e => { const x = [v?.[0] ?? "", v?.[1] ?? ""]; x[i] = e.target.value; onChange(x); }} className={`mt-1 h-11 w-full px-2.5 text-xl ${field}`} />
+          </label>
+        ))}
+      </div>
+    </div>
+  );
+
+  if (t.type === "mean") return (
+    <div className="space-y-2">
+      <p className="text-xl font-semibold text-slate-900">{t.pl}</p>
+      <p className="font-en text-lg text-slate-600" lang="en">{t.text[0]}<span className="mx-0.5 inline-block min-w-14 border-b-2 border-slate-400 text-center">{state ? t.text[1] : "\u00a0"}</span>{t.text[2]}</p>
+      <input {...plainInput} lang="en" disabled={locked} aria-label={`Czasownik: ${t.pl}`} value={v ?? ""} onChange={e => onChange(e.target.value)} className={`h-11 w-full max-w-64 px-2.5 text-xl ${field}`} />
+    </div>
+  );
 
   if (t.type === "choice") return (
     <div className="space-y-3">
@@ -414,14 +440,16 @@ function Summary({ lesson, update, reading }) {
   for (const s of lesson.steps.filter(x => x.kind === "tasks" && x.id !== "review" && x.id !== "all")) {
     const done = s.blocks.filter(b => blockDone(lesson, b) || blockTasks(b).some(t => lesson.answers[t.id]?.state));
     if (!done.length) continue;
+    if (s.id === "verbs") {
+      if (reading && lesson.seen.reading) rows.push(["Czytanka", reading.title, true]);
+      const seen = blockTasks(s.blocks[0]).filter(t => t.v1 && lesson.answers[t.id]?.state).map(t => t.v1);
+      rows.push([s.name, ([...new Set(seen)].join(", ") || s.title) + (blockMastered(lesson, s.blocks[0]) ? " ✓" : ""), true]);
+      continue;
+    }
     rows.push(s.id === "tense" ? ["Czas", tenseName(lesson.structure) + (blockMastered(lesson, s.blocks[0]) ? " ✓" : "")] : [s.name, done.filter(b => b.word).map(b => lesson.words[b.word].label + (blockMastered(lesson, b) ? " ✓" : "")).join(", "), true]);
   }
-  if (reading && lesson.seen.reading) rows.push(["Czytanka", reading.title, true]);
-  const tried = Object.keys(lesson.verbs?.done ?? {});
-  if (tried.length) rows.push(["Czasowniki z czytanki", tried.join(", "), true]);
 
   const wrong = Object.values(lesson.mistakes).filter(m => m.task).map(m => [m.task, m]);
-  const badVerbs = Object.entries(lesson.verbs?.done ?? {}).filter(([, ok]) => !ok).map(([v]) => v);
 
   const repeat = () => {
     const stamp = Date.now().toString(36);
@@ -444,7 +472,7 @@ function Summary({ lesson, update, reading }) {
         </dl>
       ) : <p className="rounded-xl border border-dashed border-slate-300 p-6">Nic jeszcze nie zrobione. Wybierz krok z listy i zacznij od niego.</p>}
 
-      {(wrong.length > 0 || badVerbs.length > 0) && (
+      {wrong.length > 0 && (
         <section className="space-y-3.5">
           <h2 className="text-2xl font-bold text-slate-900">Do powtórki</h2>
           <ul className="divide-y divide-slate-100 rounded-xl border border-slate-200 bg-white">
@@ -458,7 +486,6 @@ function Summary({ lesson, update, reading }) {
                 </li>
               );
             })}
-            {badVerbs.length > 0 && <li className="px-4 py-3.5 sm:px-7">Formy czasowników: <span className="font-en text-lg font-bold" lang="en">{badVerbs.join(", ")}</span></li>}
           </ul>
         </section>
       )}

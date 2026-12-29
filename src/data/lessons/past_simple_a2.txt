@@ -775,3 +775,77 @@ The climb {wasn't|not be} [a piece of cake]. = Wspinaczka to nie była bułka z 
 {Was the homework|the homework / be} [a piece of cake]? = Praca domowa to była bułka z masłem?
 {Was it|it / be} really [a piece of cake]? = Czy to naprawdę była bułka z masłem?
 {Was the race|the race / be} [a piece of cake] for you? = Wyścig to była dla ciebie bułka z masłem?
+
+## time | ago | temu
+? Stoi po określeniu czasu: two days ago, a week ago, a long time ago. Pytanie: How long ago…?
+! Three hours [ago] this {was|be} a clean kitchen.
+We {met|meet} at a bus stop ten years [ago]. = Poznaliśmy się dziesięć lat temu na przystanku.
+My phone {died|die} an hour [ago]. = Mój telefon padł godzinę temu.
+She {sold|sell} her guitar a month [ago]. = Sprzedała gitarę miesiąc temu.
+They {built|build} this church five hundred years [ago]. = Zbudowali ten kościół pięćset lat temu.
+A minute [ago] you {wanted|want} soup. = Minutę temu chciałeś zupę.
+I {read|read} that comic a long time [ago]. = Czytałem ten komiks dawno temu.
+The guests {arrived|arrive} half an hour [ago]. = Goście przyjechali pół godziny temu.
+You {weren't|not be} so tall a year [ago]. = Rok temu nie byłeś taki wysoki.
+We {didn't know|not know} her two weeks [ago]. = Dwa tygodnie temu jej nie znaliśmy.
+This shop {didn't exist|not exist} a month [ago]. = Miesiąc temu tego sklepu nie było.
+People {didn't have|not have} phones fifty years [ago]. = Pięćdziesiąt lat temu ludzie nie mieli komórek.
+He {didn't speak|not speak} a word of Polish three years [ago]. = Trzy lata temu nie mówił ani słowa po polsku.
+How long [ago] {did it happen|it / happen}? = Jak dawno temu to się stało?
+{Were you|you / be} here an hour [ago]? = Byłeś tu godzinę temu?
+
+## time | suddenly | nagle
+? Coś niespodziewanego przerywa sytuację. Stoi na początku zdania albo przed czasownikiem.
+! [Suddenly], the cake {exploded|explode}.
+[Suddenly], the lights {went|go} out. = Nagle zgasło światło.
+The horse [suddenly] {stopped|stop}. = Koń nagle się zatrzymał.
+[Suddenly], we {heard|hear} a loud bang. = Nagle usłyszeliśmy głośny huk.
+She [suddenly] {started|start} to laugh. = Nagle zaczęła się śmiać.
+[Suddenly], a deer {ran|run} across the road. = Nagle przez drogę przebiegł jeleń.
+He [suddenly] {remembered|remember} her name. = Nagle przypomniał sobie jej imię.
+[Suddenly], I {didn't feel|not feel} well. = Nagle źle się poczułem.
+[Suddenly], the radio {didn't work|not work}. = Nagle radio przestało działać.
+[Suddenly], they {weren't|not be} there any more. = Nagle już ich tam nie było.
+[Suddenly], he {didn't want|not want} to go. = Nagle nie chciał jechać.
+[Suddenly], we {didn't know|not know} the way. = Nagle nie znaliśmy drogi.
+Why {did you|you / do} [suddenly] {leave|leave}? = Dlaczego nagle wyszedłeś?
+{Did the car|the car / do} [suddenly] {stop|stop}? = Czy samochód nagle się zatrzymał?
+{Did she|she / do} [suddenly] {change|change} her mind? = Czy nagle zmieniła zdanie?
+What {did he|he / do} [suddenly] {see|see}? = Co nagle zobaczył?
+{Did it|it / do} [suddenly] {get|get} dark? = Czy nagle zrobiło się ciemno?
+
+## time | finally | wreszcie, w końcu
+? Po długim czekaniu albo na końcu listy: First…, then…, finally…
+! The bus [finally] {came|come} at midnight.
+We [finally] {found|find} a place to park. = Wreszcie znaleźliśmy miejsce do parkowania.
+[Finally], the baby {fell|fall} asleep. = Wreszcie dziecko zasnęło.
+My brother [finally] {passed|pass} his driving test. = Mój brat wreszcie zdał egzamin na prawo jazdy.
+[Finally], she {told|tell} us the truth. = W końcu powiedziała nam prawdę.
+They [finally] {repaired|repair} the lift. = Wreszcie naprawili windę.
+[Finally], I {understood|understand} the joke. = Wreszcie zrozumiałem dowcip.
+[Finally], we {didn't have|not have} any homework. = Wreszcie nie mieliśmy pracy domowej.
+[Finally], it {wasn't|not be} my turn. = Wreszcie nie była moja kolej.
+[Finally], the neighbours {didn't make|not make} any noise. = Wreszcie sąsiedzi nie hałasowali.
+[Finally], he {didn't forget|not forget} my birthday. = Wreszcie nie zapomniał o moich urodzinach.
+[Finally], we {didn't lose|not lose}. = Wreszcie nie przegraliśmy.
+When {did they|they / do} [finally] {arrive|arrive}? = Kiedy wreszcie przyjechali?
+{Did you|you / do} [finally] {call|call} her? = Zadzwoniłeś do niej wreszcie?
+What {did he|he / do} [finally] {say|say}? = Co w końcu powiedział?
+{Did the rain|the rain / do} [finally] {stop|stop}? = Czy deszcz wreszcie przestał padać?
+How {did you|you / do} [finally] {open|open} it? = Jak w końcu to otworzyłeś?
+
+## time | the next day | następnego dnia
+? W opowiadaniu zamiast tomorrow. Podobnie: the next morning, the next week.
+! He {bought|buy} a parrot, and [the next day] it {knew|know} all our secrets.
+She {came|come} back [the next day]. = Wróciła następnego dnia.
+We {left|leave} for Rome [the next morning]. = Następnego ranka wyjechaliśmy do Rzymu.
+The snow {was|be} gone [the next day]. = Następnego dnia śniegu już nie było.
+They {had|have} another exam [the next week]. = W następnym tygodniu mieli kolejny egzamin.
+My arm {hurt|hurt} [the next day]. = Następnego dnia bolała mnie ręka.
+The police {arrested|arrest} him [the next morning]. = Następnego ranka aresztowała go policja.
+You {forgot|forget} everything [the next day]. = Następnego dnia o wszystkim zapomniałeś.
+I {didn't go|not go} to work [the next day]. = Następnego dnia nie poszedłem do pracy.
+Nobody {came|come} [the next day], and we {didn't open|not open} the shop. = Następnego dnia nikt nie przyszedł i nie otworzyliśmy sklepu.
+What {happened|happen} [the next day]? = Co się stało następnego dnia?
+{Did he apologise|he / apologise} [the next morning]? = Czy przeprosił następnego ranka?
+She {didn't remember|not remember} me [the next day]. = Następnego dnia mnie nie pamiętała.

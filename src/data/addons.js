@@ -1,5 +1,6 @@
-// 8 dodatków i słowa na każdym poziomie. Gdy dla czasu jest bank zdań (src/data/lessons), słowa bierzemy z banku.
+// Dodatki i słowa na każdym poziomie. Gdy dla czasu jest bank zdań (src/data/lessons), słowa bierzemy z banku.
 export const ADDONS = [
+  { id: "time", name: "Określenia czasu", words: { A1: ["now", "every day", "today", "before", "after"], A2: ["often", "at the weekend", "when", "until"], B1: ["as soon as", "from time to time", "at the same time", "in the end"], B2: ["in the meantime", "by then", "once", "from now on"] } },
   { id: "conj", name: "Spójniki", words: { A1: ["and", "but", "or", "because", "so"], A2: ["when", "before", "after", "while", "until"], B1: ["however", "although", "as soon as", "unless", "so that"], B2: ["despite", "whereas", "therefore", "as long as", "nevertheless"] } },
   { id: "adj", name: "Przymiotniki i przeciwieństwa", words: { A1: ["big – small", "hot – cold", "new – old", "full – empty", "early – late"], A2: ["safe – dangerous", "brave – cowardly", "careful – careless", "noisy – peaceful", "bigger than", "the best"], B1: ["honest – dishonest", "rare – common", "tiny – huge", "as good as"], B2: ["vague – precise", "scarce – abundant", "far better than", "the sooner, the better"] } },
   { id: "prep", name: "Przyimki", words: { A1: ["in", "on", "at", "under", "next to"], A2: ["through", "across", "during", "since", "for"], B1: ["good at", "afraid of", "wait for", "depend on"], B2: ["result in", "capable of", "due to", "apart from"] } },

@@ -3,15 +3,15 @@ import { ArrowRight, Sparkles } from "lucide-react";
 import { ADDONS, addonById, EXAMPLES, FITS, isModalTense, TENSE_GROUPS, TENSES } from "../data/addons.js";
 import { askJson, sentencesPrompt, useClaude } from "../lib/claude.js";
 import { LEVELS } from "../lib/content.js";
-import { addonTasks, ALL_TASKS, buildLesson, cleanWords, plTasks, SIZES, stepDone } from "../lib/lesson.js";
+import { addonTasks, ALL_TASKS, buildLesson, cleanWords, plTasks, SIZES, stepDone, tenseSentences, timeWords, verbTasks } from "../lib/lesson.js";
 import { readLocal, useCustomWords, writeLocal } from "../lib/store.js";
 import { Marked } from "./marks.jsx";
 import { Notice } from "./ui.jsx";
 
-const PLAN = "engmaster_plan_v2";
+const PLAN = "engmaster_plan_v3";
 const FIRST = 2; // tyle słów dodatku jest zaznaczonych na start: jedno słowo to cała lista zadań
 const LIMIT = 3;
-const START = { level: "A2", structure: "past_simple", on: ["conj"], picks: {}, size: 25 };
+const START = { level: "A2", structure: "past_simple", on: ["time"], picks: {}, size: 25 };
 const rank = l => LEVELS.indexOf(l);
 
 export default function Planner({ banks, readings, stats, verbs, lesson, update }) {
@@ -31,13 +31,13 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
 
   // Słowa dodatku: z banku, od Claude (zapisane wcześniej) albo same nazwy, do których zdania dopiero powstaną
   const rows = useMemo(() => ADDONS.filter(a => !(a.id === "modal" && isModalTense(structure))).map(a => {
-    const own = bank?.words.filter(w => w.addon === a.id) ?? [];
+    const own = a.id === "time" ? timeWords(banks, structure, level) : bank?.words.filter(w => w.addon === a.id) ?? [];
     const made = wordsFor(`${structure}-${level}-${a.id}`);
     const words = own.length
       ? own.map(w => ({ ...w, sentences: [...w.sentences, ...(made.find(m => m.label === w.label)?.sentences ?? [])] })) // dopisane przez Claude
       : a.words[level].map(label => made.find(w => w.label === label && !w.extra) ?? { label, missing: true });
     return { ...a, words, open: own.length > 0 || Boolean(ai.sample) || words.some(w => !w.missing) };
-  }), [bank, structure, level, wordsFor, ai.sample]);
+  }), [banks, bank, structure, level, wordsFor, ai.sample]);
 
   const pickKey = id => `${structure}|${level}|${id}`;
   const picksOf = a => plan.picks[pickKey(a.id)] ?? a.words.slice(0, FIRST).map(w => w.label);
@@ -49,7 +49,7 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
   const pool = readings.filter(r => r.structure === structure && r.level === level);
   const steps = [["Sam czas", plTasks(size)], ...active.map(a => [a.name, plTasks(addonTasks(a.picked.length, size))])];
   if (active.length) steps.push(["Wszystko razem", plTasks(ALL_TASKS)]);
-  if (pool.length) steps.push(["Czytanka", "1 tekst"], ["Czasowniki z czytanki", "12 czasowników"]);
+  if (pool.length) steps.push(["Czytanka", "1 tekst"], ["Czasowniki z czytanki", plTasks(verbTasks(size))]);
 
   const pickLevel = l => setPlan(p => ({ ...p, level: l, structure: rank(TENSES.find(t => t.id === p.structure).from) <= rank(l) ? p.structure : "past_simple" }));
   const toggle = id => setPlan(p => (onIds.includes(id) ? { ...p, on: p.on.filter(x => x !== id) } : onIds.length < LIMIT ? { ...p, on: [...onIds, id] } : p));
@@ -80,8 +80,8 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
       }));
       const fresh = pool.filter(r => !stats.readings[r.id]);
       const from = fresh.length ? fresh : pool;
-      const reading = from[Math.floor(Math.random() * from.length)]?.id;
-      update(buildLesson({ structure, level, size, tense: bank?.tense ?? [], words, siblings, reading, verbs }));
+      const reading = from[Math.floor(Math.random() * from.length)];
+      update(buildLesson({ structure, level, size, tense: tenseSentences(banks, structure, level), words, siblings, reading, verbs, banks }));
       window.location.hash = "krok-0";
     } catch (e) {
       setError(e.message);
@@ -150,9 +150,9 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
             <h2 className="text-lg font-bold text-slate-900">Dodatki</h2>
             <p className="text-slate-600">{onIds.length >= LIMIT ? "Wybrane 3 z 3. Odznacz jeden, żeby zmienić." : `Każde zaznaczone słowo to osobna lista ${size} zadań`}</p>
           </div>
-          {!bank && (
+          {rows.some(a => a.words.some(w => w.missing)) && (
             <p className="flex items-start gap-2 text-slate-700"><Sparkles className="mt-1 h-4 w-4 shrink-0 text-violet-600" />
-              {ai.sample ? "Zdania z dodatkami do tego wyboru układa Claude przy pierwszej lekcji. Potem zostają na koncie." : "Zdania z dodatkami do tego wyboru układa Claude, a to działa tylko w artefakcie na claude.ai. Gotowe są dla Past Simple na A1, A2 i B1."}
+              <span>{rows[0].words[0].missing ? "Zdania z dodatkami do tego wyboru" : "Określenia czasu są gotowe. Zdania z pozostałymi dodatkami"} {ai.sample ? "układa Claude przy pierwszej lekcji. Potem zostają na koncie." : "układa Claude, a to działa tylko w artefakcie na claude.ai."}</span>
             </p>
           )}
           <ul className="divide-y divide-slate-100 overflow-hidden rounded-xl border border-slate-200 bg-white">
@@ -162,7 +162,7 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
                 <li key={a.id} className={`px-3.5 py-2 sm:px-5 ${on ? "bg-[#fff5fa]" : ""}`}>
                   <label className={`flex min-h-11 items-center gap-3 ${a.open && !full ? "cursor-pointer" : "text-slate-500"}`}>
                     <input type="checkbox" checked={on} disabled={!a.open || full} onChange={() => toggle(a.id)} className="h-[22px] w-[22px] shrink-0 accent-extra-ink" />
-                    <span className="flex flex-wrap items-baseline gap-x-3"><span className="text-[17px] font-semibold">{a.name}</span>{FITS[structure].includes(a.id) && a.open && <span className="text-sm font-medium text-extra-ink">pasuje do {tense.name}</span>}</span>
+                    <span className="flex flex-wrap items-baseline gap-x-3"><span className="text-[17px] font-semibold">{a.name}</span>{(a.id === "time" || FITS[structure].includes(a.id)) && a.open && <span className="text-sm font-medium text-extra-ink">pasuje do {tense.name}</span>}</span>
                   </label>
                   {on ? (
                     <div role="group" aria-label={`${a.name}: słowa do ćwiczenia`} className="mb-2 ml-[34px] flex flex-wrap gap-2" lang="en">

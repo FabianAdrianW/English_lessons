@@ -1,0 +1,81 @@
+@ past_perfect | B1
+
+## time | before | zanim
+? Past Perfect mówi o tym, co było wcześniej. Po before zwykle stoi Past Simple.
+! The dog {had eaten|eat} the invitation [before] we {read|read} it.
+She {had locked|lock} the door [before] she {went|go} to bed. = Zamknęła drzwi, zanim poszła spać.
+We {had finished|finish} dinner [before] the guests {arrived|arrive}. = Skończyliśmy kolację, zanim przyszli goście.
+He {had lived|live} in Rome [before] he {moved|move} here. = Mieszkał w Rzymie, zanim się tu przeprowadził.
+They {had spent|spend} all the money [before] the holiday {started|start}. = Wydali wszystkie pieniądze, zanim zaczęły się wakacje.
+The thief {had left|leave} [before] the police {came|come}. = Złodziej uciekł, zanim przyjechała policja.
+I {had read|read} the book [before] I {saw|see} the film. = Przeczytałem książkę, zanim obejrzałem film.
+My parents {had met|meet} once [before] they {started|start} work together. = Moi rodzice spotkali się raz, zanim zaczęli razem pracować.
+He {hadn't seen|not see} snow [before] he {came|come} to Poland. = Nie widział śniegu, zanim przyjechał do Polski.
+We {hadn't checked|not check} the map [before] we {left|leave}. = Nie sprawdziliśmy mapy, zanim wyjechaliśmy.
+{Had you met|you / meet} her [before] you {got|get} the job? = Znałeś ją, zanim dostałeś tę pracę?
+{Had they tested|they / test} it [before] they {sold|sell} it? = Czy przetestowali to, zanim to sprzedali?
+She {hadn't studied|not study} Polish [before] she {met|meet} him. = Nie uczyła się polskiego, zanim go poznała.
+
+## time | after | po tym jak
+? Po after stoi to, co było wcześniej, więc Past Perfect.
+! [After] he {had apologised|apologise}, he {did|do} it again.
+We {went|go} home [after] we {had eaten|eat}. = Poszliśmy do domu, po tym jak zjedliśmy.
+She {felt|feel} better [after] she {had slept|sleep}. = Poczuła się lepiej, po tym jak się przespała.
+They {called|call} us [after] they {had landed|land}. = Zadzwonili do nas, po tym jak wylądowali.
+The teacher {left|leave} [after] he {had collected|collect} the tests. = Nauczyciel wyszedł, po tym jak zebrał testy.
+The boy {cried|cry} [after] he {had lost|lose} his balloon. = Chłopiec płakał, po tym jak zgubił balon.
+My sister {moved|move} out [after] she {had found|find} a job. = Moja siostra wyprowadziła się, po tym jak znalazła pracę.
+The fans {went|go} crazy [after] we {had scored|score}. = Kibice oszaleli, po tym jak strzeliliśmy gola.
+He {didn't call|not call} [after] he {had arrived|arrive}. = Nie zadzwonił, po tym jak przyjechał.
+I {didn't sleep|not sleep} [after] I {had seen|see} that film. = Nie spałem, po tym jak obejrzałem ten film.
+What {did you do|you / do} [after] you {had read|read} the letter? = Co zrobiłeś, po tym jak przeczytałeś list?
+{Did she cry|she / cry} [after] they {had gone|go}? = Czy płakała, po tym jak odjechali?
+How {did he feel|he / feel} [after] he {had won|win}? = Jak się czuł, po tym jak wygrał?
+
+## time | already | już
+? Coś było zakończone wcześniej, niż się spodziewano. Stoi między had a III formą.
+! When I got to the party, everybody {had|have} [already] {left|leave}.
+The shop {had|have} [already] {closed|close} when we arrived. = Sklep był już zamknięty, kiedy przyjechaliśmy.
+She {had|have} [already] {bought|buy} the same present. = Ona już kupiła taki sam prezent.
+They {had|have} [already] {started|start} when I called. = Już zaczęli, kiedy zadzwoniłem.
+The bird {had|have} [already] {flown|fly} away. = Ptak już odleciał.
+My father {had|have} [already] {paid|pay} the bill. = Mój ojciec już zapłacił rachunek.
+We {had|have} [already] {eaten|eat} when they brought the pizza. = Już zjedliśmy, kiedy przynieśli pizzę.
+The film {had|have} [already] {begun|begin}. = Film już się zaczął.
+You {had|have} [already] {told|tell} everyone. = Już wszystkim powiedziałeś.
+{Had he|he / have} [already] {gone|go} when you called? = Czy już go nie było, kiedy zadzwoniłeś?
+{Had they|they / have} [already] {sold|sell} the house? = Czy już sprzedali dom?
+What {had she|she / have} [already] {done|do}? = Co już zrobiła?
+Where {had he|he / have} [already] {looked|look}? = Gdzie on już szukał?
+
+## time | by the time | zanim, do czasu gdy
+? Do pewnego momentu coś się już stało: by the time + Past Simple, a obok Past Perfect.
+! [By the time] I {found|find} my phone, it {had stopped|stop} ringing.
+The food {had gone|go} cold [by the time] he {came|come}. = Jedzenie wystygło, zanim przyszedł.
+She {had learned|learn} Spanish [by the time] she {was|be} ten. = Nauczyła się hiszpańskiego, zanim skończyła dziesięć lat.
+We {had run|run} out of water [by the time] we {reached|reach} the top. = Skończyła nam się woda, zanim dotarliśmy na szczyt.
+They {had cleaned|clean} everything [by the time] their parents {got|get} back. = Wszystko posprzątali, zanim wrócili rodzice.
+The fire {had destroyed|destroy} the roof [by the time] help {arrived|arrive}. = Ogień zniszczył dach, zanim przybyła pomoc.
+The best seats {had gone|go} [by the time] we {booked|book}. = Najlepsze miejsca były zajęte, zanim zarezerwowaliśmy.
+My brother {had fallen|fall} asleep [by the time] the film {ended|end}. = Mój brat zasnął, zanim film się skończył.
+I {hadn't finished|not finish} [by the time] the bell {rang|ring}. = Nie skończyłem, zanim zadzwonił dzwonek.
+He {hadn't packed|not pack} [by the time] the taxi {came|come}. = Nie spakował się, zanim przyjechała taksówka.
+{Had it stopped|it / stop} raining [by the time] you {left|leave}? = Czy przestało padać, zanim wyszedłeś?
+{Had they decided|they / decide} [by the time] you {called|call}? = Czy podjęli decyzję, zanim zadzwoniłeś?
+What {had you eaten|you / eat} [by the time] we {joined|join} you? = Co zdążyliście zjeść, zanim do was dołączyliśmy?
+
+## time | just | dopiero co
+? Chwilę przed innym zdarzeniem w przeszłości.
+! I {had|have} [just] {washed|wash} the car when it started to rain.
+We {had|have} [just] {sat|sit} down when the lights went out. = Dopiero co usiedliśmy, kiedy zgasło światło.
+She {had|have} [just] {fallen|fall} asleep when the phone rang. = Dopiero co zasnęła, kiedy zadzwonił telefon.
+The train {had|have} [just] {left|leave} when he got there. = Pociąg dopiero co odjechał, kiedy tam dotarł.
+They {had|have} [just] {bought|buy} the house when he lost his job. = Dopiero co kupili dom, kiedy stracił pracę.
+My mother {had|have} [just] {baked|bake} bread when we arrived. = Moja mama dopiero co upiekła chleb, kiedy przyjechaliśmy.
+He {had|have} [just] {started|start} school when they moved. = Dopiero co zaczął szkołę, kiedy się przeprowadzili.
+The match {had|have} [just] {begun|begin} when the rain came. = Mecz dopiero co się zaczął, kiedy zaczęło padać.
+You {had|have} [just] {gone|go} out when she called. = Dopiero co wyszedłeś, kiedy zadzwoniła.
+{Had you|you / have} [just] {woken|wake} up when I knocked? = Dopiero co się obudziłeś, kiedy zapukałem?
+{Had the plane|the plane / have} [just] {landed|land} when it happened? = Czy samolot dopiero co wylądował, kiedy to się stało?
+{Had she|she / have} [just] {arrived|arrive} when you left? = Czy ona dopiero co przyjechała, kiedy wyszedłeś?
+What {had he|he / have} [just] {heard|hear} when he went pale? = Co dopiero co usłyszał, kiedy zbladł?

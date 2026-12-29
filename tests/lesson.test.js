@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from "node:fs";
 import { ADDONS, EXAMPLES, FITS, TENSES } from "../src/data/addons.js";
 import { GRAMMAR_STRUCTURES } from "../src/data/grammar.js";
 import { parseReadings } from "../src/lib/content.js";
-import { blockTasks, buildLesson, checkTask, chunksOf, cleanWords, fromGenerator, isFilled, kindOf, makeTask, parseBank, parseSentence, plain, redraw, sectionState, stepTasks, transform } from "../src/lib/lesson.js";
+import { blockTasks, buildLesson, checkTask, chunksOf, cleanWords, fromGenerator, isFilled, kindOf, makeTask, parseBank, parseSentence, plain, redraw, sectionState, stepTasks, tenseSentences, timeWords, transform, verbsLesson } from "../src/lib/lesson.js";
 import { baseVerb, verbIndex, verbsFromReading } from "../src/lib/verbs.js";
 
 const file = p => readFileSync(new URL(p, import.meta.url), "utf8");
@@ -31,11 +31,28 @@ const model = t => {
   return go(want, left, []);
 };
 
-test("bank Past Simple ma A1, A2 i B1, a w każdym wszystkie dodatki", () => {
-  assert.deepEqual(banks.map(b => `${b.structure} ${b.level}`).sort(), ["past_simple A1", "past_simple A2", "past_simple B1"]);
+const full = banks.filter(b => b.tense.length); // banki ze wszystkimi dodatkami
+const allOf = b => [...b.tense, ...b.words.flatMap(w => w.sentences)];
+
+test("Past Simple ma wszystkie dodatki, a każdy z 8 czasów określenia czasu na każdym swoim poziomie", () => {
+  assert.deepEqual(full.map(b => `${b.structure} ${b.level}`).sort(), ["past_simple A1", "past_simple A2", "past_simple B1"]);
+  const LEVELS = ["A1", "A2", "B1", "B2"];
+  for (const id of ["present_simple", "present_continuous", "past_simple", "past_continuous", "present_perfect", "past_perfect", "future_simple", "going_to", "ps_vs_pc", "past_s_vs_c", "mix"]) {
+    for (const level of LEVELS.slice(LEVELS.indexOf(TENSES.find(t => t.id === id).from))) {
+      const list = timeWords(banks, id, level);
+      assert.ok(list.length >= 3, `${id} ${level}: ${list.length}`);
+      assert.equal(new Set(list.map(w => w.id)).size, list.length, `${id} ${level}`);
+      if (!/vs|mix/.test(id)) assert.ok(tenseSentences(banks, id, level).length >= 35, `${id} ${level}`);
+    }
+  }
+});
+
+test("każde słowo w banku ma zasadę, przykład i co najmniej 12 zdań", () => {
   for (const b of banks) {
-    for (const a of ADDONS) assert.ok(b.words.filter(w => w.addon === a.id).length >= 3, `${b.level} ${a.id}`);
-    assert.ok(b.tense.length >= 40, b.level);
+    if (full.includes(b)) {
+      for (const a of ADDONS) assert.ok(b.words.filter(w => w.addon === a.id).length >= 3, `${b.level} ${a.id}`);
+      assert.ok(b.tense.length >= 40, b.level);
+    }
     for (const w of b.words) {
       assert.ok(w.pl && w.rule !== undefined && w.models.length, w.id);
       assert.ok(w.sentences.length >= 12, `${b.level} ${w.id}: ${w.sentences.length}`);
@@ -58,8 +75,8 @@ test("zdania: czyste znaczniki, tłumaczenie, bez powtórek", () => {
 });
 
 test("zdania nie są z jednego szablonu", () => {
-  for (const b of banks) {
-    const all = [...b.tense, ...b.words.flatMap(w => w.sentences)];
+  for (const b of full) {
+    const all = allOf(b).filter(s => !/^time-/.test(s.word ?? "")); // określenia czasu muszą się powtarzać, bo o nie chodzi
     const count = re => all.filter(s => re.test(s.text)).length;
     assert.ok(count(/\byesterday\b/i) / all.length < 0.03, `${b.level}: za dużo yesterday`);
     const ends = {};
@@ -93,14 +110,14 @@ test("typowe błędy w zadaniach „popraw”", () => {
   assert.equal(wrong("It {hurt|hurt}."), undefined);
 });
 
-// Biblia: każdy temat to pełna lista. Wyjątki wynikają z języka: never i hardly ever nie łączą się z didn't, any nie ma twierdzeń.
-const NO_NEG = ["adv-never", "adv-hardly-ever"], NO_POS = ["adv-any"];
+// Biblia: każdy temat to pełna lista. Wyjątki wynikają z języka: never, rarely, hardly ever, just i already nie mają przeczeń, any i yet nie mają twierdzeń.
+const NO_NEG = ["adv-never", "adv-hardly-ever", "time-never", "time-rarely", "time-just", "time-already"], NO_POS = ["adv-any", "time-yet"];
 
 test("każdy temat ma pełną listę: twierdzenia, przeczenia, pytania, pułapki i tłumaczenia po 5", () => {
   for (const b of banks) {
     const words = Object.fromEntries(ADDONS.map(a => [a.id, b.words.filter(w => w.addon === a.id)]));
     for (const size of [15, 25]) {
-      const lesson = buildLesson({ structure: b.structure, level: b.level, size, tense: b.tense, words, reading: "r", verbs });
+      const lesson = buildLesson({ structure: b.structure, level: b.level, size, tense: tenseSentences(banks, b.structure, b.level), words, reading: readings.find(x => x.structure === b.structure), verbs, banks });
       const lists = lesson.steps.flatMap(s => s.blocks ?? []).filter(x => x.word || x.id === "tense");
       assert.equal(lists.length, b.words.length + 1);
       for (const x of lists) {
@@ -110,7 +127,7 @@ test("każdy temat ma pełną listę: twierdzenia, przeczenia, pytania, pułapki
           assert.equal(s.tasks.length, 5, `${b.level} ${x.id} ${s.id}: ${s.tasks.map(t => t.type)}`);
           assert.equal(new Set(s.tasks.map(t => t.sid)).size, 5, "zdanie powtarza się w dziale");
         }
-        const byId = new Map([...b.tense, ...b.words.flatMap(w => w.sentences)].map(s => [s.id, s]));
+        const byId = new Map(allOf(b).map(s => [s.id, s]));
         for (const k of ["pos", "neg", "que"]) for (const t of x.sections.find(s => s.id === k)?.tasks ?? []) assert.ok(t.type === k || kindOf(byId.get(t.sid)) === k, `${k}: ${t.answer}`);
       }
       const all = lesson.steps.flatMap(stepTasks);
@@ -123,7 +140,7 @@ test("każdy temat ma pełną listę: twierdzenia, przeczenia, pytania, pułapki
 });
 
 test("losowanie: nowe zdania, a błędne wracają", () => {
-  const b = banks.find(x => x.level === "A2");
+  const b = full.find(x => x.level === "A2");
   const word = b.words.find(w => w.label === "when");
   let lesson = buildLesson({ structure: b.structure, level: "A2", tense: b.tense, words: { conj: [word] }, siblings: { conj: b.words.filter(w => w.addon === "conj") }, verbs });
   assert.ok(!lesson.steps.some(s => s.blocks?.some(x => x.id === "conj-mix")), "przy jednym słowie nie ma mieszania");
@@ -145,7 +162,7 @@ test("losowanie: nowe zdania, a błędne wracają", () => {
 });
 
 test("dział opanowany: najwyżej jeden błąd na pięć zadań", () => {
-  const b = banks[0];
+  const b = full[0];
   const lesson = buildLesson({ structure: b.structure, level: b.level, tense: b.tense, verbs });
   const block = lesson.steps[0].blocks[0], section = block.sections[0];
   const with_ = slips => ({ ...lesson, answers: Object.fromEntries(section.tasks.map((t, i) => [t.id, i < slips ? { state: "bad", slip: true } : { state: "ok" }])) });
@@ -181,6 +198,36 @@ test("struktury bez banku zachowują pięć działów arkusza", () => {
 test("katalog dodatków zgadza się ze strukturami", () => {
   assert.deepEqual(TENSES.map(t => t.id).sort(), GRAMMAR_STRUCTURES.map(g => g.id).sort());
   for (const t of TENSES) assert.ok(FITS[t.id].length === 2 && parseSentence(EXAMPLES[t.id]).some(p => p.k === "add"), t.id);
+});
+
+test("zamiana i typowe błędy w pozostałych czasach", () => {
+  const s = (raw, st) => ({ parts: parseSentence(raw), text: plain(parseSentence(raw)), word: null, st, alts: [], pl: "x", id: "x" });
+  const all = (raw, st) => [transform(s(raw, st), "neg", verbs), transform(s(raw, st), "que", verbs), makeTask(s(raw, st), "fix", { verbs })?.wrong];
+  assert.deepEqual(all("My sister {washes|wash} her hair [every day].", "present_simple"), ["My sister doesn't wash her hair every day.", "Does my sister wash her hair every day?", "My sister wash her hair every day."]);
+  assert.deepEqual(all("They {are eating|eat} soup [now].", "present_continuous"), ["They aren't eating soup now.", "Are they eating soup now?", "They are eat soup now."]);
+  assert.deepEqual(all("She {has broken|break} it.", "present_perfect"), ["She hasn't broken it.", "Has she broken it?", "She has broke it."]);
+  assert.deepEqual(all("The train {has|have} [just] {left|leave}.", "present_perfect"), [null, "Has the train just left?", "The train have just left."]);
+  assert.deepEqual(all("It {will rain|rain} [tomorrow].", "future_simple"), ["It won't rain tomorrow.", "Will it rain tomorrow?", "It will rains tomorrow."]);
+  assert.deepEqual(all("We {are going to swim|swim}.", "going_to"), ["We aren't going to swim.", "Are we going to swim?", "We are going swim."]);
+  assert.deepEqual(all("It's the best film I {have|have} [ever] {seen|see}.", "present_perfect").slice(0, 2), [null, null]);
+});
+
+test("czasowniki z czytanki to pełna lista", () => {
+  for (const r of readings) {
+    const lesson = verbsLesson(r, verbs, banks), by = Object.fromEntries(lesson.steps[0].blocks[0].sections.map(x => [x.id, x.tasks]));
+    for (const k of ["neg", "que", "trap", "pl"]) assert.equal(by[k]?.length, 5, `${r.title}: ${k}`);
+    if (r.structure !== "have_got") assert.ok(by.forms.length === 10 && by.mean.length === 10, r.title);
+    const tasks = blockTasks(lesson.steps[0].blocks[0]);
+    assert.equal(new Set(tasks.map(t => t.id)).size, tasks.length);
+    assert.deepEqual(JSON.parse(JSON.stringify(lesson)), lesson);
+    for (const t of tasks) {
+      const answer = t.type === "forms" ? t.forms.map(f => f[0]) : model(t);
+      assert.ok(isFilled(t, answer) && checkTask(t, answer), `${r.title}: ${t.answer}`);
+      if (["translate", "order"].includes(t.type)) assert.ok(t.pl, t.answer);
+    }
+  }
+  const be = { type: "forms", forms: [["was", "were"], ["been"]] };
+  assert.ok(checkTask(be, ["was/were", "been"]) && checkTask(be, ["were, was", "been"]) && !checkTask(be, ["was, went", "been"]));
 });
 
 test("czasowniki z każdej czytanki mają formy i zdanie", () => {

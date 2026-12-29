@@ -10,6 +10,12 @@ export function regularPast(v1, double = false) {
   return v1 + "ed";
 }
 
+export function thirdPerson(v1) {
+  const [head, ...rest] = v1.split(" ");
+  const one = { be: "is", have: "has", do: "does", go: "goes" }[head] ?? (/(s|x|z|ch|sh)$/.test(head) ? head + "es" : /[^aeiou]y$/.test(head) ? head.slice(0, -1) + "ies" : head + "s");
+  return [one, ...rest].join(" ");
+}
+
 const forms = s => s.replace(/_/g, " ").split("/");
 
 export function parseVerbs(raw) {

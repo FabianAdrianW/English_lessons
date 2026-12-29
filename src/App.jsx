@@ -104,7 +104,7 @@ export default function App() {
         <Worksheet stats={stats} updateStats={updateStats} openReadings={structure => { setFilter({ level: "all", structure }); window.location.hash = "czytanki"; }} />
       )}
       {view === "czytanki" && (verbsOf
-        ? <VerbsPage key={verbsOf.id} reading={verbsOf} index={VERBS} />
+        ? <VerbsPage key={verbsOf.id} reading={verbsOf} verbs={VERBS} banks={BANKS} />
         : reading
           ? <ReadingView key={reading.id} reading={reading} readings={readings} stats={stats} updateStats={updateStats} verbs={VERBS} onRemove={id => { window.location.hash = "czytanki"; removeReading(id); }} />
           : <ReadingList readings={readings} stats={stats} filter={filter} setFilter={setFilter} onGenerated={r => { addReading(r); window.location.hash = `r-${r.id}`; }} />)}

@@ -11,8 +11,10 @@ Zasady, którymi kierujemy się przy każdej zmianie w aplikacji. Jeśli pomysł
 5. **Zdania się losuje.** Każde losowanie daje nowy zestaw.
 6. **Jedna rzecz naraz.** Najpierw „but”, potem „because”, dopiero na końcu razem.
 7. **Zdania są życiowe i różne.** Żadnych szablonów w rodzaju „every day” i „yesterday” w każdym zdaniu.
-8. **Uczymy całego języka.** Gramatyka czasu idzie razem ze słownictwem, spójnikami, idiomami i czytaniem.
-9. **Na lekcji widać, co było.** Lista kroków i podsumowanie są czytelne, ale historii nie zapisujemy.
+8. **Każdy czas ma swoje określenia czasu.** „Before school”, „as soon as”, „already”, „by Friday”: to osobny dodatek „Określenia czasu” w każdym czasie, a każde słowo ma pełną listę zadań.
+9. **Czasowniki z czytanki to też pełna lista.** Nie pojedyncza karta, tylko wiele zadań pod sobą.
+10. **Uczymy całego języka.** Gramatyka czasu idzie razem ze słownictwem, spójnikami, idiomami i czytaniem.
+11. **Na lekcji widać, co było.** Lista kroków i podsumowanie są czytelne, ale historii nie zapisujemy.
 
 ## Jak wygląda lista
 
@@ -28,8 +30,26 @@ Kolejność działów jest zawsze ta sama, po 5 zadań w dziale.
 
 - Długość do wyboru: **25 zadań** (wszystkie działy) albo **15 zadań** (działy 1–3).
 - Po słowach z jednego dodatku jest lista „wszystkie razem”, a po wszystkich dodatkach „Wszystko razem”, po 10 zadań.
-- Dział znika tylko wtedy, gdy wymusza to język: „never” i „hardly ever” nie mają przeczeń z didn't, „any” nie ma twierdzeń.
-- W czasach bez własnego banku działy i tytuły są takie jak w Szybkim arkuszu.
+- Dział znika tylko wtedy, gdy wymusza to język: „never”, „rarely”, „hardly ever”, „just” i „already” nie mają przeczeń, „any” i „yet” nie mają twierdzeń.
+- „Sam czas” bierze własne zdania czasu, a gdy ich nie ma, zdania z określeniami czasu.
+- W strukturach bez własnego banku działy i tytuły są takie jak w Szybkim arkuszu.
+
+## Czasowniki z czytanki
+
+Ta sama lista z losowaniem i opanowaniem, w lekcji i prosto z czytanki.
+
+| Dział | Lista 25 | Lista 15 |
+| --- | --- | --- |
+| Trzy formy | 10 | 10 |
+| Znaczenie (z polskiego na pierwszą formę) | 10 | 5 |
+| Zdania z tekstu (luka) | 10 | 5 |
+| Przeczenia | 5 | 5 |
+| Pytania | 5 | 5 |
+| Pułapki | 5 | – |
+| Z polskiego na angielski | 5 | – |
+
+- Najpierw czasowniki nieregularne.
+- Zdania są z czytanki. Gdy przeczeń, pytań lub tłumaczeń jest w niej za mało, dochodzą zdania z banku z tymi samymi czasownikami.
 
 ## Losowanie
 

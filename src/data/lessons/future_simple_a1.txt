@@ -1,0 +1,65 @@
+@ future_simple | A1
+
+## time | tomorrow | jutro
+? Też: tomorrow morning, tomorrow evening. Bez in i bez on.
+! I {will eat|eat} the last biscuit [tomorrow].
+It {will rain|rain} [tomorrow]. = Jutro będzie padać.
+Mum {will help|help} you [tomorrow]. = Mama ci jutro pomoże.
+We {will see|see} the giraffes [tomorrow]. = Jutro zobaczymy żyrafy.
+The shop {will open|open} at nine [tomorrow]. = Jutro sklep otworzy się o dziewiątej.
+They {will come|come} back [tomorrow evening]. = Wrócą jutro wieczorem.
+My brother {will be|be} seven [tomorrow]. = Mój brat skończy jutro siedem lat.
+She {will call|call} you [tomorrow]. = Ona jutro do ciebie zadzwoni.
+I {won't be|not be} at school [tomorrow]. = Jutro nie będzie mnie w szkole.
+We {won't have|not have} English [tomorrow]. = Jutro nie będziemy mieć angielskiego.
+{Will you play|you / play} with me [tomorrow]? = Pobawisz się ze mną jutro?
+What {will he cook|he / cook} [tomorrow]? = Co on jutro ugotuje?
+They {won't believe|not believe} me [tomorrow]. = Jutro mi nie uwierzą.
+
+## time | soon | wkrótce, niedługo
+? Za jakiś krótki czas. Stoi na końcu zdania.
+! Dinner {will be|be} ready [soon], so don't eat the dog's food.
+The rain {will stop|stop} [soon]. = Deszcz wkrótce przestanie padać.
+We {will be|be} home [soon]. = Wkrótce będziemy w domu.
+Dad {will come|come} back [soon]. = Tata wkrótce wróci.
+You {will feel|feel} better [soon]. = Wkrótce poczujesz się lepiej.
+The baby {will walk|walk} [soon]. = Dziecko niedługo zacznie chodzić.
+They {will find|find} your cat [soon]. = Wkrótce znajdą twojego kota.
+The show {will start|start} [soon]. = Przedstawienie wkrótce się zacznie.
+The snow {won't melt|not melt} [soon]. = Śnieg nieprędko stopnieje.
+She {won't forget|not forget} it [soon]. = Nieprędko o tym zapomni.
+{Will the bus be|the bus / be} here [soon]? = Czy autobus niedługo tu będzie?
+{Will you visit|you / visit} us [soon]? = Odwiedzisz nas niedługo?
+When {will you be|you / be} ready? I must go [soon]. = Kiedy będziesz gotowy? Niedługo muszę iść.
+
+## time | next week | w przyszłym tygodniu
+? Next + okres, bez in i bez the: next month, next year, next summer.
+! I {will be|be} famous [next year].
+We {will have|have} a new teacher [next week]. = W przyszłym tygodniu będziemy mieć nową nauczycielkę.
+My sister {will start|start} school [next year]. = Moja siostra pójdzie w przyszłym roku do szkoły.
+They {will visit|visit} us [next summer]. = Odwiedzą nas w przyszłe lato.
+The zoo {will get|get} a panda [next month]. = W przyszłym miesiącu zoo dostanie pandę.
+Grandpa {will be|be} eighty [next week]. = W przyszłym tygodniu dziadek skończy osiemdziesiąt lat.
+You {will win|win} [next time]. = Następnym razem wygrasz.
+Our team {will play|play} in Gdynia [next Friday]. = W przyszły piątek nasza drużyna zagra w Gdyni.
+I {won't be|not be} here [next week]. = Nie będzie mnie tu w przyszłym tygodniu.
+They {won't go|not go} to the sea [next summer]. = W przyszłe lato nie pojadą nad morze.
+{Will you be|you / be} in my class [next year]? = Będziesz w przyszłym roku w mojej klasie?
+Where {will she live|she / live} [next year]? = Gdzie ona będzie mieszkać w przyszłym roku?
+The baby {won't sleep|not sleep} in this bed [next year]. = W przyszłym roku dziecko nie będzie spało w tym łóżku.
+
+## time | later | później
+? Nie teraz, tylko za jakiś czas tego samego dnia. Pożegnanie: See you later!
+! I {will clean|clean} my room [later], I promise!
+We {will talk|talk} about it [later]. = Porozmawiamy o tym później.
+She {will do|do} her homework [later]. = Ona odrobi lekcje później.
+Dad {will fix|fix} the lamp [later]. = Tata naprawi lampę później.
+The boys {will wash|wash} the car [later]. = Chłopcy umyją samochód później.
+You {will understand|understand} it [later]. = Zrozumiesz to później.
+They {will bring|bring} the cake [later]. = Przyniosą tort później.
+The sun {will come|come} out [later]. = Później wyjdzie słońce.
+I {won't have|not have} time [later]. = Później nie będę mieć czasu.
+He {won't remember|not remember} this [later]. = Później nie będzie tego pamiętał.
+{Will you call|you / call} me [later]? = Zadzwonisz do mnie później?
+What {will we eat|we / eat} [later]? = Co zjemy później?
+Where {will they sleep|they / sleep} [later]? = Gdzie oni będą później spać?

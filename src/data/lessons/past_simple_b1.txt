@@ -690,3 +690,55 @@ The cat {looked|look} [under the weather]. = Kot wyglądał na chorego.
 She {didn't feel|not feel} [under the weather] at all. = Wcale nie czuła się chora.
 {Were you|you / be} [under the weather] last week? = Byłeś w zeszłym tygodniu trochę chory?
 {Was the teacher|the teacher / be} [under the weather]? = Czy nauczycielka była nie w formie?
+
+## time | at first | na początku
+? Najpierw było tak, a potem się zmieniło. To nie to samo co first (po pierwsze, najpierw).
+! I {thought|think} he was a waiter [at first].
+We {didn't recognise|not recognise} her [at first]. = Na początku jej nie poznaliśmy.
+The new job {was|be} hard [at first]. = Nowa praca była na początku trudna.
+She {refused|refuse} to talk to us [at first]. = Na początku nie chciała z nami rozmawiać.
+The dog {hated|hate} the cat [at first]. = Na początku pies nie znosił kota.
+They {lived|live} in a caravan [at first]. = Na początku mieszkali w przyczepie.
+He {seemed|seem} quite shy [at first]. = Na początku wydawał się dość nieśmiały.
+You {made|make} the same mistakes [at first]. = Na początku robiłeś te same błędy.
+The doctors {believed|believe} her story [at first]. = Na początku lekarze wierzyli w jej historię.
+I {didn't enjoy|not enjoy} the course [at first]. = Na początku kurs mi się nie podobał.
+What {did they offer|they / offer} you [at first]? = Co ci zaproponowali na początku?
+{Were you|you / be} nervous [at first]? = Czy na początku się denerwowałeś?
+Why {did he hide|he / hide} the letter [at first]? = Dlaczego na początku ukrył list?
+
+## time | in the end | w końcu, ostatecznie
+? Wynik po wielu próbach albo po długim czasie. At the end (of the film) to co innego: na końcu czegoś.
+! We {tried|try} three hotels, and [in the end] we {slept|sleep} in the car.
+They {sold|sell} the house [in the end]. = Ostatecznie sprzedali dom.
+She {married|marry} his brother [in the end]. = W końcu wyszła za jego brata.
+The police {found|find} the painting [in the end]. = W końcu policja znalazła obraz.
+He {admitted|admit} everything [in the end]. = Ostatecznie przyznał się do wszystkiego.
+We {took|take} the later train [in the end]. = Ostatecznie pojechaliśmy późniejszym pociągiem.
+The company {paid|pay} for the damage [in the end]. = Ostatecznie firma zapłaciła za szkody.
+You {were|be} right [in the end]. = W końcu miałeś rację.
+I {didn't buy|not buy} the car [in the end]. = Ostatecznie nie kupiłem samochodu.
+They {didn't get|not get} divorced [in the end]. = Ostatecznie się nie rozwiedli.
+Who {won|win} [in the end]? = Kto ostatecznie wygrał?
+What {did you decide|you / decide} [in the end]? = Co ostatecznie postanowiłeś?
+She {didn't accept|not accept} the job [in the end]. = Ostatecznie nie przyjęła tej pracy.
+
+## time | once | kiedyś, pewnego razu
+? Jeden raz w przeszłości, bez podania kiedy.
+! I [once] {shared|share} a taxi with a goat.
+My uncle [once] {met|meet} the president. = Mój wujek spotkał kiedyś prezydenta.
+She [once] {lived|live} on a boat. = Mieszkała kiedyś na łodzi.
+We [once] {got|get} lost in our own street. = Zgubiliśmy się kiedyś na własnej ulicy.
+He [once] {worked|work} as a clown. = Pracował kiedyś jako klaun.
+[Once], a bird {flew|fly} into our classroom. = Pewnego razu do naszej klasy wleciał ptak.
+They [once] {had|have} a pet crocodile. = Mieli kiedyś oswojonego krokodyla.
+I [once] {didn't speak|not speak} for a whole day. = Kiedyś nie odzywałem się przez cały dzień.
+[Once], the pilot {didn't come|not come}. = Pewnego razu pilot nie przyszedł.
+He [once] {didn't recognise|not recognise} his own wife. = Kiedyś nie poznał własnej żony.
+We [once] {didn't have|not have} water for a week. = Kiedyś przez tydzień nie mieliśmy wody.
+[Once], she {didn't leave|not leave} a tip and felt terrible. = Pewnego razu nie zostawiła napiwku i czuła się okropnie.
+{Did you|you / do} [once] {work|work} in a zoo? = Pracowałeś kiedyś w zoo?
+{Was this|this / be} [once] a cinema? = Czy było tu kiedyś kino?
+{Did they|they / do} [once] {own|own} this castle? = Czy ten zamek kiedyś do nich należał?
+{Did he|he / do} [once] {play|play} for Poland? = Czy grał kiedyś w reprezentacji Polski?
+{Were you|you / be} [once] neighbours? = Byliście kiedyś sąsiadami?

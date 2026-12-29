@@ -1,0 +1,86 @@
+@ future_simple | A2
+
+## time | in two days | za dwa dni
+? In + długość czasu znaczy „za”: in an hour, in a week, in ten years.
+! The pizza {will be|be} here [in] twenty minutes.
+We {will land|land} [in] half an hour. = Wylądujemy za pół godziny.
+She {will finish|finish} university [in] two years. = Skończy studia za dwa lata.
+The doctor {will see|see} you [in] ten minutes. = Lekarz przyjmie pana za dziesięć minut.
+They {will be|be} back [in] a week. = Wrócą za tydzień.
+Your tooth {will stop|stop} hurting [in] an hour. = Ząb przestanie cię boleć za godzinę.
+The shop {will close|close} [in] five minutes. = Sklep zamknie się za pięć minut.
+My parents {will retire|retire} [in] three years. = Moi rodzice przejdą na emeryturę za trzy lata.
+The ice {won't melt|not melt} [in] an hour. = Lód nie stopi się za godzinę.
+I {won't be|not be} ready [in] five minutes. = Nie będę gotowy za pięć minut.
+Where {will you be|you / be} [in] ten years? = Gdzie będziesz za dziesięć lat?
+{Will it be|it / be} ready [in] two days? = Czy to będzie gotowe za dwa dni?
+She {won't remember|not remember} it [in] a month. = Za miesiąc nie będzie tego pamiętać.
+
+## time | probably | prawdopodobnie, pewnie
+? Stoi po will, ale przed won't: will probably come, probably won't come.
+! My cat <will probably sleep|probably / sleep> through the storm.
+We <will probably be|probably / be> late. = Pewnie się spóźnimy.
+She <will probably win|probably / win>. = Ona prawdopodobnie wygra.
+It <will probably snow|probably / snow> tonight. = W nocy pewnie będzie padać śnieg.
+They <will probably say|probably / say> no. = Pewnie odmówią.
+I <will probably stay|probably / stay> at home. = Pewnie zostanę w domu.
+Dad <will probably forget|probably / forget> the milk. = Tata pewnie zapomni o mleku.
+He <probably won't come|probably / not come>. = On prawdopodobnie nie przyjdzie.
+We <probably won't need|probably / not need> an umbrella. = Pewnie nie będziemy potrzebować parasola.
+The bus <probably won't wait|probably / not wait>. = Autobus prawdopodobnie nie zaczeka.
+They <probably won't notice|probably / not notice>. = Pewnie nie zauważą.
+I <probably won't sleep|probably / not sleep> tonight. = Pewnie nie zasnę dziś w nocy.
+{Will it|it / will} [probably] {rain|rain}? = Czy pewnie będzie padać?
+{Will he|he / will} [probably] {be|be} angry? = Czy on pewnie będzie zły?
+{Will they|they / will} [probably] {move|move}? = Czy oni się pewnie przeprowadzą?
+{Will she|she / will} [probably] {pass|pass} the exam? = Czy ona pewnie zda egzamin?
+{Will we|we / will} [probably] {lose|lose}? = Czy pewnie przegramy?
+
+## time | one day | pewnego dnia, kiedyś
+? Kiedyś w przyszłości, nie wiadomo kiedy.
+! I {will buy|buy} this whole street [one day].
+You {will thank|thank} me [one day]. = Kiedyś mi podziękujesz.
+She {will be|be} a great doctor [one day]. = Pewnego dnia będzie wspaniałą lekarką.
+We {will travel|travel} around the world [one day]. = Pewnego dnia pojedziemy dookoła świata.
+They {will tell|tell} their children this story [one day]. = Pewnego dnia opowiedzą tę historię swoim dzieciom.
+The old bridge {will fall|fall} [one day]. = Pewnego dnia stary most runie.
+Robots {will do|do} all the housework [one day]. = Pewnego dnia roboty będą robić wszystkie prace domowe.
+[One day] we {won't need|not need} cars. = Kiedyś nie będziemy potrzebować samochodów.
+[One day] he {won't be|not be} so lucky. = Pewnego dnia nie będzie miał takiego szczęścia.
+[One day] you {won't believe|not believe} this photo. = Kiedyś nie uwierzysz w to zdjęcie.
+[One day] they {won't live|not live} here. = Kiedyś nie będą tu mieszkać.
+[One day] she {won't ask|not ask} me for money. = Pewnego dnia nie poprosi mnie o pieniądze.
+{Will people live|people / live} on Mars [one day]? = Czy ludzie będą kiedyś mieszkać na Marsie?
+{Will you teach|you / teach} me [one day]? = Nauczysz mnie kiedyś?
+
+## time | when | kiedy, gdy (w przyszłości)
+? Po when nie ma will, choć mówimy o przyszłości: when I get home.
+! I {will call|call} you [when] I {find|find} my phone.
+We {will eat|eat} [when] Dad {comes|come} home. = Zjemy, kiedy tata wróci do domu.
+She {will be|be} happy [when] she {sees|see} this. = Ucieszy się, kiedy to zobaczy.
+They {will help|help} us [when] they {have|have} time. = Pomogą nam, kiedy będą mieć czas.
+The dog {will bark|bark} [when] the postman {comes|come}. = Pies zaszczeka, kiedy przyjdzie listonosz.
+You {will understand|understand} [when] you {are|be} older. = Zrozumiesz, kiedy będziesz starszy.
+My brother {will buy|buy} a car [when] he {gets|get} a job. = Mój brat kupi samochód, kiedy dostanie pracę.
+The kids {will cry|cry} [when] we {leave|leave}. = Dzieci będą płakać, kiedy wyjdziemy.
+I {won't tell|not tell} her [when] she {calls|call}. = Nie powiem jej, kiedy zadzwoni.
+He {won't be|not be} there [when] you {arrive|arrive}. = Nie będzie go tam, kiedy przyjedziesz.
+What {will you do|you / do} [when] you {finish|finish} school? = Co zrobisz, kiedy skończysz szkołę?
+{Will you wave|you / wave} [when] the train {leaves|leave}? = Pomachasz, kiedy odjedzie pociąg?
+Where {will you live|you / live} [when] you {are|be} old? = Gdzie będziesz mieszkać, kiedy będziesz stary?
+
+## time | before | zanim (w przyszłości)
+? Po before też nie ma will: before you go, before it starts.
+! I {will hide|hide} the chocolate [before] the kids {wake|wake} up.
+We {will clean|clean} the house [before] they {arrive|arrive}. = Posprzątamy dom, zanim przyjadą.
+She {will call|call} you [before] she {leaves|leave}. = Zadzwoni do ciebie, zanim wyjdzie.
+Mum {will check|check} your homework [before] you {go|go} out. = Mama sprawdzi twoje lekcje, zanim wyjdziesz.
+They {will fix|fix} the roof [before] winter {comes|come}. = Naprawią dach, zanim przyjdzie zima.
+You {will need|need} a ticket [before] you {get|get} on. = Będziesz potrzebować biletu, zanim wsiądziesz.
+The teacher {will explain|explain} the rules [before] we {start|start}. = Nauczyciel wyjaśni zasady, zanim zaczniemy.
+I {will finish|finish} this [before] I {go|go} home. = Skończę to, zanim pójdę do domu.
+We {won't eat|not eat} [before] everybody {sits|sit} down. = Nie będziemy jeść, zanim wszyscy usiądą.
+He {won't sign|not sign} it [before] he {reads|read} it. = Nie podpisze tego, zanim to przeczyta.
+{Will you help|you / help} me [before] you {leave|leave}? = Pomożesz mi, zanim wyjdziesz?
+What {will she do|she / do} [before] the party {starts|start}? = Co ona zrobi, zanim zacznie się impreza?
+They {won't leave|not leave} [before] the rain {stops|stop}. = Nie wyjdą, zanim deszcz nie przestanie padać.

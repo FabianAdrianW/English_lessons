@@ -6,12 +6,12 @@ Aplikacja do ćwiczenia angielskiego dla Polaków, poziomy A1–B2. Interfejs po
 
 | Zakładka | Co robi |
 | --- | --- |
-| Lekcja | wybierasz poziom, czas i do 3 dodatków (spójniki, przeciwieństwa, przyimki, modalne, zwroty, phrasal verbs, idiomy…). Czas i każde słowo dostają listę 15 lub 25 losowanych zadań: twierdzenia, przeczenia, pytania, pułapki, z polskiego. Potem czytanka, czasowniki z czytanki i podsumowanie |
+| Lekcja | wybierasz poziom, czas i do 3 dodatków (określenia czasu, spójniki, przeciwieństwa, przyimki, modalne, zwroty, phrasal verbs, idiomy…). Czas i każde słowo dostają listę 15 lub 25 losowanych zadań: twierdzenia, przeczenia, pytania, pułapki, z polskiego. Potem czytanka, czasowniki z czytanki i podsumowanie |
 | Czytanki | 92 teksty przypisane do struktury i poziomu: tłumaczenie po dotknięciu, podświetlanie czasowników i spójników, luki, prawda/fałsz, pisanie, ćwiczenie czasowników z tekstu |
 | Słownictwo | test i tabela 100 czasowników, 108 par przymiotników |
 | Szybki arkusz | 18 struktur, losowane arkusze po 25 lub 30 zadań do ćwiczenia samych form |
 
-Bank własnych zdań do dodatków jest dla Past Simple (A1, A2, B1). Dla pozostałych czasów zdania układa Claude w artefakcie i zapisuje na koncie.
+Określenia czasu mają własny bank zdań w 8 czasach (na B2 działają słowa z B1), a porównania i Mega Mix biorą je z tych czasów. Pozostałe dodatki mają bank dla Past Simple (A1, A2, B1). Resztę zdań układa Claude w artefakcie i zapisuje na koncie.
 
 ## Dwa sposoby działania
 
@@ -50,7 +50,7 @@ The dog {hid|hide} [when] the storm {started|start}. = Pies schował się, kiedy
 - `{forma|podpowiedź}` czas, `[słowo]` dodatek, `<got up|get up>` jedno i drugie naraz.
 - `## dodatek | słowo | znaczenie`. Id dodatków są w `src/data/addons.js`. Słowo potrzebuje co najmniej 12 zdań: twierdzeń, przeczeń i pytań.
 - `=` tłumaczenie, `~` inna poprawna odpowiedź, `&` zdania do połączenia w jedno.
-- Luki, rozsypanka, tłumaczenie, wybór, „popraw błąd”, a w Past Simple także zamiana na przeczenie i pytanie powstają same z jednego zdania.
+- Luki, rozsypanka, tłumaczenie, wybór, „popraw błąd”, zamiana na przeczenie i pytanie powstają same z jednego zdania.
 
 **Czasownik** – `src/data/verbs-extra.txt`: `bite bit bitten = gryźć`, regularne `bake = piec`.
 

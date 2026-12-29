@@ -1,0 +1,65 @@
+@ future_simple | B1
+
+## time | as soon as | gdy tylko
+? Po as soon as nie ma will: as soon as I know.
+! I {will leave|leave} [as soon as] they {start|start} singing.
+We {will let|let} you know [as soon as] we {decide|decide}. = Damy ci znać, gdy tylko zdecydujemy.
+She {will feel|feel} better [as soon as] she {takes|take} the medicine. = Poczuje się lepiej, gdy tylko weźmie lekarstwo.
+They {will move|move} [as soon as] the house {is|be} ready. = Przeprowadzą się, gdy tylko dom będzie gotowy.
+The baby {will cry|cry} [as soon as] you {stop|stop} rocking him. = Dziecko zapłacze, gdy tylko przestaniesz je kołysać.
+The company {will pay|pay} you [as soon as] you {sign|sign} the contract. = Firma ci zapłaci, gdy tylko podpiszesz umowę.
+My father {will apologise|apologise} [as soon as] he {calms|calm} down. = Mój ojciec przeprosi, gdy tylko się uspokoi.
+You {will recognise|recognise} her [as soon as] you {see|see} her. = Rozpoznasz ją, gdy tylko ją zobaczysz.
+I {won't leave|not leave} [as soon as] the film {ends|end}. = Nie wyjdę zaraz po zakończeniu filmu.
+They {won't answer|not answer} [as soon as] you {write|write}. = Nie odpowiedzą zaraz po tym, jak napiszesz.
+{Will you call|you / call} me [as soon as] you {land|land}? = Zadzwonisz do mnie, gdy tylko wylądujesz?
+{Will he tell|he / tell} us [as soon as] he {knows|know}? = Powie nam, gdy tylko będzie wiedział?
+What {will you buy|you / buy} [as soon as] you {get|get} paid? = Co kupisz, gdy tylko dostaniesz wypłatę?
+
+## time | until | dopóki nie, aż
+? Po until nie ma will ani not: until she calls (dopóki nie zadzwoni).
+! We {will stay|stay} here [until] someone {admits|admit} it.
+I {will wait|wait} [until] you {are|be} ready. = Zaczekam, aż będziesz gotowy.
+She {will work|work} [until] she {is|be} sixty-five. = Będzie pracować, aż skończy sześćdziesiąt pięć lat.
+They {will search|search} [until] they {find|find} him. = Będą szukać, aż go znajdą.
+The dog {will sit|sit} by the door [until] you {come|come} back. = Pies będzie siedział przy drzwiach, aż wrócisz.
+We {will practise|practise} [until] it {sounds|sound} good. = Będziemy ćwiczyć, aż zabrzmi to dobrze.
+I {won't say|not say} anything [until] my lawyer {arrives|arrive}. = Nic nie powiem, dopóki nie przyjedzie mój prawnik.
+He {won't stop|not stop} [until] he {wins|win}. = Nie przestanie, dopóki nie wygra.
+They {won't open|not open} the gate [until] it {is|be} safe. = Nie otworzą bramy, dopóki nie będzie bezpiecznie.
+She {won't sleep|not sleep} [until] you {call|call}. = Nie zaśnie, dopóki nie zadzwonisz.
+We {won't know|not know} [until] we {try|try}. = Nie dowiemy się, dopóki nie spróbujemy.
+{Will you stay|you / stay} [until] the end of the month? = Zostaniesz do końca miesiąca?
+{Will they wait|they / wait} [until] we {get|get} there? = Zaczekają, aż tam dotrzemy?
+
+## time | by Friday | do piątku
+? By = nie później niż: by Friday, by six o'clock, by the end of the year.
+! The painters {will finish|finish} [by] Friday, or so they say.
+I {will send|send} you the report [by] noon. = Wyślę ci raport do południa.
+We {will know|know} the results [by] Monday. = Będziemy znać wyniki do poniedziałku.
+She {will lose|lose} her voice [by] the end of the week. = Do końca tygodnia straci głos.
+The snow {will be|be} gone [by] April. = Do kwietnia śniegu już nie będzie.
+They {will build|build} the bridge [by] 2030. = Zbudują most do 2030 roku.
+The meeting {will be|be} over [by] five o'clock. = Zebranie skończy się do piątej.
+You {will speak|speak} fluent Spanish [by] summer. = Do lata będziesz płynnie mówić po hiszpańsku.
+I {won't finish|not finish} it [by] tomorrow. = Nie skończę tego do jutra.
+The parts {won't arrive|not arrive} [by] Tuesday. = Części nie dotrą do wtorku.
+{Will you be|you / be} back [by] ten? = Wrócisz do dziesiątej?
+{Will they repair|they / repair} it [by] the weekend? = Czy naprawią to do weekendu?
+He {won't recover|not recover} [by] the final. = Nie wróci do zdrowia do finału.
+
+## time | in the future | w przyszłości
+? Ogólnie o przyszłości, bez konkretnej daty.
+! People {will laugh|laugh} at our phones [in the future].
+Cars {will drive|drive} themselves [in the future]. = W przyszłości samochody będą jeździć same.
+We {will eat|eat} more insects [in the future]. = W przyszłości będziemy jeść więcej owadów.
+The city {will need|need} more trees [in the future]. = W przyszłości miasto będzie potrzebować więcej drzew.
+Doctors {will use|use} robots every day [in the future]. = W przyszłości lekarze będą codziennie używać robotów.
+Our children {will have|have} different jobs [in the future]. = W przyszłości nasze dzieci będą wykonywać inne zawody.
+Water {will cost|cost} more than petrol [in the future]. = W przyszłości woda będzie droższa niż benzyna.
+You {will regret|regret} this decision [in the future]. = W przyszłości pożałujesz tej decyzji.
+Shops {won't accept|not accept} cash [in the future]. = W przyszłości sklepy nie będą przyjmować gotówki.
+I {won't make|not make} that mistake [in the future]. = W przyszłości nie popełnię tego błędu.
+{Will schools have|schools / have} teachers [in the future]? = Czy w przyszłości w szkołach będą nauczyciele?
+How {will we travel|we / travel} [in the future]? = Jak będziemy podróżować w przyszłości?
+Nobody will write letters, and we {won't need|not need} stamps [in the future]. = W przyszłości nikt nie będzie pisał listów i nie będziemy potrzebować znaczków.

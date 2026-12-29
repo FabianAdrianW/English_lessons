@@ -1,0 +1,69 @@
+@ present_continuous | A1
+
+## time | now | teraz
+? Mówi, że coś dzieje się w tej chwili. Najczęściej stoi na końcu zdania.
+! Dad {is dancing|dance} in the kitchen [now].
+The baby {is sleeping|sleep} [now]. = Dziecko teraz śpi.
+We {are waiting|wait} for the bus [now]. = Czekamy teraz na autobus.
+My sister {is painting|paint} her nails [now]. = Moja siostra maluje teraz paznokcie.
+They {are eating|eat} ice cream [now]. = Jedzą teraz lody.
+The cat {is sitting|sit} on my homework [now]. = Kot siedzi teraz na mojej pracy domowej.
+You {are standing|stand} on my foot [now]! = Stoisz mi teraz na stopie!
+Grandma {is making|make} soup [now]. = Babcia robi teraz zupę.
+It {is raining|rain} [now]. = Teraz pada.
+I {am not playing|not play} [now]. = Teraz nie gram.
+The boys {aren't listening|not listen} [now]. = Chłopcy teraz nie słuchają.
+What {are you doing|you / do} [now]? = Co teraz robisz?
+{Is he working|he / work} [now]? = Czy on teraz pracuje?
+
+## time | at the moment | w tej chwili
+? Znaczy to samo co now, ale brzmi trochę poważniej.
+! Mr Fox {is hiding|hide} in our garden [at the moment].
+Mum {is talking|talk} on the phone [at the moment]. = Mama rozmawia w tej chwili przez telefon.
+We {are having|have} lunch [at the moment]. = Jemy w tej chwili obiad.
+The teacher {is writing|write} on the board [at the moment]. = Nauczycielka pisze w tej chwili na tablicy.
+They {are swimming|swim} in the lake [at the moment]. = Pływają w tej chwili w jeziorze.
+My brother {is having|have} a shower [at the moment]. = Mój brat bierze w tej chwili prysznic.
+The dog {is looking|look} for its ball [at the moment]. = Pies szuka w tej chwili swojej piłki.
+She {is wearing|wear} my coat [at the moment]. = Ona ma w tej chwili na sobie mój płaszcz.
+The lift {isn't working|not work} [at the moment]. = Winda w tej chwili nie działa.
+I {am not using|not use} the computer [at the moment]. = W tej chwili nie używam komputera.
+Who {is singing|sing} [at the moment]? = Kto w tej chwili śpiewa?
+{Are they fighting|they / fight} [at the moment]? = Czy oni się w tej chwili biją?
+Mum {isn't driving|not drive} [at the moment]. = Mama w tej chwili nie prowadzi.
+
+## time | today | dzisiaj
+? Z Present Continuous mówi, że dziś jest inaczej niż zwykle.
+! I {am wearing|wear} two different socks [today].
+We {are learning|learn} about whales [today]. = Uczymy się dziś o wielorybach.
+Dad {is cooking|cook} dinner [today]. = Tata gotuje dziś obiad.
+The sun {is shining|shine} [today]. = Dziś świeci słońce.
+My friends {are playing|play} at my house [today]. = Moi przyjaciele bawią się dziś u mnie.
+She {is helping|help} Grandpa [today]. = Ona pomaga dziś dziadkowi.
+Our team {is wearing|wear} red [today]. = Nasza drużyna gra dziś na czerwono.
+They {are going|go} to school by bike [today]. = Jadą dziś do szkoły na rowerach.
+He {isn't eating|not eat} much [today]. = On dziś niewiele je.
+We {aren't having|not have} a test [today]. = Nie piszemy dziś testu.
+{Are you feeling|you / feel} better [today]? = Czujesz się dziś lepiej?
+Why {is she wearing|she / wear} a hat [today]? = Dlaczego ma dziś na sobie kapelusz?
+What {are you eating|you / eat} [today]? = Co dzisiaj jesz?
+
+## time | Look! | Patrz!
+? Look! i Listen! zapowiadają coś, co dzieje się właśnie teraz.
+! [Look!] A monkey {is driving|drive} a car!
+[Look!] The snowman {is melting|melt}. = Patrz! Bałwan się topi.
+[Listen!] Somebody {is crying|cry}. = Posłuchaj! Ktoś płacze.
+[Look!] Those ducks {are crossing|cross} the road. = Patrz! Te kaczki przechodzą przez ulicę.
+[Listen!] The phone {is ringing|ring}. = Posłuchaj! Dzwoni telefon.
+[Look!] Your ice cream {is falling|fall}! = Patrz! Spadają ci lody!
+[Look!] They {are waving|wave} at us. = Patrz! Machają do nas.
+[Look!] He {isn't wearing|not wear} any shoes. = Patrz! On nie ma butów.
+[Look!] The dog {isn't eating|not eat} its food. = Patrz! Pies nie je swojej karmy.
+[Listen!] They {aren't singing|not sing} in Polish. = Posłuchaj! Oni nie śpiewają po polsku.
+[Look!] The cars {aren't moving|not move}. = Patrz! Samochody się nie ruszają.
+[Look!] She {isn't holding|not hold} the rope. = Patrz! Ona nie trzyma liny.
+[Look!] What {is that man doing|that man / do}? = Patrz! Co robi ten mężczyzna?
+[Listen!] {Is the baby laughing|the baby / laugh}? = Posłuchaj! Czy dziecko się śmieje?
+[Look!] {Are they dancing|they / dance}? = Patrz! Czy oni tańczą?
+[Listen!] Who {is playing|play} the piano? = Posłuchaj! Kto gra na pianinie?
+[Look!] Where {is the cat going|the cat / go}? = Patrz! Dokąd idzie kot?

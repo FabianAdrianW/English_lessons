@@ -1,0 +1,68 @@
+@ present_perfect | B1
+
+## time | so far | jak dotąd
+? Od początku do teraz. Może stać na początku albo na końcu zdania.
+! We {have visited|visit} nine flats [so far], and all of them were terrible.
+She {has written|write} three chapters [so far]. = Jak dotąd napisała trzy rozdziały.
+Our team {has won|win} every match [so far]. = Nasza drużyna wygrała jak dotąd każdy mecz.
+They {have collected|collect} two thousand signatures [so far]. = Zebrali jak dotąd dwa tysiące podpisów.
+I {have enjoyed|enjoy} the course [so far]. = Jak dotąd kurs mi się podoba.
+The plan {has worked|work} well [so far]. = Plan jak dotąd dobrze się sprawdza.
+You {have made|make} only one mistake [so far]. = Zrobiłeś jak dotąd tylko jeden błąd.
+We {haven't had|not have} any problems [so far]. = Jak dotąd nie mieliśmy żadnych problemów.
+Nobody has called, and she {hasn't replied|not reply} [so far]. = Nikt nie dzwonił, a ona jak dotąd nie odpisała.
+[So far] the police {haven't found|not find} any witnesses. = Jak dotąd policja nie znalazła żadnych świadków.
+[So far] it {hasn't snowed|not snow}. = Jak dotąd nie padał śnieg.
+[So far] he {hasn't complained|not complain}. = Jak dotąd nie narzekał.
+What {have you learned|you / learn} [so far]? = Czego się jak dotąd nauczyłeś?
+How many people {have signed|sign} up [so far]? = Ile osób zapisało się jak dotąd?
+
+## time | recently | ostatnio, niedawno
+? Niedługo przed teraz, bez podania daty. Podobnie lately.
+! I {have|have} [recently] {started|start} talking to my plants.
+They {have|have} [recently] {opened|open} a new cinema. = Niedawno otworzyli nowe kino.
+She {has|have} [recently] {changed|change} her job. = Niedawno zmieniła pracę.
+My neighbours {have|have} [recently] {bought|buy} a goat. = Moi sąsiedzi niedawno kupili kozę.
+The company {has|have} [recently] {hired|hire} fifty people. = Firma niedawno zatrudniła pięćdziesiąt osób.
+We {have been|be} very busy [recently]. = Byliśmy ostatnio bardzo zajęci.
+Scientists {have|have} [recently] {discovered|discover} a new planet. = Naukowcy niedawno odkryli nową planetę.
+I {haven't seen|not see} him [recently]. = Nie widziałem go ostatnio.
+He {hasn't slept|not sleep} well [recently]. = Nie spał ostatnio dobrze.
+{Have you read|you / read} anything good [recently]? = Czytałeś ostatnio coś dobrego?
+{Has she|she / have} [recently] {moved|move}? = Czy ona się niedawno przeprowadziła?
+My grandparents {have|have} [recently] {learned|learn} to surf. = Moi dziadkowie niedawno nauczyli się surfować.
+Why {have you been|you / be} so quiet [recently]? = Dlaczego jesteś ostatnio taki cichy?
+
+## time | several times | kilka razy
+? Ile razy coś się zdarzyło do teraz: once, twice, three times, several times.
+! My uncle {has failed|fail} his driving test [eleven times].
+I {have watched|watch} this film [several times]. = Oglądałem ten film kilka razy.
+She {has been|be} to Japan [twice]. = Była w Japonii dwa razy.
+We {have changed|change} the plan [several times]. = Zmienialiśmy plan kilka razy.
+He {has broken|break} that arm [three times]. = Złamał tę rękę trzy razy.
+They {have moved|move} house [several times]. = Przeprowadzali się kilka razy.
+The band {has played|play} here [once]. = Zespół grał tu raz.
+You {have told|tell} me that joke [several times]. = Opowiadałeś mi ten dowcip kilka razy.
+I {haven't asked|not ask} you [twice], I have asked you five times. = Nie prosiłem cię dwa razy, tylko pięć.
+She {hasn't met|not meet} him [several times], only [once]. = Nie spotkała go kilka razy, tylko raz.
+We {haven't been|not be} there [once] this year. = Nie byliśmy tam w tym roku ani razu.
+He {hasn't called|not call} me [once]. = Nie zadzwonił do mnie ani razu.
+They {haven't won|not win} [twice] in a row. = Nie wygrali dwa razy z rzędu.
+How [many times] {have you read|you / read} it? = Ile razy to przeczytałeś?
+{Have you seen|you / see} her [several times]? = Widziałeś ją kilka razy?
+
+## time | this week | w tym tygodniu
+? Okres jeszcze trwa, dlatego Present Perfect. Podobnie: today, this month, this year.
+! I {have cried|cry} at three weddings [this month].
+We {have had|have} two tests [this week]. = Mieliśmy w tym tygodniu dwa testy.
+She {has written|write} four articles [this month]. = Napisała w tym miesiącu cztery artykuły.
+They {have been|be} abroad twice [this year]. = Byli w tym roku dwa razy za granicą.
+My boss {has smiled|smile} once [this year]. = Mój szef uśmiechnął się w tym roku raz.
+It {has rained|rain} every day [this week]. = W tym tygodniu padało codziennie.
+You {have worked|work} very hard [this year]. = Bardzo ciężko w tym roku pracowałeś.
+Our team {has scored|score} ten goals [this month]. = Nasza drużyna strzeliła w tym miesiącu dziesięć goli.
+I {haven't exercised|not exercise} [this week]. = Nie ćwiczyłem w tym tygodniu.
+He {hasn't taken|not take} a day off [this year]. = Nie wziął w tym roku ani dnia wolnego.
+How many books {have you read|you / read} [this year]? = Ile książek przeczytałeś w tym roku?
+{Has the rent gone|the rent / go} up [this year]? = Czy czynsz wzrósł w tym roku?
+They {haven't cut|not cut} the grass [this month]. = Nie skosili w tym miesiącu trawy.

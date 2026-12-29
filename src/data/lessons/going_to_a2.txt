@@ -1,0 +1,65 @@
+@ going_to | A2
+
+## time | soon | wkrótce
+? Plan albo coś, co widać, że zaraz się stanie.
+! That tower of plates {is going to fall|fall} [soon].
+We {are going to sell|sell} our car [soon]. = Zamierzamy wkrótce sprzedać samochód.
+My brother {is going to leave|leave} home [soon]. = Mój brat wkrótce wyprowadzi się z domu.
+They {are going to open|open} a bakery here [soon]. = Wkrótce otworzą tu piekarnię.
+She {is going to need|need} new glasses [soon]. = Wkrótce będzie potrzebować nowych okularów.
+The storm {is going to start|start} [soon]. = Burza wkrótce się zacznie.
+You {are going to be|be} an uncle [soon]. = Wkrótce zostaniesz wujkiem.
+The shops {are going to close|close} [soon]. = Sklepy wkrótce się zamkną.
+He {isn't going to give|not give} up [soon]. = On się prędko nie podda.
+We {aren't going to finish|not finish} [soon]. = Prędko nie skończymy.
+{Are you going to get|you / get} married [soon]? = Zamierzacie się wkrótce pobrać?
+{Is he going to retire|he / retire} [soon]? = Czy on wkrótce przejdzie na emeryturę?
+When {is it going to stop|it / stop}? I need to leave [soon]. = Kiedy to się skończy? Niedługo muszę wyjść.
+
+## time | after | po
+? After + rzeczownik: after work, after the exam, after lunch.
+! I {am going to sleep|sleep} for a week [after] the exams.
+We {are going to have|have} a coffee [after] lunch. = Napijemy się po obiedzie kawy.
+She {is going to call|call} her mum [after] the interview. = Zadzwoni do mamy po rozmowie o pracę.
+They {are going to travel|travel} [after] university. = Zamierzają podróżować po studiach.
+My dad {is going to rest|rest} [after] the operation. = Mój tata będzie odpoczywał po operacji.
+The band {is going to sign|sign} T-shirts [after] the concert. = Zespół będzie po koncercie podpisywał koszulki.
+You {are going to be|be} tired [after] the trip. = Będziesz zmęczony po podróży.
+We {are going to clean|clean} the kitchen [after] dinner. = Posprzątamy kuchnię po kolacji.
+I {am not going to talk|not talk} to him [after] class. = Nie zamierzam z nim rozmawiać po lekcji.
+He {isn't going to drive|not drive} [after] the party. = On nie będzie prowadził po imprezie.
+What {are you going to do|you / do} [after] school? = Co zamierzasz robić po szkole?
+{Is she going to stay|she / stay} [after] the meeting? = Czy ona zostanie po zebraniu?
+They {aren't going to wait|not wait} [after] midnight. = Nie będą czekać po północy.
+
+## time | before | zanim
+? Po before nie ma going to ani will: before it gets dark.
+! We {are going to eat|eat} [before] Dad {sings|sing}.
+I {am going to finish|finish} this [before] I {leave|leave}. = Zamierzam to skończyć, zanim wyjdę.
+She {is going to save|save} some money [before] she {travels|travel}. = Zamierza zaoszczędzić trochę pieniędzy, zanim wyjedzie.
+They {are going to paint|paint} the room [before] the baby {comes|come}. = Zamierzają pomalować pokój, zanim urodzi się dziecko.
+We {are going to go|go} home [before] it {gets|get} dark. = Zamierzamy wrócić do domu, zanim zrobi się ciemno.
+He {is going to practise|practise} [before] he {plays|play} for us. = Zamierza poćwiczyć, zanim nam zagra.
+My parents {are going to check|check} the car [before] we {go|go}. = Moi rodzice sprawdzą samochód, zanim pojedziemy.
+You {are going to need|need} a visa [before] you {fly|fly}. = Będziesz potrzebować wizy, zanim polecisz.
+I {am not going to pay|not pay} [before] I {see|see} it. = Nie zamierzam płacić, zanim tego nie zobaczę.
+She {isn't going to say|not say} yes [before] she {thinks|think} about it. = Nie zgodzi się, zanim się nad tym nie zastanowi.
+{Are you going to ask|you / ask} him [before] you {take|take} it? = Zamierzasz go zapytać, zanim to weźmiesz?
+{Are they going to eat|they / eat} [before] they {come|come}? = Czy zjedzą, zanim przyjdą?
+What {is he going to cook|he / cook} [before] they {arrive|arrive}? = Co on zamierza ugotować, zanim przyjadą?
+
+## time | in a month | za miesiąc
+? In + długość czasu znaczy „za”: in a week, in two months.
+! My neighbour {is going to swim|swim} to Sweden [in] a month.
+We {are going to get|get} a puppy [in] two weeks. = Za dwa tygodnie będziemy mieć szczeniaka.
+They {are going to open|open} the new road [in] a month. = Za miesiąc otworzą nową drogę.
+She {is going to be|be} thirty [in] a week. = Za tydzień skończy trzydzieści lat.
+My cousin {is going to finish|finish} the army [in] six months. = Mój kuzyn za pół roku skończy wojsko.
+The water {is going to boil|boil} [in] a minute. = Woda za minutę się zagotuje.
+You {are going to miss|miss} me [in] two days. = Za dwa dni będziesz za mną tęsknić.
+The bank {is going to close|close} [in] ten minutes. = Bank zamknie się za dziesięć minut.
+We {aren't going to be|not be} here [in] a year. = Za rok nas tu nie będzie.
+He {isn't going to change|not change} [in] a week. = On się nie zmieni za tydzień.
+{Are you going to be|you / be} ready [in] an hour? = Będziesz gotowy za godzinę?
+What {is she going to do|she / do} [in] a month? = Co ona zamierza robić za miesiąc?
+I {am not going to remember|not remember} this word [in] a week. = Za tydzień nie będę pamiętać tego słowa.

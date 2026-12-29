@@ -1,0 +1,67 @@
+@ present_continuous | A2
+
+## time | right now | właśnie teraz
+? Mocniejsze now: dokładnie w tej chwili.
+! The neighbours {are drilling|drill} [right now]!
+She {is taking|take} her driving test [right now]. = Właśnie teraz zdaje egzamin na prawo jazdy.
+We {are flying|fly} over the Alps [right now]. = Właśnie teraz lecimy nad Alpami.
+The doctor {is seeing|see} another patient [right now]. = Lekarz przyjmuje właśnie teraz innego pacjenta.
+My parents {are moving|move} the sofa [right now]. = Moi rodzice właśnie teraz przesuwają kanapę.
+The water {is boiling|boil} [right now]. = Woda właśnie teraz się gotuje.
+They {are building|build} a sandcastle [right now]. = Budują właśnie teraz zamek z piasku.
+He {is lying|lie} on the floor [right now]. = Leży właśnie teraz na podłodze.
+I {am not looking|not look} at you [right now]. = Nie patrzę teraz na ciebie.
+The printer {isn't printing|not print} [right now]. = Drukarka teraz nie drukuje.
+What {are you thinking|you / think} about [right now]? = O czym właśnie teraz myślisz?
+Who {is he calling|he / call} [right now]? = Do kogo właśnie teraz dzwoni?
+The kids {aren't fighting|not fight} [right now]. = Dzieci się teraz nie biją.
+
+## time | this week | w tym tygodniu
+? Coś trwa w tym okresie, nawet jeśli nie dokładnie w tej sekundzie. Podobnie: this month, this year.
+! I {am sleeping|sleep} on the sofa [this week].
+My aunt {is staying|stay} with us [this week]. = Moja ciocia mieszka u nas w tym tygodniu.
+We {are reading|read} a book about pirates [this month]. = Czytamy w tym miesiącu książkę o piratach.
+They {are repairing|repair} our road [this week]. = Naprawiają w tym tygodniu naszą drogę.
+She {is teaching|teach} two classes [this year]. = Uczy w tym roku dwie klasy.
+The museum {is showing|show} old cars [this month]. = Muzeum pokazuje w tym miesiącu stare samochody.
+Dad {is working|work} in Berlin [this week]. = Tata pracuje w tym tygodniu w Berlinie.
+You {are eating|eat} a lot of sweets [this week]. = Jesz w tym tygodniu dużo słodyczy.
+He {isn't training|not train} [this week]. = Nie trenuje w tym tygodniu.
+We {aren't using|not use} the car [this week]. = Nie używamy w tym tygodniu samochodu.
+Where {are they staying|they / stay} [this week]? = Gdzie się zatrzymali w tym tygodniu?
+{Is she studying|she / study} a lot [this month]? = Dużo się uczy w tym miesiącu?
+What {is Dad building|Dad / build} [this week]? = Co tata buduje w tym tygodniu?
+
+## time | still | wciąż, nadal
+? Coś trwa dłużej, niż się spodziewaliśmy. W przeczeniu still stoi przed isn't i aren't.
+! It {is|be} [still] {raining|rain}, so we're building a boat.
+The kids {are|be} [still] {playing|play} outside. = Dzieci wciąż bawią się na dworze.
+She {is|be} [still] {looking|look} for her keys. = Wciąż szuka kluczy.
+My brother {is|be} [still] {sleeping|sleep}. = Mój brat nadal śpi.
+They {are|be} [still] {talking|talk} about the match. = Wciąż rozmawiają o meczu.
+We {are|be} [still] {waiting|wait} for the results. = Nadal czekamy na wyniki.
+The old car {is|be} [still] {running|run}. = Stary samochód wciąż jeździ.
+You {are|be} [still] {wearing|wear} your pyjamas. = Wciąż masz na sobie piżamę.
+He [still] {isn't talking|not talk} to me. = On nadal ze mną nie rozmawia.
+The computer [still] {isn't working|not work}. = Komputer nadal nie działa.
+They [still] {aren't listening|not listen}. = Oni nadal nie słuchają.
+I [still] {am not sleeping|not sleep} well. = Nadal nie sypiam dobrze.
+We [still] {aren't making|not make} any money. = Nadal nic nie zarabiamy.
+{Are you|you / be} [still] {reading|read} that book? = Wciąż czytasz tę książkę?
+Why {is he|he / be} [still] {standing|stand} there? = Dlaczego on wciąż tam stoi?
+
+## time | while | podczas gdy
+? Dwie rzeczy dzieją się równocześnie.
+! Dad {is snoring|snore} [while] we {are watching|watch} his film.
+Mum {is cooking|cook} [while] Dad {is setting|set} the table. = Mama gotuje, podczas gdy tata nakrywa do stołu.
+I {am reading|read} [while] my sister {is practising|practise} the violin. = Czytam, podczas gdy moja siostra ćwiczy na skrzypcach.
+The baby {is sleeping|sleep} [while] they {are talking|talk}. = Dziecko śpi, podczas gdy oni rozmawiają.
+She {is listening|listen} to music [while] she {is running|run}. = Słucha muzyki, biegając.
+We {are eating|eat} popcorn [while] we {are waiting|wait}. = Jemy popcorn, podczas gdy czekamy.
+The dog {is stealing|steal} a sausage [while] nobody {is looking|look}. = Pies kradnie kiełbasę, podczas gdy nikt nie patrzy.
+He {is singing|sing} [while] he {is driving|drive}. = Śpiewa, prowadząc.
+The guests {are dancing|dance} [while] the band {is playing|play}. = Goście tańczą, podczas gdy zespół gra.
+He {isn't helping|not help} [while] we {are cleaning|clean}. = On nie pomaga, podczas gdy my sprzątamy.
+They {aren't talking|not talk} [while] the teacher {is explaining|explain}. = Nie rozmawiają, podczas gdy nauczycielka tłumaczy.
+What {are you doing|you / do} [while] I {am working|work}? = Co robisz, podczas gdy ja pracuję?
+Who {is watching|watch} the shop [while] you {are having|have} lunch? = Kto pilnuje sklepu, podczas gdy jesz obiad?

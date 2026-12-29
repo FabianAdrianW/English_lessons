@@ -1,0 +1,83 @@
+@ present_simple | B1
+
+## time | rarely | rzadko
+? Zdanie z rarely jest twierdzące, bez don't i doesn't. Podobnie seldom i hardly ever.
+! My boss [rarely] {admits|admit} his mistakes.
+We [rarely] {see|see} our neighbours. = Rzadko widujemy sąsiadów.
+She [rarely] {complains|complain}. = Ona rzadko narzeka.
+The trains {are|be} [rarely] on time. = Pociągi rzadko są punktualne.
+They [rarely] {agree|agree} about politics. = Rzadko zgadzają się w sprawach polityki.
+My grandfather [rarely] {leaves|leave} the village. = Mój dziadek rzadko opuszcza wieś.
+It [rarely] {rains|rain} here in August. = W sierpniu rzadko tu pada.
+I [rarely] {finish|finish} work before six. = Rzadko kończę pracę przed szóstą.
+{Is he|he / be} [rarely] at the office? = Rzadko bywa w biurze?
+{Are they|they / be} [rarely] satisfied? = Rzadko są zadowoleni?
+Why {do you|you / do} [rarely] {smile|smile} in photos? = Dlaczego rzadko uśmiechasz się na zdjęciach?
+{Is the road|the road / be} [rarely] empty? = Czy droga rzadko jest pusta?
+Why {does she|she / do} [rarely] {answer|answer} her phone? = Dlaczego rzadko odbiera telefon?
+
+## time | from time to time | od czasu do czasu
+? Znaczy tyle co sometimes. Najczęściej stoi na końcu albo na początku zdania.
+! My laptop {turns|turn} itself off [from time to time].
+We {meet|meet} for coffee [from time to time]. = Od czasu do czasu spotykamy się na kawie.
+She {writes|write} to her old teacher [from time to time]. = Od czasu do czasu pisze do swojej dawnej nauczycielki.
+My knee {hurts|hurt} [from time to time]. = Od czasu do czasu boli mnie kolano.
+They {rent|rent} a boat [from time to time]. = Od czasu do czasu wynajmują łódkę.
+He {works|work} from home [from time to time]. = Od czasu do czasu pracuje z domu.
+The power {goes|go} off [from time to time]. = Od czasu do czasu wyłączają prąd.
+The internet {doesn't work|not work} [from time to time]. = Od czasu do czasu internet nie działa.
+[From time to time] I {don't sleep|not sleep} at all. = Od czasu do czasu w ogóle nie śpię.
+[From time to time] he {doesn't recognise|not recognise} me. = Od czasu do czasu mnie nie rozpoznaje.
+[From time to time] they {don't pay|not pay} us on time. = Od czasu do czasu nie płacą nam na czas.
+[From time to time] the heating {doesn't come|not come} on. = Od czasu do czasu ogrzewanie się nie włącza.
+{Do you visit|you / visit} them [from time to time]? = Odwiedzasz ich od czasu do czasu?
+{Does she perform|she / perform} [from time to time]? = Występuje od czasu do czasu?
+
+## time | as soon as | gdy tylko
+? Jedna rzecz dzieje się zaraz po drugiej.
+! The dog {wakes|wake} up [as soon as] I {open|open} the fridge.
+He {falls|fall} asleep [as soon as] he {sits|sit} down. = Zasypia, gdy tylko usiądzie.
+We {eat|eat} [as soon as] everyone {is|be} at the table. = Jemy, gdy tylko wszyscy są przy stole.
+She {checks|check} her messages [as soon as] she {wakes|wake} up. = Sprawdza wiadomości, gdy tylko się obudzi.
+The birds {fly|fly} away [as soon as] the cat {appears|appear}. = Ptaki odlatują, gdy tylko pojawi się kot.
+They {leave|leave} [as soon as] the lesson {ends|end}. = Wychodzą, gdy tylko skończy się lekcja.
+The machine {stops|stop} [as soon as] you {press|press} the button. = Maszyna zatrzymuje się, gdy tylko naciśniesz przycisk.
+My mother {worries|worry} [as soon as] I {go|go} out. = Moja mama się martwi, gdy tylko wyjdę.
+I {don't get|not get} up [as soon as] the alarm {rings|ring}. = Nie wstaję, gdy tylko zadzwoni budzik.
+The bus {doesn't leave|not leave} [as soon as] it {arrives|arrive}. = Autobus nie odjeżdża zaraz po przyjeździe.
+{Do you reply|you / reply} [as soon as] you {get|get} an email? = Odpisujesz, gdy tylko dostaniesz maila?
+{Does he change|he / change} his mind [as soon as] you {agree|agree}? = Zmienia zdanie, gdy tylko się zgodzisz?
+She {doesn't panic|not panic} [as soon as] something {goes|go} wrong. = Nie wpada w panikę, gdy tylko coś pójdzie nie tak.
+
+## time | whenever | zawsze gdy, ilekroć
+? Za każdym razem, gdy coś się dzieje.
+! My sister {laughs|laugh} [whenever] she {is|be} nervous.
+I {think|think} of you [whenever] I {hear|hear} this song. = Myślę o tobie, ilekroć słyszę tę piosenkę.
+The roof {leaks|leak} [whenever] it {rains|rain}. = Dach przecieka, ilekroć pada.
+He {blushes|blush} [whenever] she {looks|look} at him. = Czerwieni się, ilekroć ona na niego spojrzy.
+They {stay|stay} with us [whenever] they {visit|visit} Poland. = Zatrzymują się u nas, ilekroć odwiedzają Polskę.
+The baby {smiles|smile} [whenever] you {sing|sing}. = Dziecko się uśmiecha, ilekroć śpiewasz.
+She {buys|buy} flowers [whenever] she {feels|feel} sad. = Kupuje kwiaty, ilekroć jest jej smutno.
+My father {snores|snore} [whenever] he {sleeps|sleep} on his back. = Mój tata chrapie, ilekroć śpi na plecach.
+The dog {doesn't bark|not bark} [whenever] someone {rings|ring}. = Pies nie szczeka za każdym razem, gdy ktoś dzwoni.
+We {don't stop|not stop} [whenever] somebody {asks|ask}. = Nie zatrzymujemy się za każdym razem, gdy ktoś poprosi.
+{Do you cry|you / cry} [whenever] you {watch|watch} this film? = Płaczesz, ilekroć oglądasz ten film?
+What {does he say|he / say} [whenever] he {loses|lose}? = Co mówi, ilekroć przegrywa?
+She {doesn't complain|not complain} [whenever] things {get|get} difficult. = Nie narzeka za każdym razem, gdy robi się trudno.
+
+## time | most of the time | przez większość czasu
+? Prawie zawsze. Stoi na końcu albo na początku zdania.
+! My flatmate {speaks|speak} to his plants [most of the time].
+The baby {sleeps|sleep} [most of the time]. = Dziecko przez większość czasu śpi.
+We {work|work} in silence [most of the time]. = Przez większość czasu pracujemy w ciszy.
+He {agrees|agree} with his wife [most of the time]. = Przez większość czasu zgadza się z żoną.
+The shop {is|be} empty [most of the time]. = Sklep jest przez większość czasu pusty.
+They {speak|speak} Polish at home [most of the time]. = W domu przez większość czasu mówią po polsku.
+The plan {works|work} [most of the time]. = Plan zazwyczaj się sprawdza.
+[Most of the time] she {doesn't listen|not listen}. = Przez większość czasu nie słucha.
+[Most of the time] I {don't notice|not notice} the noise. = Przez większość czasu nie zauważam hałasu.
+[Most of the time] they {don't need|not need} help. = Przez większość czasu nie potrzebują pomocy.
+[Most of the time] he {isn't|not be} serious. = Przez większość czasu nie mówi poważnie.
+[Most of the time] we {don't use|not use} the car. = Przez większość czasu nie używamy samochodu.
+{Are you|you / be} busy [most of the time]? = Czy przez większość czasu jesteś zajęty?
+{Does it work|it / work} [most of the time]? = Czy to przez większość czasu działa?

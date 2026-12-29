@@ -1,0 +1,66 @@
+@ past_continuous | B1
+
+## time | as | gdy, w chwili gdy
+? As łączy dwie czynności dziejące się równocześnie. Często w opowiadaniach.
+! The hat {flew|fly} away [as] he {was crossing|cross} the bridge.
+She {was humming|hum} [as] she {was packing|pack} her suitcase. = Nuciła, pakując walizkę.
+The crowd {was cheering|cheer} [as] the runners {were entering|enter} the stadium. = Tłum wiwatował, gdy biegacze wbiegali na stadion.
+He {was trembling|tremble} [as] he {was reading|read} the letter. = Drżał, gdy czytał list.
+The sun {was setting|set} [as] we {were leaving|leave} the island. = Słońce zachodziło, gdy opuszczaliśmy wyspę.
+They {were whispering|whisper} [as] the judge {was speaking|speak}. = Szeptali, gdy sędzia mówił.
+The snow {was melting|melt} [as] we {were driving|drive} south. = Śnieg topniał, gdy jechaliśmy na południe.
+My hands {were shaking|shake} [as] I {was signing|sign} the contract. = Trzęsły mi się ręce, gdy podpisywałem umowę.
+Nobody spoke, and we {weren't looking|not look} at him [as] he {was leaving|leave}. = Nikt się nie odzywał i nie patrzyliśmy na niego, gdy wychodził.
+He {wasn't paying|not pay} attention [as] I {was explaining|explain} the rules. = Nie uważał, gdy wyjaśniałem zasady.
+{Were you filming|you / film} [as] the building {was falling|fall}? = Filmowałeś, gdy budynek się walił?
+What {was she saying|she / say} [as] you {were closing|close} the door? = Co mówiła, gdy zamykałeś drzwi?
+I {wasn't breathing|not breathe} [as] the lion {was walking|walk} past us. = Nie oddychałem, gdy lew nas mijał.
+
+## time | still | wciąż, nadal
+? Coś trwało dłużej, niż się spodziewano. W przeczeniu still stoi przed wasn't i weren't.
+! At noon he {was|be} [still] {wearing|wear} his pyjamas.
+They {were|be} [still] {arguing|argue} at midnight. = O północy wciąż się kłócili.
+The engine {was|be} [still] {running|run}. = Silnik wciąż pracował.
+We {were|be} [still] {waiting|wait} for our luggage. = Wciąż czekaliśmy na bagaż.
+She {was|be} [still] {working|work} on the report at ten. = O dziesiątej nadal pracowała nad raportem.
+The candles {were|be} [still] {burning|burn}. = Świece wciąż się paliły.
+My brother {was|be} [still] {looking|look} for a job. = Mój brat nadal szukał pracy.
+The lift [still] {wasn't working|not work}. = Winda nadal nie działała.
+They [still] {weren't speaking|not speak} to each other. = Nadal ze sobą nie rozmawiali.
+I [still] {wasn't feeling|not feel} well. = Nadal nie czułem się dobrze.
+The rescue team [still] {wasn't answering|not answer}. = Ekipa ratunkowa nadal nie odpowiadała.
+We [still] {weren't making|not make} progress. = Nadal nie robiliśmy postępów.
+{Were you|you / be} [still] {living|live} with your parents then? = Mieszkałeś wtedy jeszcze z rodzicami?
+{Was he|he / be} [still] {sleeping|sleep} at noon? = Czy w południe wciąż spał?
+
+## time | at that time | w tamtym czasie
+? Dłuższy okres w przeszłości, nie konkretna godzina.
+! I {was living|live} on instant noodles [at that time].
+She {was studying|study} law [at that time]. = W tamtym czasie studiowała prawo.
+We {were renting|rent} a flat in Gdańsk [at that time]. = W tamtym czasie wynajmowaliśmy mieszkanie w Gdańsku.
+My parents {were saving|save} for a house [at that time]. = W tamtym czasie moi rodzice oszczędzali na dom.
+The factory {was making|make} tanks [at that time]. = W tamtym czasie fabryka produkowała czołgi.
+He {was playing|play} for a small club [at that time]. = W tamtym czasie grał w małym klubie.
+They {were building|build} the metro [at that time]. = W tamtym czasie budowali metro.
+Your uncle {was working|work} on a ship [at that time]. = W tamtym czasie twój wujek pracował na statku.
+I {wasn't earning|not earn} much [at that time]. = W tamtym czasie niewiele zarabiałem.
+They {weren't dating|not date} [at that time]. = W tamtym czasie nie byli parą.
+Where {were you working|you / work} [at that time]? = Gdzie w tamtym czasie pracowałeś?
+{Was she writing|she / write} for a newspaper [at that time]? = Czy w tamtym czasie pisała do gazety?
+What {were people wearing|people / wear} [at that time]? = Co ludzie nosili w tamtym czasie?
+
+## time | the whole time | przez cały czas
+? Od początku do końca. Podobnie: the whole evening, the whole way.
+! My wallet {was lying|lie} in the fridge [the whole time].
+He {was lying|lie} to us [the whole time]. = Okłamywał nas przez cały czas.
+We {were sitting|sit} next to a celebrity [the whole evening]. = Cały wieczór siedzieliśmy obok celebryty.
+The passengers {were singing|sing} [the whole way]. = Pasażerowie śpiewali przez całą drogę.
+She {was filming|film} us [the whole time]. = Filmowała nas przez cały czas.
+My phone {was recording|record} [the whole time]. = Mój telefon nagrywał przez cały czas.
+They {were laughing|laugh} at my hat [the whole evening]. = Cały wieczór śmiali się z mojego kapelusza.
+You {were holding|hold} the map upside down [the whole time]. = Przez cały czas trzymałeś mapę do góry nogami.
+The guide {wasn't speaking|not speak} English [the whole time]. = Przewodnik nie przez cały czas mówił po angielsku.
+I {wasn't paying|not pay} attention [the whole time]. = Nie przez cały czas uważałem.
+{Were they watching|they / watch} us [the whole time]? = Obserwowali nas przez cały czas?
+{Was it raining|it / rain} [the whole way]? = Padało przez całą drogę?
+Who {was holding|hold} the ladder [the whole time]? = Kto przez cały czas trzymał drabinę?

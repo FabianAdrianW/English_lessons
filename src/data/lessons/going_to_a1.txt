@@ -1,0 +1,65 @@
+@ going_to | A1
+
+## time | tomorrow | jutro
+? Going to z tomorrow mówi o planie, który już mamy.
+! I {am going to wear|wear} my dinosaur costume [tomorrow].
+We {are going to visit|visit} Grandma [tomorrow]. = Jutro odwiedzimy babcię.
+Dad {is going to wash|wash} the car [tomorrow]. = Tata zamierza jutro umyć samochód.
+My friends {are going to play|play} volleyball [tomorrow]. = Moi przyjaciele będą jutro grać w siatkówkę.
+She {is going to buy|buy} a hamster [tomorrow]. = Ona zamierza jutro kupić chomika.
+The class {is going to see|see} a film [tomorrow]. = Klasa obejrzy jutro film.
+They {are going to swim|swim} in the lake [tomorrow]. = Będą jutro pływać w jeziorze.
+You {are going to meet|meet} my cousin [tomorrow]. = Poznasz jutro mojego kuzyna.
+I {am not going to get|not get} up early [tomorrow]. = Nie zamierzam jutro wcześnie wstać.
+He {isn't going to work|not work} [tomorrow]. = On nie zamierza jutro pracować.
+What {are you going to do|you / do} [tomorrow]? = Co zamierzasz jutro robić?
+{Is it going to rain|it / rain} [tomorrow]? = Czy jutro będzie padać?
+We {aren't going to swim|not swim} [tomorrow]. = Nie będziemy jutro pływać.
+
+## time | tonight | dziś wieczorem, dziś w nocy
+? Znaczy this evening albo this night. Nie mówimy today night.
+! We {are going to sleep|sleep} in the garden [tonight].
+Mum {is going to make|make} pizza [tonight]. = Mama zrobi dziś wieczorem pizzę.
+I {am going to read|read} in bed [tonight]. = Będę dziś wieczorem czytać w łóżku.
+They {are going to dance|dance} [tonight]. = Będą dziś wieczorem tańczyć.
+It {is going to snow|snow} [tonight]. = Dziś w nocy będzie padać śnieg.
+My sister {is going to sing|sing} at school [tonight]. = Moja siostra będzie dziś wieczorem śpiewać w szkole.
+We {are going to watch|watch} the stars [tonight]. = Będziemy dziś wieczorem oglądać gwiazdy.
+The dog {is going to sleep|sleep} in my room [tonight]. = Pies będzie dziś spał w moim pokoju.
+She {isn't going to eat|not eat} meat [tonight]. = Ona nie będzie dziś wieczorem jeść mięsa.
+We {aren't going to go|not go} out [tonight]. = Nie wyjdziemy dziś wieczorem.
+{Are you going to call|you / call} him [tonight]? = Zadzwonisz do niego dziś wieczorem?
+Who {is going to cook|cook} [tonight]? = Kto będzie dziś wieczorem gotował?
+What {are they going to eat|they / eat} [tonight]? = Co oni będą dziś wieczorem jeść?
+
+## time | this weekend | w ten weekend
+? This + okres, bez in i bez on: this summer, this Saturday.
+! Grandpa {is going to jump|jump} out of a plane [this weekend].
+We {are going to build|build} a tree house [this weekend]. = W ten weekend zbudujemy domek na drzewie.
+She {is going to stay|stay} at my house [this weekend]. = Ona zostanie u mnie na ten weekend.
+They {are going to paint|paint} the kitchen [this Saturday]. = Pomalują kuchnię w tę sobotę.
+My parents {are going to buy|buy} a tent [this weekend]. = Moi rodzice kupią w ten weekend namiot.
+I {am going to learn|learn} to ride a bike [this summer]. = Tego lata nauczę się jeździć na rowerze.
+Our school {is going to have|have} a party [this Friday]. = Nasza szkoła urządzi w ten piątek imprezę.
+He {is going to clean|clean} the garage [this weekend]. = On posprząta w ten weekend garaż.
+We {aren't going to work|not work} [this weekend]. = Nie będziemy pracować w ten weekend.
+He {isn't going to play|not play} [this Saturday]. = On nie zagra w tę sobotę.
+{Are they going to come|they / come} [this weekend]? = Czy przyjadą w ten weekend?
+Where {are you going to go|you / go} [this summer]? = Dokąd pojedziesz tego lata?
+I {am not going to study|not study} [this weekend]. = Nie zamierzam się uczyć w ten weekend.
+
+## time | next week | w przyszłym tygodniu
+? Next + okres, bez in i bez the: next Monday, next month.
+! My cat {is going to have|have} five kittens [next month].
+We {are going to have|have} a test [next week]. = W przyszłym tygodniu będziemy mieć test.
+She {is going to start|start} a new job [next Monday]. = W przyszły poniedziałek zacznie nową pracę.
+They {are going to move|move} to Poznań [next year]. = W przyszłym roku przeprowadzą się do Poznania.
+Dad {is going to teach|teach} me to swim [next summer]. = Tata nauczy mnie pływać w przyszłe lato.
+My aunt {is going to have|have} a baby [next month]. = Moja ciocia urodzi w przyszłym miesiącu dziecko.
+The boys {are going to join|join} the team [next week]. = Chłopcy dołączą w przyszłym tygodniu do drużyny.
+You {are going to love|love} our trip [next year]. = Spodoba ci się nasza wycieczka w przyszłym roku.
+I {am not going to be|not be} here [next week]. = Nie będzie mnie tu w przyszłym tygodniu.
+They {aren't going to sell|not sell} the house [next year]. = Nie sprzedadzą domu w przyszłym roku.
+{Is she going to visit|she / visit} you [next week]? = Czy ona cię odwiedzi w przyszłym tygodniu?
+What {are we going to learn|we / learn} [next month]? = Czego będziemy się uczyć w przyszłym miesiącu?
+He {isn't going to drive|not drive} to work [next week]. = W przyszłym tygodniu nie będzie jeździł do pracy samochodem.
