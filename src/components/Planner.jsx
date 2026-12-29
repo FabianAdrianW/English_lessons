@@ -3,14 +3,15 @@ import { ArrowRight, Sparkles } from "lucide-react";
 import { ADDONS, addonById, EXAMPLES, FITS, isModalTense, TENSE_GROUPS, TENSES } from "../data/addons.js";
 import { askJson, sentencesPrompt, useClaude } from "../lib/claude.js";
 import { LEVELS } from "../lib/content.js";
-import { buildLesson, cleanWords, plTasks, stepDone, taskCount } from "../lib/lesson.js";
+import { addonTasks, ALL_TASKS, buildLesson, cleanWords, plTasks, SIZES, stepDone } from "../lib/lesson.js";
 import { readLocal, useCustomWords, writeLocal } from "../lib/store.js";
 import { Marked } from "./marks.jsx";
 import { Notice } from "./ui.jsx";
 
-const PLAN = "engmaster_plan_v1";
+const PLAN = "engmaster_plan_v2";
+const FIRST = 2; // tyle słów dodatku jest zaznaczonych na start: jedno słowo to cała lista zadań
 const LIMIT = 3;
-const START = { level: "A2", structure: "past_simple", on: ["conj"], off: {} };
+const START = { level: "A2", structure: "past_simple", on: ["conj"], picks: {}, size: 25 };
 const rank = l => LEVELS.indexOf(l);
 
 export default function Planner({ banks, readings, stats, verbs, lesson, update }) {
@@ -18,63 +19,69 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
   const { wordsFor, saveWords } = useCustomWords();
   const [plan, setPlan] = useState(() => {
     const p = { ...START, ...(readLocal(PLAN) ?? {}) };
-    return LEVELS.includes(p.level) && TENSES.some(t => t.id === p.structure) && Array.isArray(p.on) ? p : START;
+    return LEVELS.includes(p.level) && TENSES.some(t => t.id === p.structure) && Array.isArray(p.on) && SIZES.includes(p.size) ? p : START;
   });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   useEffect(() => writeLocal(PLAN, plan), [plan]);
 
-  const { level, structure } = plan;
+  const { level, structure, size } = plan;
   const tense = TENSES.find(t => t.id === structure);
   const bank = banks.find(b => b.structure === structure && b.level === level);
 
   // Słowa dodatku: z banku, od Claude (zapisane wcześniej) albo same nazwy, do których zdania dopiero powstaną
   const rows = useMemo(() => ADDONS.filter(a => !(a.id === "modal" && isModalTense(structure))).map(a => {
     const own = bank?.words.filter(w => w.addon === a.id) ?? [];
-    const made = own.length ? [] : wordsFor(`${structure}-${level}-${a.id}`);
-    const words = own.length ? own : a.words[level].map(label => made.find(w => w.label === label) ?? { label, dose: 3, missing: true });
+    const made = wordsFor(`${structure}-${level}-${a.id}`);
+    const words = own.length
+      ? own.map(w => ({ ...w, sentences: [...w.sentences, ...(made.find(m => m.label === w.label)?.sentences ?? [])] })) // dopisane przez Claude
+      : a.words[level].map(label => made.find(w => w.label === label && !w.extra) ?? { label, missing: true });
     return { ...a, words, open: own.length > 0 || Boolean(ai.sample) || words.some(w => !w.missing) };
   }), [bank, structure, level, wordsFor, ai.sample]);
 
-  const isOff = label => Boolean(plan.off[`${structure}|${level}|${label}`]);
+  const pickKey = id => `${structure}|${level}|${id}`;
+  const picksOf = a => plan.picks[pickKey(a.id)] ?? a.words.slice(0, FIRST).map(w => w.label);
   const active = rows.filter(a => a.open && plan.on.includes(a.id)).slice(0, LIMIT)
-    .map(a => ({ ...a, picked: a.words.filter(w => !isOff(w.label) && (!w.missing || ai.sample)) })).filter(a => a.picked.length);
+    .map(a => ({ ...a, picked: a.words.filter(w => picksOf(a).includes(w.label) && (!w.missing || ai.sample)) })).filter(a => a.picked.length);
   const onIds = rows.filter(a => a.open && plan.on.includes(a.id)).map(a => a.id);
   const missing = active.some(a => a.picked.some(w => w.missing));
 
   const pool = readings.filter(r => r.structure === structure && r.level === level);
-  const steps = [["Sam czas", plTasks(8)], ...active.map(a => [a.name, plTasks(taskCount(a.picked))])];
-  if (active.length) steps.push(["Wszystko razem", plTasks(8)]);
+  const steps = [["Sam czas", plTasks(size)], ...active.map(a => [a.name, plTasks(addonTasks(a.picked.length, size))])];
+  if (active.length) steps.push(["Wszystko razem", plTasks(ALL_TASKS)]);
   if (pool.length) steps.push(["Czytanka", "1 tekst"], ["Czasowniki z czytanki", "12 czasowników"]);
 
   const pickLevel = l => setPlan(p => ({ ...p, level: l, structure: rank(TENSES.find(t => t.id === p.structure).from) <= rank(l) ? p.structure : "past_simple" }));
   const toggle = id => setPlan(p => (onIds.includes(id) ? { ...p, on: p.on.filter(x => x !== id) } : onIds.length < LIMIT ? { ...p, on: [...onIds, id] } : p));
-  const toggleWord = label => {
-    const key = `${structure}|${level}|${label}`;
-    setPlan(p => ({ ...p, off: { ...p.off, [key]: !p.off[key] } }));
-  };
+  const toggleWord = (a, label) => setPlan(p => {
+    const now = picksOf(a);
+    return { ...p, picks: { ...p.picks, [pickKey(a.id)]: now.includes(label) ? now.filter(x => x !== label) : [...now, label] } };
+  });
 
   const start = async () => {
     if (busy) return;
     setBusy(true);
     setError("");
     try {
-      const words = {};
+      const words = {}, siblings = {};
       await Promise.all(active.map(async a => {
         const need = a.picked.filter(w => w.missing).map(w => w.label);
         let ready = a.words.filter(w => !w.missing);
         if (need.length) {
-          const got = cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: a.name, labels: need })), { structure, level, addon: a.id, labels: need });
+          // po dwa słowa na zapytanie, bo każde słowo to 16 zdań
+          const pairs = need.flatMap((_, i) => (i % 2 ? [] : [need.slice(i, i + 2)]));
+          const got = (await Promise.all(pairs.map(async labels => cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: a.name, labels })), { structure, level, addon: a.id, labels })))).flat();
           if (!got.length) throw new Error(`Zdania do „${a.name}” wyszły niekompletne. Spróbuj jeszcze raz albo odznacz ten dodatek.`);
           ready = [...ready, ...got];
           saveWords(`${structure}-${level}-${a.id}`, ready);
         }
         words[a.id] = a.picked.map(w => ready.find(r => r.label === w.label)).filter(Boolean);
+        siblings[a.id] = ready;
       }));
       const fresh = pool.filter(r => !stats.readings[r.id]);
       const from = fresh.length ? fresh : pool;
       const reading = from[Math.floor(Math.random() * from.length)]?.id;
-      update(buildLesson({ structure, level, tense: bank?.tense ?? [], words, reading, verbs }));
+      update(buildLesson({ structure, level, size, tense: bank?.tense ?? [], words, siblings, reading, verbs }));
       window.location.hash = "krok-0";
     } catch (e) {
       setError(e.message);
@@ -130,9 +137,18 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
         </section>
 
         <section className="space-y-3">
+          <h2 className="text-lg font-bold text-slate-900">Lista zadań na każdy temat</h2>
+          <div role="group" aria-label="Długość listy" className="grid gap-2 sm:grid-cols-2">
+            {[[15, "twierdzenia, przeczenia i pytania"], [25, "to samo, a do tego pułapki i zdania z polskiego"]].map(([n, text]) => (
+              <button key={n} type="button" aria-pressed={size === n} onClick={() => setPlan(p => ({ ...p, size: n }))} className={`min-h-14 rounded-lg border px-4 py-2 text-left leading-snug ${size === n ? "border-slate-900 bg-slate-900 text-white" : "border-slate-400 bg-white text-slate-900 hover:border-slate-900"}`}><span className="font-bold">{n} zadań</span><br /><span className="text-sm">{text}</span></button>
+            ))}
+          </div>
+        </section>
+
+        <section className="space-y-3">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <h2 className="text-lg font-bold text-slate-900">Dodatki</h2>
-            <p className="text-slate-600">{onIds.length >= LIMIT ? "Wybrane 3 z 3. Odznacz jeden, żeby zmienić." : "Do 3 na jedną lekcję"}</p>
+            <p className="text-slate-600">{onIds.length >= LIMIT ? "Wybrane 3 z 3. Odznacz jeden, żeby zmienić." : `Każde zaznaczone słowo to osobna lista ${size} zadań`}</p>
           </div>
           {!bank && (
             <p className="flex items-start gap-2 text-slate-700"><Sparkles className="mt-1 h-4 w-4 shrink-0 text-violet-600" />
@@ -150,7 +166,7 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
                   </label>
                   {on ? (
                     <div role="group" aria-label={`${a.name}: słowa do ćwiczenia`} className="mb-2 ml-[34px] flex flex-wrap gap-2" lang="en">
-                      {a.words.map(w => <button key={w.label} type="button" aria-pressed={!isOff(w.label)} title={w.pl} onClick={() => toggleWord(w.label)} className={`min-h-11 rounded-md border px-3.5 font-en text-[17px] ${isOff(w.label) ? "border-slate-400 bg-white text-slate-600" : "border-[#d9679d] bg-extra text-slate-900"}`}>{w.label}</button>)}
+                      {a.words.map(w => <button key={w.label} type="button" aria-pressed={picksOf(a).includes(w.label)} title={w.pl} onClick={() => toggleWord(a, w.label)} className={`min-h-11 rounded-md border px-3.5 font-en text-[17px] ${!picksOf(a).includes(w.label) ? "border-slate-400 bg-white text-slate-600" : "border-[#d9679d] bg-extra text-slate-900"}`}>{w.label}</button>)}
                     </div>
                   ) : <p className="-mt-1.5 mb-1.5 ml-[34px] font-en text-slate-600" lang="en">{a.words.map(w => w.label).join(", ")}</p>}
                 </li>

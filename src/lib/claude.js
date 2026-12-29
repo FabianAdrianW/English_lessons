@@ -105,7 +105,7 @@ Reply with only one JSON object. All comments in Polish, short and concrete, add
 If there are no mistakes, return an empty "mistakes" array. If the text is not an attempt at the task, say so in "comment".`;
 }
 
-export function sentencesPrompt({ structure, level, addonName, labels }) {
+export function sentencesPrompt({ structure, level, addonName, labels, avoid = [] }) {
   const s = structById(structure);
   const forms = structure === "mix"
     ? "various tenses and modals suited to the level"
@@ -114,9 +114,9 @@ export function sentencesPrompt({ structure, level, addonName, labels }) {
 Each sentence practises two things at once: the structure "${s.name}" (${forms}) and one item from "${addonName}".
 Items, keep these labels exactly: ${JSON.stringify(labels)}
 
-For every item write 7 sentences. Rules:
-- Concrete, natural, everyday or slightly funny, suitable for children. Every sentence is about a different situation, with different subjects and verbs. No textbook clichés and no repeated time expressions.
-- At most 14 words. Vocabulary not above ${level}. Include a negative or a question where natural.
+For every item write 16 sentences: 6 affirmative, 5 negative and 5 questions, where the structure itself is affirmative, negative or a question. Rules:
+- Concrete, natural, everyday or slightly funny, suitable for children. Every sentence is about a different situation, with different subjects and verbs. No textbook clichés and no repeated time expressions.${avoid.length ? "\n- Do not repeat these sentences: " + JSON.stringify(avoid) : ""}
+- At most 14 words. Vocabulary not above ${level}.
 - Mark every form of the structure like this: {form|base}, for example {is sleeping|sleep}, {doesn't like|not like}, {Have you seen|you / see}.
 - Mark the practised item like this: [but]. If the item is itself the verb in the structure (a phrasal verb or a collocation), mark it only once like this: <is getting up|get up>.
 - For a pair of opposites such as "big – small", use one or both adjectives, each in square brackets.

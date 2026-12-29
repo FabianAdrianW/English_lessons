@@ -1,7 +1,7 @@
 // Lekcja: bank zdań -> zadania -> kroki. Czyste funkcje bez Reacta, sprawdzane w tests/lesson.test.js.
 import { ADDONS } from "../data/addons.js";
 import { isAnswerCorrect } from "./answers.js";
-import { generateWorksheet, shuffleArray } from "./generator.js";
+import { generateWorksheet, getBlockMeta, shuffleArray } from "./generator.js";
 import { regularPast } from "./verbs.js";
 
 /* ---------- Bank zdań ---------- */
@@ -31,8 +31,8 @@ export function parseBank(raw) {
   const bank = { structure, level, tense: [], words: [] };
   for (const section of sections) {
     const [title, ...lines] = section.trim().split("\n");
-    const [addon, label, pl, dose] = title.split("|").map(x => x.trim());
-    const word = { id: `${addon}-${slug(label ?? "")}`, addon, label, pl, dose: Number(dose) || 3, rule: "", models: [], sentences: [] };
+    const [addon, label, pl] = title.split("|").map(x => x.trim());
+    const word = { id: `${addon}-${slug(label ?? "")}`, addon, label, pl, rule: "", models: [], sentences: [] };
     const list = addon === "tense" ? bank.tense : word.sentences;
     for (const line of lines.map(l => l.trim()).filter(Boolean)) {
       if (line.startsWith("? ")) word.rule = line.slice(2);
@@ -100,7 +100,60 @@ export function wrongForm({ form, base }, verbs) {
   return v.v2.includes(goed) ? now : goed;
 }
 
+/* Rodzaj zdania liczymy po czasie, a nie po całym tekście: „Can I have a pen? I forgot mine.” to twierdzenie. */
+export function kindOf(s) {
+  const marks = s.parts.some(hasVerb) ? hasVerb : isMark;
+  let pos = 0, neg = false, que = false;
+  for (const p of s.parts) {
+    const text = typeof p === "string" ? p : p.form;
+    pos += text.length;
+    if (isMark(p) && p.k === "add" && /n't\b/.test(p.form)) neg = true;
+    if (!marks(p)) continue;
+    if (/n't\b|\bnot\b/.test(p.form)) neg = true;
+    if (/^[^.!?]*\?/.test(s.text.slice(pos))) que = true;
+  }
+  return que ? "que" : neg ? "neg" : "pos";
+}
+
+const NAMES = /^(I|Mum|Dad|Grandma|Grandpa|Tom|Tomek|Ola|Kuba|Maja|Zosia|Ania|Anna|Piotr|Marek|Mr|Mrs)\b/;
+const LINK = /\b(because|when|before|after|until|while|as soon as)\b/;
+
+// Past Simple: z twierdzenia robi przeczenie ("neg") albo pytanie ("que"). Gdy wyszłoby nienaturalnie, zwraca null.
+export function transform(s, to, verbs) {
+  if (kindOf(s) !== "pos" || !single(s) || /^(modal|func)-/.test(s.word ?? "")) return null;
+  const i = s.parts.findIndex(hasVerb);
+  if (i < 0) return null;
+  const verb = s.parts[i];
+  let subject = plain(s.parts.slice(0, i)).trim();
+  const always = / always$/.test(subject) ? "always " : "";
+  subject = subject.replace(/ always$/, "");
+  const rest = plain(s.parts.slice(i + 1)).replace(/[.!]$/, "");
+  const second = s.parts.findIndex((p, k) => k > i && hasVerb(p));
+  const between = second > 0 ? plain(s.parts.slice(i + 1, second)) : rest;
+  if (!subject || /,|\b(never|finally|nearly|even|hardly|still|just|only|easily|quickly|and|or)\b/i.test(subject)) return null;
+  if (/^(when|after|before|while|although|as soon|if|in|on|at|during|unless|to|who|what|which|whose|how|nobody|somebody|half|all|both|most|some|many|a few|there)\b/i.test(subject) && !(/^there$/i.test(subject) && verb.base === "be")) return null;
+  if (/,|\b(but|so|although|however|that|who|which|or|unless|could|would|wouldn't)\b/.test(rest)) return null;
+  if (second > 0 && (!LINK.test(between) || /\band\b/.test(between))) return null;
+  if (/\b(some\w*|a few|never|nobody|nothing|no|already|hardly|at all|even|both)\b/i.test(rest)) return null;
+  if (to === "neg" && /^(every|each)/i.test(subject)) return null;
+  if (to === "neg" && /\b(until|a lot of|once|twice|ago)\b/.test(rest)) return null;
+  if (to === "que" && /^I$/.test(subject)) return null;
+  const low = NAMES.test(subject) ? subject : subject[0].toLowerCase() + subject.slice(1);
+  if (verb.base === "be") {
+    if (!/^(was|were)$/.test(verb.form)) return null;
+    return to === "neg" ? `${subject} ${verb.form}n't${rest}.` : `${verb.form === "was" ? "Was" : "Were"} ${low}${rest}?`;
+  }
+  if (/[/]|\bnot\b/.test(verb.base) || /^(could|can)\b/.test(verb.base)) return null;
+  const known = verbs.get(verb.base) ?? verbs.get(verb.base.split(" ")[0]);
+  if (!known) return null;
+  return to === "neg" ? `${subject} didn't ${always}${verb.base}${rest}.` : `Did ${low} ${always}${verb.base}${rest}?`;
+}
+
 export function makeTask(s, type, { verbs, options = [] } = {}) {
+  if (type === "neg" || type === "que") {
+    const answer = transform(s, type, verbs);
+    return answer && { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: "", source: s.text, answer, accepted: [answer] };
+  }
   const base = { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: s.pl, answer: s.text, accepted: [s.text, ...s.alts] };
   if (type === "gap") {
     if (!s.parts.some(hasVerb)) return null;
@@ -143,153 +196,177 @@ export function checkTask(task, value) {
 export const isFilled = (task, value) =>
   task.type === "gap" ? task.gaps.every((_, i) => value?.[i]?.trim()) : task.type === "order" ? value?.length === task.chunks.length : task.type === "fix" ? Boolean(value?.trim()) && value.trim() !== task.wrong : Boolean(value?.trim?.());
 
-/* ---------- Układanie lekcji ---------- */
+/* ---------- Listy zadań (docs/BIBLE.md) ---------- */
+
+export const SIZES = [15, 25];
+export const PER_SECTION = 5;
+const MIX = 10;
+
+export const SECTIONS = {
+  pos: { title: "Twierdzenia (+)", short: "twierdzenia" },
+  neg: { title: "Przeczenia (−)", short: "przeczenia" },
+  que: { title: "Pytania (?)", short: "pytania" },
+  trap: { title: "Pułapki", short: "pułapki" },
+  pl: { title: "Z polskiego na angielski", short: "z polskiego" },
+  mix: { title: "Które słowo pasuje?", short: "wybór słowa" },
+  all: { title: "Wszystko razem", short: "całość" },
+  review: { title: "Zdania z błędami", short: "powtórka" }
+};
+const kindsFor = size => (size === 15 ? ["pos", "neg", "que"] : ["pos", "neg", "que", "trap", "pl"]);
 
 const addForm = s => s.parts.findLast(p => isMark(p) && p.k !== "verb")?.form;
 
-// Opcje do zadania z wyborem: przeciwieństwo z tej samej pary albo słowa ćwiczone obok
-function optionsFor(s, word, others) {
-  if (word?.label.includes(" – ")) {
+// Opcje do wyboru: przeciwieństwo z tej samej pary, inne formy tego słowa albo słowa z tego samego dodatku
+function optionsFor(s, word) {
+  if (!word) return [];
+  if (word.label.includes(" – ")) {
     const pair = word.label.split(" – ");
     if (pair.includes(addForm(s)?.toLowerCase())) return pair;
   }
-  const own = (word?.sentences ?? []).map(addForm).filter(Boolean);
-  return new Set(own).size > 2 ? own : others.flatMap(w => w.sentences.map(addForm)).filter(Boolean);
+  const own = [...new Set(word.sentences.map(addForm).filter(Boolean).map(x => x.toLowerCase()))];
+  return own.length > 2 ? own : word.forms ?? [];
 }
 
-const WORD_TYPES = {
-  conj: ["gap", "join", "order", "translate", "fix"],
-  adj: ["choice", "gap", "order", "translate"],
-  default: ["gap", "order", "translate", "fix"]
+const TYPES = {
+  pos: ["gap", "order", "gap", "order", "gap"],
+  neg: ["neg", "gap", "neg", "order", "gap"],
+  que: ["que", "gap", "que", "order", "gap"],
+  trap: ["choice", "fix", "choice", "fix", "fix"],
+  pl: ["translate", "join", "translate", "translate", "join"],
+  mix: ["choice"],
+  all: ["translate", "fix", "order", "neg", "translate", "gap", "que", "translate", "order", "fix"]
 };
+// Czym zastąpić rodzaj zadania, do którego zabrakło zdania
+const BACKUP = { pos: ["gap", "order", "translate"], neg: ["gap", "order", "neg", "translate", "fix"], que: ["gap", "order", "que", "translate", "fix"], trap: ["fix", "choice"], pl: ["translate"], mix: ["choice", "gap"], all: ["translate", "gap", "order"] };
 
-function takeTask(s, types, ctx) {
-  for (const t of types) {
-    const task = makeTask(s, t, ctx);
-    if (task) return task;
-  }
-  return makeTask(s, "translate", ctx);
-}
-// Dobiera zdania do rodzajów zadań tak, żeby żaden rodzaj nie przepadł przez zdanie, do którego nie pasuje.
-function spreadTasks(sentences, types, ctx) {
-  const left = [...sentences], out = [];
-  types.slice(0, sentences.length).forEach((type, slot) => {
-    const i = left.findIndex(s => makeTask(s, type, ctx));
-    if (i >= 0) out[slot] = makeTask(left.splice(i, 1)[0], type, ctx);
-  });
-  for (let slot = 0; left.length; slot++) if (!out[slot]) out[slot] = takeTask(left.shift(), ["order", "gap"], ctx);
-  return out.filter(Boolean);
-}
-const rotate = (list, n) => list.map((_, i) => list[(i + n) % list.length]);
-
-// Struktura bez banku: osiem zadań z dotychczasowego generatora, bez powtarzania czasownika
-export function fromGenerator(structure) {
-  const pool = shuffleArray(generateWorksheet(structure, 30));
-  const picked = [];
-  for (const block of ["block1", "block2", "block3", "block4", "block5", "block1", "block3", "block5"]) {
-    const e = pool.find(x => x.block === block && !picked.includes(x));
-    if (e) picked.push(e);
-  }
-  return picked.map((e, i) => {
-    const base = { id: `gen-${i}-${slug(e.fullSentence)}`, sid: null, word: null, pl: "", answer: e.fullSentence, accepted: e.accepted };
-    if (e.inputType === "choice") return { ...base, type: "choice", parts: [`${e.prefix} `, { k: "verb", form: e.displayAnswer }, ` ${e.suffix}`], slot: 1, right: e.displayAnswer, options: e.options };
-    if (e.inputType === "translate") return { ...base, type: "build", pl: e.promptPl };
-    return { ...base, type: "gap", parts: [e.prefix ? `${e.prefix} ` : "", { k: "verb", form: e.displayAnswer, base: e.hint.replace(/^\(|\)$/g, "") }, ` ${e.suffix}`], gaps: [{ form: e.displayAnswer, base: e.hint.replace(/^\(|\)$/g, ""), accepted: e.accepted }] };
-  });
-}
-
-// words: { [addonId]: [word, ...] } w kolejności ćwiczenia, tense: zdania do samego czasu (albo pusta lista)
-export function buildLesson({ structure, level, tense, words, reading, verbs }) {
-  const used = new Set();
-  const fresh = list => shuffleArray(list.filter(s => !used.has(s.id)));
-  const take = (list, n) => {
-    const got = fresh(list).slice(0, n);
-    got.forEach(s => used.add(s.id));
-    return got;
+// Losuje jedną sekcję. Pierwszeństwo: zdania z błędem, potem najrzadziej pokazywane, na końcu te, które przed chwilą tu były.
+function drawSection(kind, pool, n, { verbs, words, count, failed, used, last, made, tag }) {
+  const rank = new Map(pool.map(s => [s.id, (failed.has(s.id) ? -1000 : 0) + (used.has(s.id) ? 100 : 0) + (last.has(s.id) ? 200 : 0) + (count[s.id] ?? 0) + Math.random() * 0.9]));
+  const ordered = [...pool].sort((a, b) => rank.get(a.id) - rank.get(b.id));
+  const taken = new Set(), tasks = [];
+  const fits = (s, type) => {
+    if (type === "neg" || type === "que") return kind === "all" || type === kind;
+    if (["pos", "neg", "que"].includes(kind)) return kindOf(s) === kind;
+    return true;
   };
-
-  const steps = [];
-  let plainTasks;
-  if (tense.length) {
-    const isQ = s => s.text.endsWith("?"), isNeg = s => /n't\b/.test(s.text) && !isQ(s);
-    const chosen = shuffleArray([...take(tense.filter(s => !isQ(s) && !isNeg(s)), 3), ...take(tense.filter(isNeg), 2), ...take(tense.filter(isQ), 3)]);
-    const types = ["gap", "order", "gap", "fix", "translate", "gap", "order", "translate"];
-    plainTasks = spreadTasks(chosen, types, { verbs });
-  } else plainTasks = fromGenerator(structure);
-  steps.push({ id: "tense", kind: "tasks", name: "Sam czas", blocks: [{ id: "tense", tasks: plainTasks }] });
-
-  const chosenWords = [];
-  for (const { id, name } of ADDONS) {
-    const list = words[id];
-    if (!list?.length) continue;
-    chosenWords.push(...list);
-    const types = WORD_TYPES[id] ?? WORD_TYPES.default;
-    const blocks = list.map((w, wi) => ({
-      id: w.id, word: w.id, tasks: take(w.sentences, w.dose).map((s, i) => takeTask(s, rotate(types, wi + i), { verbs, options: optionsFor(s, w, list) }))
-    }));
-    if (list.length > 1) {
-      const mixed = [];
-      for (let round = 0; mixed.length < 4 && round < 4; round++) for (const w of shuffleArray(list)) {
-        if (mixed.length >= 4) break;
-        const [s] = take(w.sentences, 1);
-        if (s) mixed.push(takeTask(s, ["choice", "gap"], { verbs, options: optionsFor(s, w, list.filter(x => x !== w)) }));
-      }
-      if (mixed.length) blocks.push({ id: `${id}-mix`, tasks: mixed });
+  const pull = type => {
+    for (const s of ordered) {
+      if (taken.has(s.id) || !fits(s, type)) continue;
+      const task = makeTask(s, type, { verbs, options: optionsFor(s, words[s.word]) });
+      if (!task || task.type !== type || made.has(task.id)) continue; // to samo zadanie nie trafi do dwóch działów
+      taken.add(s.id);
+      made.add(task.id);
+      return { ...task, id: `${task.id}:${tag}` };
     }
-    steps.push({ id, kind: "tasks", name, blocks });
+    return null;
+  };
+  for (let i = 0; i < n; i++) {
+    const type = TYPES[kind][i % TYPES[kind].length];
+    const task = pull(type) ?? BACKUP[kind].reduce((got, t) => got ?? pull(t), null);
+    if (task) tasks.push(task);
   }
+  tasks.forEach(t => used.add(t.sid));
+  return shuffleArray(tasks);
+}
 
-  if (chosenWords.length) {
-    const pool = [...take(chosenWords.flatMap(w => w.sentences), 8)];
-    if (pool.length < 8) pool.push(...take(tense, 8 - pool.length));
-    const types = ["translate", "order", "fix", "translate", "gap", "translate", "order", "fix"];
-    const all = spreadTasks(shuffleArray(pool), types, { verbs });
-    if (all.length) steps.push({ id: "all", kind: "tasks", name: "Wszystko razem", blocks: [{ id: "all", tasks: all }] });
+const flatWords = lesson => Object.values(lesson.words);
+function poolOf(lesson, block) {
+  if (block.word) return lesson.words[block.word].sentences;
+  if (block.id === "tense") return lesson.tense;
+  if (block.id === "all") return [...flatWords(lesson).flatMap(w => w.sentences), ...lesson.tense];
+  return flatWords(lesson).filter(w => `${w.addon}-mix` === block.id).flatMap(w => w.sentences);
+}
+
+// Struktura bez banku zdań: pięć działów dotychczasowego arkusza, po pięć zadań
+export function fromGenerator(structure, size = 25, round = 0) {
+  const meta = getBlockMeta(structure);
+  const pool = generateWorksheet(structure, 25);
+  return ["block1", "block2", "block3", "block4", "block5"].slice(0, size / 5).map(id => ({
+    id,
+    title: meta[id].title.replace(/^\d+\.\s*/, ""),
+    sub: meta[id].subtitle,
+    tasks: pool.filter(e => e.block === id).map((e, i) => {
+      const base = { id: `gen-${id}-${i}:${round}`, sid: null, word: null, pl: "", answer: e.fullSentence, accepted: e.accepted };
+      const hint = e.hint?.replace(/^\(|\)$/g, "");
+      if (e.inputType === "choice") return { ...base, type: "choice", parts: [`${e.prefix} `, { k: "verb", form: e.displayAnswer }, ` ${e.suffix}`], slot: 1, right: e.displayAnswer, options: e.options };
+      if (e.inputType === "translate") return { ...base, type: "build", pl: e.promptPl };
+      return { ...base, type: "gap", parts: [e.prefix ? `${e.prefix} ` : "", { k: "verb", form: e.displayAnswer, base: hint }, ` ${e.suffix}`], gaps: [{ form: e.displayAnswer, base: hint, accepted: e.accepted }] };
+    })
+  }));
+}
+
+export const blockTasks = block => block.sections.flatMap(s => s.tasks);
+export const stepTasks = step => (step.blocks ?? []).flatMap(blockTasks);
+export const canDraw = block => block.id !== "review" && !block.id.startsWith("review-");
+
+// Losuje całą listę albo wybrane sekcje. Odpowiedzi z wymienionych zadań znikają, opanowane sekcje zostają opanowane.
+export function redraw(lesson, stepId, blockId, only, verbs) {
+  const step = lesson.steps.find(s => s.id === stepId), block = step.blocks.find(b => b.id === blockId);
+  const round = (block.round ?? 0) + 1;
+  const change = s => !only || only.includes(s.id);
+  const failed = new Set(blockTasks(block).filter(t => lesson.answers[t.id]?.slip).map(t => t.sid).filter(Boolean));
+  const answers = { ...lesson.answers }, count = { ...lesson.count };
+  let sections;
+  if (block.id === "tense" && !lesson.tense.length) {
+    const fresh = fromGenerator(lesson.structure, lesson.size, round);
+    sections = block.sections.map((s, i) => (change(s) ? fresh[i] : s));
+  } else {
+    const used = new Set(block.sections.filter(s => !change(s)).flatMap(s => s.tasks).map(t => t.sid));
+    const made = new Set(block.sections.filter(s => !change(s)).flatMap(s => s.tasks).map(t => `${t.sid}:${t.type}`));
+    const pool = poolOf(lesson, block);
+    sections = block.sections.map(s => (change(s) ? { ...s, tasks: drawSection(s.id, pool, s.want, { verbs, words: lesson.words, count, failed, used, last: new Set(s.tasks.map(t => t.sid)), made, tag: `${block.id}.${round}` }) } : s));
   }
+  block.sections.filter(change).flatMap(s => s.tasks).forEach(t => delete answers[t.id]);
+  sections.filter(change).flatMap(s => s.tasks).forEach(t => { if (t.sid) count[t.sid] = (count[t.sid] ?? 0) + 1; });
+  const next = { ...block, round, sections: sections.filter(s => s.tasks.length) };
+  const skipped = { ...lesson.skipped };
+  delete skipped[blockId];
+  return { ...lesson, answers, count, skipped, steps: lesson.steps.map(s => (s.id === stepId ? { ...s, blocks: s.blocks.map(b => (b.id === blockId ? next : b)) } : s)) };
+}
+
+// words: { [addonId]: [słowo, ...] } w kolejności ćwiczenia; siblings: wszystkie słowa dodatku na tym poziomie (do opcji)
+export function buildLesson({ structure, level, size = 25, tense = [], words = {}, siblings = {}, reading, verbs }) {
+  const chosen = ADDONS.flatMap(a => (words[a.id] ?? []).map(w => ({
+    ...w, forms: [...new Set((siblings[a.id] ?? words[a.id]).flatMap(x => (x.sentences ?? []).map(addForm)).filter(Boolean).map(x => x.toLowerCase()))].slice(0, 24)
+  })));
+  const list = (id, word = null) => ({ id, word, sections: kindsFor(size).map(k => ({ id: k, title: SECTIONS[k].title, want: PER_SECTION, tasks: [] })) });
+  const one = (id, kind) => ({ id, sections: [{ id: kind, title: SECTIONS[kind].title, want: MIX, tasks: [] }] });
+
+  const steps = [{ id: "tense", kind: "tasks", name: "Sam czas", blocks: [tense.length ? list("tense") : { id: "tense", sections: fromGenerator(structure, size) }] }];
+  for (const { id, name } of ADDONS) {
+    const mine = chosen.filter(w => w.addon === id);
+    if (mine.length) steps.push({ id, kind: "tasks", name, blocks: [...mine.map(w => list(w.id, w.id)), ...(mine.length > 1 ? [one(`${id}-mix`, "mix")] : [])] });
+  }
+  if (chosen.length) steps.push({ id: "all", kind: "tasks", name: "Wszystko razem", blocks: [one("all", "all")] });
   if (reading) steps.push({ id: "reading", kind: "reading", name: "Czytanka", reading }, { id: "verbs", kind: "verbs", name: "Czasowniki z czytanki", reading });
   steps.push({ id: "summary", kind: "summary", name: "Podsumowanie" });
 
   // Lekcja nosi własne słowa i zdania, więc działa po odświeżeniu i po zmianie banku.
-  return { v: 1, id: Date.now().toString(36), structure, level, steps, words: Object.fromEntries(chosenWords.map(w => [w.id, w])), answers: {}, mistakes: {}, skipped: {}, seen: {} };
+  let lesson = { v: 2, id: Date.now().toString(36), structure, level, size, steps, tense, words: Object.fromEntries(chosen.map(w => [w.id, w])), count: {}, answers: {}, mistakes: {}, mastered: {}, skipped: {}, seen: {} };
+  for (const step of steps) for (const b of step.blocks ?? []) if (b.sections.some(s => s.want)) lesson = redraw(lesson, step.id, b.id, null, verbs);
+  return lesson;
 }
 
-// Po błędzie: jeszcze jedno zdanie z tym samym słowem, a gdy nowych brak, to samo w innej formie.
-export function extraTask(lesson, block, failed, verbs) {
-  const word = lesson.words[failed.word];
-  if (!word) return null;
-  const all = lesson.steps.flatMap(s => s.blocks ?? []).flatMap(b => b.tasks);
-  const ids = new Set(all.map(t => t.id)), used = new Set(all.map(t => t.sid));
-  const types = WORD_TYPES[word.addon] ?? WORD_TYPES.default;
-  const ctx = s => ({ verbs, options: optionsFor(s, word, Object.values(lesson.words).filter(w => w.addon === word.addon && w.id !== word.id)) });
-  const s = shuffleArray(word.sentences.filter(x => !used.has(x.id)))[0];
-  if (s) return { ...takeTask(s, shuffleArray(types), ctx(s)), extra: true };
-  const same = word.sentences.find(x => x.id === failed.sid);
-  for (const t of shuffleArray(types)) {
-    const task = same && makeTask(same, t, ctx(same));
-    if (task && !ids.has(task.id)) return { ...task, extra: true };
-  }
-  return null;
-}
+/* ---------- Postęp: sekcja jest opanowana, gdy w jednym losowaniu najwyżej 1 błąd na 5 zadań ---------- */
 
-export const stepTasks = step => (step.blocks ?? []).flatMap(b => b.tasks);
-export function stepScore(lesson, step) {
-  const tasks = stepTasks(step);
-  const done = tasks.filter(t => lesson.answers[t.id]?.state);
-  return { ok: done.filter(t => lesson.answers[t.id].state === "ok" && !lesson.mistakes[t.id]).length, done: done.length, max: tasks.length };
+export function sectionState(lesson, block, section) {
+  const got = section.tasks.map(t => lesson.answers[t.id] ?? {});
+  const done = got.filter(a => a.state).length, slips = got.filter(a => a.slip).length;
+  const passed = done === section.tasks.length && slips <= Math.floor(section.tasks.length / 5);
+  return { done, max: section.tasks.length, ok: got.filter(a => a.state && !a.slip).length, passed, mastered: Boolean(lesson.mastered[`${block.id}/${section.id}`]) || passed };
 }
-export const blockDone = (lesson, block) => Boolean(lesson.skipped[block.id]) || block.tasks.every(t => lesson.answers[t.id]?.state);
-export const stepDone = (lesson, step) =>
-  step.kind === "tasks" ? step.blocks.every(b => blockDone(lesson, b)) : Boolean(lesson.seen[step.id]);
+export const blockMastered = (lesson, block) => block.sections.every(s => sectionState(lesson, block, s).mastered);
+export const blockDone = (lesson, block) => Boolean(lesson.skipped[block.id]) || blockMastered(lesson, block) || blockTasks(block).every(t => lesson.answers[t.id]?.state);
+export const stepDone = (lesson, step) => (step.kind === "tasks" ? step.blocks.every(b => blockDone(lesson, b)) : Boolean(lesson.seen[step.id]));
 
-export function taskCount(words, perWord = w => w.dose) {
-  return words.reduce((n, w) => n + perWord(w), 0) + (words.length > 1 ? 4 : 0);
-}
 export const plTasks = n => `${n} ${n === 1 ? "zadanie" : n % 10 > 1 && n % 10 < 5 && !(n % 100 > 11 && n % 100 < 15) ? "zadania" : "zadań"}`;
+export const addonTasks = (words, size) => words * size + (words > 1 ? MIX : 0);
+export const ALL_TASKS = MIX;
 
 /* ---------- Zdania od Claude ---------- */
 
-// Przyjmujemy tylko słowa z co najmniej 4 zdaniami, na których działają wszystkie zadania.
-export function cleanWords(data, { structure, level, addon, labels }) {
+// Przyjmujemy tylko słowa z co najmniej 6 zdaniami, w tym z przeczeniem i pytaniem.
+export function cleanWords(data, { structure, level, addon, labels, stamp = "" }) {
   const str = (x, max) => (typeof x === "string" ? x.trim().slice(0, max) : "");
   const list = Array.isArray(data?.words) ? data.words : [];
   return labels.map(label => {
@@ -302,10 +379,11 @@ export function cleanWords(data, { structure, level, addon, labels }) {
       const text = plain(parts);
       const good = parts.some(hasVerb) && parts.some(p => isMark(p) && p.k !== "verb") && !/[{}[\]<>|]/.test(text) && str(x?.pl, 250) && !seen.has(text);
       seen.add(text);
-      return good ? { id: `c-${structure}-${level}-${id}-${i}`, word: id, parts, text, pl: str(x.pl, 250), alts: (Array.isArray(x.alt) ? x.alt : []).map(a => strip(str(a, 200))).filter(Boolean) } : null;
+      return good ? { id: `c${stamp}-${structure}-${level}-${id}-${i}`, word: id, parts, text, pl: str(x.pl, 250), alts: (Array.isArray(x.alt) ? x.alt : []).map(a => strip(str(a, 200))).filter(Boolean) } : null;
     }).filter(Boolean);
-    if (sentences.length < 4) return null;
-    const models = sentences.length > 4 ? [sentences.shift().parts] : [];
-    return { id, addon, label, pl: str(w.pl, 60), rule: str(w.rule, 250), dose: 3, models, sentences };
+    if (sentences.length < 6 || new Set(sentences.map(kindOf)).size < 2) return null;
+    const first = sentences.findIndex(x => kindOf(x) === "pos");
+    const models = sentences.length > 8 && first >= 0 ? [sentences.splice(first, 1)[0].parts] : [];
+    return { id, addon, label, pl: str(w.pl, 60), rule: str(w.rule, 250), models, sentences };
   }).filter(Boolean);
 }

@@ -23,8 +23,28 @@ How far {did you have|you / have} to walk? = Jak daleko musiałeś iść?
 Who {paid|pay} for all this? = Kto za to wszystko zapłacił?
 The orchestra {kept|keep} playing in the rain. = Orkiestra grała dalej w deszczu.
 She {chose|choose} the most expensive dish and {left|leave} half of it. = Wybrała najdroższe danie i zostawiła połowę.
+The committee {rejected|reject} our plan. = Komisja odrzuciła nasz plan.
+My colleague {resigned|resign} by text message. = Mój kolega z pracy złożył wypowiedzenie SMS-em.
+The river {flooded|flood} the whole street. = Rzeka zalała całą ulicę.
+Her speech {surprised|surprise} everybody. = Jej przemówienie wszystkich zaskoczyło.
+The driver {refused|refuse} to stop. = Kierowca nie chciał się zatrzymać.
+They {spent|spend} their honeymoon in a caravan. = Spędzili miesiąc miodowy w przyczepie.
+The company {offered|offer} him a better job. = Firma zaproponowała mu lepszą pracę.
+Our landlord {raised|raise} the rent again. = Nasz właściciel mieszkania znowu podniósł czynsz.
+The critics {hated|hate} the film. = Krytycy nie znosili tego filmu.
+You {deserved|deserve} that prize. = Zasłużyłeś na tę nagrodę.
+The witness {described|describe} a tall woman. = Świadek opisał wysoką kobietę.
+The results {were|be} disappointing. = Wyniki były rozczarowujące.
+The insurance {didn't cover|not cover} the damage. = Ubezpieczenie nie pokryło szkód.
+She {didn't expect|not expect} so many guests. = Nie spodziewała się tylu gości.
+The two reports {didn't agree|not agree}. = Te dwa raporty się nie zgadzały.
+The neighbours {didn't complain|not complain} this time. = Sąsiedzi tym razem nie narzekali.
+{Did the manager apologise|the manager / apologise}? = Czy kierownik przeprosił?
+How {did you persuade|you / persuade} them? = Jak ich przekonałeś?
+What {did the experiment prove|the experiment / prove}? = Czego dowiódł eksperyment?
+{Were the instructions|the instructions / be} clear enough? = Czy instrukcje były wystarczająco jasne?
 
-## conj | however | jednak | 5
+## conj | however | jednak
 ? Formalne „ale”. Zaczyna nowe zdanie i ma po sobie przecinek. Nie łączy zdań przecinkiem tak jak but.
 ! The hotel {had|have} five stars. [However], it {didn't have|not have} hot water.
 ! She {trained|train} for months. [However], she {came|come} last.
@@ -40,8 +60,23 @@ Our team {scored|score} first. [However], we {lost|lose} the match. = Nasza dru�
 & Our team scored first, but we lost the match.
 The doctor {told|tell} him to rest. [However], he {went|go} skiing. = Lekarz kazał mu odpoczywać. On jednak pojechał na narty.
 & The doctor told him to rest, but he went skiing.
+The plan {looked|look} simple. [However], it {took|take} two years. = Plan wyglądał na prosty. Zajął jednak dwa lata.
+He {practised|practise} every day. [However], he {didn't improve|not improve}. = Ćwiczył codziennie. Nie zrobił jednak postępów.
+We {arrived|arrive} on time. [However], the office {wasn't|not be} open. = Przyjechaliśmy na czas. Biuro nie było jednak otwarte.
+She {read|read} the contract. [However], she {didn't sign|not sign} it. = Przeczytała umowę. Nie podpisała jej jednak.
+The phone {was|be} new. [However], it {didn't work|not work}. = Telefon był nowy. Nie działał jednak.
+They {promised|promise} to help. [However], they {didn't come|not come}. = Obiecali pomóc. Nie przyszli jednak.
+The hotel {was|be} cheap. [However], {was it|it / be} clean? = Hotel był tani. Ale czy był czysty?
+You {found|find} the wallet. [However], {did you call|you / call} the owner? = Znalazłeś portfel. Ale czy zadzwoniłeś do właściciela?
+He {confessed|confess}. [However], {did he tell|he / tell} the whole truth? = Przyznał się. Ale czy powiedział całą prawdę?
+The team {won|win}. [However], {did they deserve|they / deserve} it? = Drużyna wygrała. Ale czy na to zasłużyła?
+I {applied|apply} for the job. [However], I {didn't get|not get} it. = Starałem się o tę pracę. Nie dostałem jej jednak.
+The film {had|have} famous actors. [However], people {didn't watch|not watch} it. = W filmie grali znani aktorzy. Ludzie go jednak nie oglądali.
+The car {was|be} fast. [However], {was it|it / be} safe? = Samochód był szybki. Ale czy był bezpieczny?
+They {built|build} a new road. [However], who {paid|pay} for it? = Zbudowali nową drogę. Ale kto za nią zapłacił?
+She {left|leave} a note. [However], what {did it mean|it / mean}? = Zostawiła wiadomość. Ale co ona znaczyła?
 
-## conj | although | chociaż | 5
+## conj | although | chociaż
 ? Łączy dwa sprzeczne fakty w jednym zdaniu. Nie dodajemy już but.
 ! [Although] it {rained|rain}, we {had|have} a picnic.
 ! I {recognised|recognise} her, [although] she {wore|wear} a mask.
@@ -63,8 +98,22 @@ The doctor {told|tell} him to rest. [However], he {went|go} skiing. = Lekarz kaz
 [Although] the flat {was|be} tiny, eight people {lived|live} there. = Chociaż mieszkanie było malutkie, mieszkało tam osiem osób.
 & The flat was tiny, but eight people lived there.
 ~ Eight people lived there although the flat was tiny.
+[Although] he {apologised|apologise}, she {didn't forgive|not forgive} him. = Chociaż przeprosił, nie wybaczyła mu.
+[Although] the sun {shone|shine}, it {wasn't|not be} warm. = Chociaż świeciło słońce, nie było ciepło.
+[Although] we {asked|ask} twice, nobody {helped|help} us. = Chociaż prosiliśmy dwa razy, nikt nam nie pomógł.
+I {didn't buy|not buy} it, [although] it {was|be} cheap. = Nie kupiłem tego, chociaż było tanie.
+She {didn't complain|not complain}, [although] the food {was|be} cold. = Nie narzekała, chociaż jedzenie było zimne.
+{Did you go|you / go} out, [although] it {rained|rain}? = Wyszedłeś, chociaż padało?
+{Did they buy|they / buy} the house, [although] the roof {leaked|leak}? = Kupili dom, chociaż dach przeciekał?
+Why {did he say|he / say} yes, [although] he {hated|hate} the idea? = Dlaczego się zgodził, chociaż nie znosił tego pomysłu?
+{Did she win|she / win}, [although] she {started|start} last? = Wygrała, chociaż wystartowała ostatnia?
+We {didn't stop|not stop}, [although] we {were|be} tired. = Nie zatrzymaliśmy się, chociaż byliśmy zmęczeni.
+He {didn't wear|not wear} a coat, [although] it {snowed|snow}. = Nie założył płaszcza, chociaż padał śnieg.
+{Did he drive|he / drive}, [although] he {was|be} tired? = Prowadził, chociaż był zmęczony?
+{Did you like|you / like} the book, [although] it {was|be} long? = Podobała ci się książka, chociaż była długa?
+Why {did you stay|you / stay}, [although] you {were|be} bored? = Dlaczego zostałeś, chociaż się nudziłeś?
 
-## conj | as soon as | gdy tylko | 3
+## conj | as soon as | gdy tylko
 ? Jedno zdarzenie zaraz po drugim.
 ! [As soon as] I {sat|sit} down, the phone {rang|ring}.
 ! They {called|call} us [as soon as] they {landed|land}.
@@ -82,8 +131,18 @@ He {fell|fall} asleep [as soon as] we {left|leave} the city. = Zasnął, gdy tyl
 ~ She paid everybody back as soon as she got the money.
 The dog {ran|run} to the door [as soon as] it {heard|hear} the car. = Pies pobiegł do drzwi, gdy tylko usłyszał samochód.
 ~ As soon as the dog heard the car, it ran to the door.
+We {ate|eat} [as soon as] Dad {came|come} home. = Zjedliśmy, gdy tylko tata wrócił do domu.
+The crowd {cheered|cheer} [as soon as] she {walked|walk} on stage. = Tłum wiwatował, gdy tylko weszła na scenę.
+He {called|call} the police [as soon as] he {saw|see} the broken window. = Zadzwonił na policję, gdy tylko zobaczył wybite okno.
+They {sold|sell} the house [as soon as] the children {moved|move} out. = Sprzedali dom, gdy tylko dzieci się wyprowadziły.
+I {regretted|regret} it [as soon as] I {pressed|press} the button. = Pożałowałem tego, gdy tylko nacisnąłem przycisk.
+The rain {stopped|stop} [as soon as] we {opened|open} our umbrellas. = Deszcz przestał padać, gdy tylko otworzyliśmy parasole.
+She {didn't leave|not leave} [as soon as] the meeting {ended|end}. = Nie wyszła zaraz po tym, jak skończyło się zebranie.
+We {didn't eat|not eat} [as soon as] we {arrived|arrive}. = Nie jedliśmy zaraz po przyjeździe.
+{Did you call|you / call} her [as soon as] you {heard|hear} the news? = Zadzwoniłeś do niej, gdy tylko usłyszałeś wiadomość?
+{Did they run|they / run} [as soon as] the alarm {rang|ring}? = Uciekli, gdy tylko zadzwonił alarm?
 
-## conj | unless | chyba że, jeśli nie | 5
+## conj | unless | chyba że, jeśli nie
 ? Znaczy „if not”, dlatego po unless czasownik jest twierdzący.
 ! We never {ate|eat} out [unless] it {was|be} somebody's birthday.
 ! He {didn't speak|not speak} [unless] you {asked|ask} him something.
@@ -99,8 +158,23 @@ The old car {didn't start|not start} [unless] somebody {pushed|push} it. = Stary
 & The old car didn't start if nobody pushed it.
 ~ Unless somebody pushed it, the old car didn't start.
 Nobody {got|get} a table [unless] they {booked|book} it. = Nikt nie dostawał stolika, jeśli go nie zarezerwował.
+The dog {was|be} quiet [unless] a stranger {came|come}. = Pies był cichy, chyba że przyszedł ktoś obcy.
+We {cooked|cook} at home [unless] we {were|be} too tired. = Gotowaliśmy w domu, chyba że byliśmy zbyt zmęczeni.
+You {didn't get|not get} in [unless] you {had|have} a ticket. = Nie wchodziło się, jeśli się nie miało biletu.
+She {didn't answer|not answer} [unless] it {was|be} urgent. = Nie odbierała, chyba że to było pilne.
+The machine {didn't stop|not stop} [unless] you {pressed|press} the red button. = Maszyna nie zatrzymywała się, jeśli nie nacisnęło się czerwonego przycisku.
+He {didn't smile|not smile} [unless] he {had|have} to. = Nie uśmiechał się, chyba że musiał.
+{Did he work|he / work} every day [unless] he {was|be} ill? = Pracował codziennie, chyba że był chory?
+{Did you walk|you / walk} to school [unless] it {snowed|snow}? = Chodziłeś do szkoły pieszo, chyba że padał śnieg?
+{Did they eat|they / eat} outside [unless] it {rained|rain}? = Jedli na zewnątrz, chyba że padało?
+I {didn't eat|not eat} fish [unless] my grandmother {cooked|cook} it. = Nie jadłem ryb, chyba że ugotowała je babcia.
+They {didn't open|not open} the gate [unless] you {rang|ring} twice. = Nie otwierali bramy, jeśli się nie zadzwoniło dwa razy.
+{Did she sleep|she / sleep} well [unless] the dog {barked|bark}? = Dobrze spała, chyba że szczekał pies?
+{Did you cook|you / cook} every night [unless] you {were|be} away? = Gotowałeś co wieczór, chyba że cię nie było?
+{Did the teacher help|the teacher / help} [unless] you {asked|ask} too late? = Nauczycielka pomagała, chyba że poprosiło się za późno?
+{Did the shop close|the shop / close} at six [unless] it {was|be} busy? = Sklep zamykał się o szóstej, chyba że był ruch?
 
-## conj | so that | żeby | 5
+## conj | so that | żeby
 ? Mówi o celu. W przeszłości po so that zwykle stoi could albo wouldn't.
 ! I {whispered|whisper} [so that] the baby wouldn't wake up.
 ! She {moved|move} to London [so that] she could study design.
@@ -114,32 +188,77 @@ I {set|set} three alarms [so that] I wouldn't be late. = Nastawiłem trzy budzik
 & I didn't want to be late. I set three alarms.
 She {hid|hide} the biscuits [so that] we couldn't find them. = Schowała ciastka, żebyśmy nie mogli ich znaleźć.
 He {learned|learn} Italian [so that] he could talk to her parents. = Nauczył się włoskiego, żeby móc rozmawiać z jej rodzicami.
+Mum {left|leave} a light on [so that] we could find the door. = Mama zostawiła światło, żebyśmy mogli znaleźć drzwi.
+He {spoke|speak} louder [so that] everyone could hear. = Mówił głośniej, żeby wszyscy słyszeli.
+I {didn't tell|not tell} her [so that] she wouldn't worry. = Nie powiedziałem jej, żeby się nie martwiła.
+We {didn't turn|not turn} on the light [so that] nobody would wake up. = Nie włączyliśmy światła, żeby nikt się nie obudził.
+They {didn't write|not write} it down [so that] nobody could read it. = Nie zapisali tego, żeby nikt nie mógł tego przeczytać.
+He {didn't park|not park} there [so that] the bus could stop. = Nie zaparkował tam, żeby autobus mógł się zatrzymać.
+{Did you whisper|you / whisper} [so that] I couldn't hear? = Szeptałeś, żebym nie słyszał?
+{Did she leave|she / leave} early [so that] she could catch the bus? = Wyszła wcześnie, żeby zdążyć na autobus?
+{Did they build|they / build} the wall [so that] nobody could escape? = Zbudowali mur, żeby nikt nie mógł uciec?
+{Did he hide|he / hide} the letter [so that] you wouldn't see it? = Schował list, żebyś go nie zobaczył?
+She {didn't call|not call} [so that] we could sleep. = Nie zadzwoniła, żebyśmy mogli spać.
+I {didn't look|not look} down [so that] I wouldn't panic. = Nie patrzyłem w dół, żeby nie spanikować.
+{Did you take|you / take} notes [so that] you wouldn't forget? = Robiłeś notatki, żeby nie zapomnieć?
+{Did he learn|he / learn} to drive [so that] he could move? = Nauczył się prowadzić, żeby móc się przeprowadzić?
+{Did they speak|they / speak} English [so that] you could understand? = Mówili po angielsku, żebyś mógł zrozumieć?
 
-## adj | honest – dishonest | uczciwy – nieuczciwy | 3
+## adj | honest – dishonest | uczciwy – nieuczciwy
 ! An [honest] stranger {returned|return} my wallet, but a [dishonest] friend {took|take} the money.
 She {gave|give} me an [honest] answer, and it {hurt|hurt}. = Dała mi szczerą odpowiedź i to zabolało.
 The [dishonest] seller {changed|change} the date on the milk. = Nieuczciwy sprzedawca zmienił datę na mleku.
 He {wasn't|not be} [honest] about his age. = Nie był szczery w sprawie swojego wieku.
 The newspaper {called|call} the minister [dishonest]. = Gazeta nazwała ministra nieuczciwym.
 To be [honest], I {didn't read|not read} your message. = Szczerze mówiąc, nie przeczytałem twojej wiadomości.
+The mechanic {was|be} [honest] about the price. = Mechanik był uczciwy w sprawie ceny.
+We {had|have} an [honest] conversation. = Odbyliśmy szczerą rozmowę.
+Her cousin {was|be} a [dishonest] businessman. = Jej kuzyn był nieuczciwym biznesmenem.
+The witness {gave|give} a [dishonest] answer. = Świadek dał nieszczerą odpowiedź.
+My grandfather {was|be} an [honest] man. = Mój dziadek był uczciwym człowiekiem.
+The advert {was|be} [dishonest]. = Reklama była nieuczciwa.
+Their offer {wasn't|not be} [honest]. = Ich oferta nie była uczciwa.
+The referee {wasn't|not be} [dishonest], just blind. = Sędzia nie był nieuczciwy, tylko ślepy.
+{Were you|you / be} [honest] with her? = Byłeś z nią szczery?
+{Did you get|you / get} an [honest] opinion? = Dostałeś szczerą opinię?
 
-## adj | rare – common | rzadki – powszechny | 3
+## adj | rare – common | rzadki – powszechny
 ! He {thought|think} the stamp {was|be} [rare], but it {was|be} very [common].
 My uncle {collected|collect} [rare] coins. = Mój wujek zbierał rzadkie monety.
 It {was|be} a [common] mistake, so nobody {laughed|laugh}. = To był częsty błąd, więc nikt się nie śmiał.
 We {saw|see} a [rare] bird near the car park. = Widzieliśmy rzadkiego ptaka niedaleko parkingu.
 Telephones {weren't|not be} [common] in the villages then. = Telefony nie były wtedy powszechne na wsiach.
 Snow {was|be} [rare] there, so the children {went|go} crazy. = Śnieg był tam rzadkością, więc dzieci oszalały z radości.
+She {found|find} a [rare] book at the market. = Znalazła na targu rzadką książkę.
+The disease {was|be} very [rare]. = Choroba była bardzo rzadka.
+Wolves {were|be} [common] in this forest. = Wilki były pospolite w tym lesie.
+It {was|be} a [common] name in our village. = To było popularne imię w naszej wsi.
+The zoo {bought|buy} a [rare] lizard. = Zoo kupiło rzadką jaszczurkę.
+Power cuts {were|be} [common] last winter. = Zeszłej zimy przerwy w dostawie prądu były częste.
+The painting {wasn't|not be} [rare] at all. = Obraz wcale nie był rzadki.
+{Was the coin|the coin / be} [rare]? = Czy moneta była rzadka?
+{Were storms|storms / be} [common] in summer? = Czy latem burze były częste?
+{Did he collect|he / collect} [rare] stamps? = Zbierał rzadkie znaczki?
 
-## adj | tiny – huge | malutki – ogromny | 3
+## adj | tiny – huge | malutki – ogromny
 ! A [tiny] kitten {chased|chase} a [huge] dog down the street.
 They {served|serve} a [tiny] piece of fish on a [huge] plate. = Podali malutki kawałek ryby na ogromnym talerzu.
 The storm {left|leave} a [huge] hole in the roof. = Burza zostawiła ogromną dziurę w dachu.
 She {wrote|write} her number on a [tiny] piece of paper. = Zapisała swój numer na malutkim skrawku papieru.
 The concert {was|be} a [huge] success. = Koncert był ogromnym sukcesem.
 We {lived|live} in a [tiny] room above a bakery. = Mieszkaliśmy w malutkim pokoju nad piekarnią.
+The spider {was|be} [huge]. = Pająk był ogromny.
+We {ate|eat} in a [tiny] restaurant. = Jedliśmy w malutkiej restauracji.
+He {made|make} a [huge] mistake. = Popełnił ogromny błąd.
+The letters {were|be} [tiny]. = Litery były malutkie.
+A [huge] wave {hit|hit} the boat. = Ogromna fala uderzyła w łódź.
+The baby {had|have} [tiny] fingers. = Dziecko miało malutkie paluszki.
+The difference {wasn't|not be} [huge]. = Różnica nie była ogromna.
+Our flat {wasn't|not be} [tiny]. = Nasze mieszkanie nie było malutkie.
+{Was the bill|the bill / be} [huge]? = Czy rachunek był ogromny?
+{Did you notice|you / notice} the [tiny] hole? = Zauważyłeś malutką dziurkę?
 
-## adj | as good as | tak dobry jak | 5
+## adj | as good as | tak dobry jak
 ? Porównanie „tak samo”: as + przymiotnik + as. W przeczeniu: not as … as.
 ! The second film {wasn't|not be} [as good as] the first one.
 The exam {wasn't|not be} [as hard as] we {expected|expect}. = Egzamin nie był tak trudny, jak się spodziewaliśmy.
@@ -148,8 +267,16 @@ The room {wasn't|not be} [as clean as] it {looked|look} in the photo. = Pokój n
 He {ran|run} [as fast as] he could. = Biegł tak szybko, jak mógł.
 My first car {was|be} [as old as] me. = Mój pierwszy samochód miał tyle lat co ja. ~ My first car was as old as I was.
 The journey {cost|cost} [as much as] the hotel. = Podróż kosztowała tyle co hotel.
+The copy {was|be} [as good as] the original. = Kopia była tak dobra jak oryginał.
+The soup {was|be} [as salty as] the sea. = Zupa była tak słona jak morze.
+His room {was|be} [as cold as] a fridge. = W jego pokoju było zimno jak w lodówce.
+My bag {was|be} [as heavy as] a suitcase. = Moja torba była tak ciężka jak walizka.
+The interview {wasn't|not be} [as bad as] I {feared|fear}. = Rozmowa nie była tak zła, jak się obawiałem.
+{Was the island|the island / be} [as beautiful as] in the film? = Czy wyspa była tak piękna jak w filmie?
+{Was he|he / be} [as tall as] his father? = Był tak wysoki jak jego ojciec?
+{Were the prices|the prices / be} [as high as] here? = Ceny były tak wysokie jak tutaj?
 
-## prep | good at | dobry w | 3
+## prep | good at | dobry w
 ? Dobry w czymś to good at, nie good in. Dalej rzeczownik albo czasownik z -ing.
 ! She {was|be} [good at] chess, but [bad at] losing.
 I {wasn't|not be} very [good at] maths at school. = W szkole nie byłem zbyt dobry z matematyki.
@@ -157,8 +284,17 @@ My grandmother {was|be} [good at] fixing radios. = Moja babcia była dobra w nap
 He {was|be} [bad at] lying, so we {knew|know} at once. = Słabo mu szło kłamanie, więc od razu wiedzieliśmy.
 {Were you|you / be} [good at] drawing as a child? = Dobrze rysowałeś jako dziecko?
 They {were|be} surprisingly [good at] dancing. = Zaskakująco dobrze tańczyli.
+My uncle {was|be} [good at] card tricks. = Mój wujek był dobry w sztuczkach karcianych.
+Our team {was|be} [bad at] penalties. = Nasza drużyna była słaba w rzutach karnych.
+She {was|be} [good at] solving problems. = Była dobra w rozwiązywaniu problemów.
+The twins {were|be} [good at] hiding. = Bliźniaki były dobre w chowaniu się.
+He {was|be} [terrible at] remembering names. = Fatalnie zapamiętywał imiona.
+You {were|be} [good at] languages. = Byłeś dobry z języków.
+They {weren't|not be} [good at] keeping secrets. = Nie umieli dochowywać tajemnic.
+{Was your dad|your dad / be} [good at] sport? = Czy twój tata był dobry w sporcie?
+What {were you|you / be} [good at] at school? = Z czego byłeś dobry w szkole?
 
-## prep | afraid of | bojący się czegoś | 3
+## prep | afraid of | bojący się czegoś
 ? Bać się czegoś: be afraid of.
 ! The lion tamer {was|be} [afraid of] cats.
 I {was|be} [afraid of] the dark until I {was|be} ten. = Bałem się ciemności do dziesiątego roku życia.
@@ -166,8 +302,17 @@ She {wasn't|not be} [afraid of] anything except clowns. = Nie bała się niczego
 We {were|be} [afraid of] missing the last train. = Baliśmy się, że spóźnimy się na ostatni pociąg.
 What {were you|you / be} [afraid of]? = Czego się bałeś?
 Nobody {told|tell} him because everybody {was|be} [afraid of] him. = Nikt mu nie powiedział, bo wszyscy się go bali.
+The elephant {was|be} [afraid of] bees. = Słoń bał się pszczół.
+My sister {was|be} [afraid of] lifts. = Moja siostra bała się wind.
+He {was|be} [afraid of] losing his job. = Bał się utraty pracy.
+The villagers {were|be} [afraid of] the old mill. = Mieszkańcy wsi bali się starego młyna.
+You {were|be} [afraid of] thunder. = Bałeś się grzmotów.
+The boxer {was|be} [afraid of] needles. = Bokser bał się igieł.
+I {wasn't|not be} [afraid of] his dog. = Nie bałem się jego psa.
+{Were you|you / be} [afraid of] flying? = Bałeś się latać?
+{Was the cat|the cat / be} [afraid of] water? = Czy kot bał się wody?
 
-## prep | wait for | czekać na | 3
+## prep | wait for | czekać na
 ? Czekać na kogoś albo coś: wait for, nie wait on.
 ! He <waited for|wait for> her answer for eleven years.
 We <waited for|wait for> the results all morning. = Czekaliśmy na wyniki cały ranek.
@@ -175,8 +320,17 @@ The dog <waited for|wait for> him at the station every day. = Pies codziennie cz
 Why <didn't you wait for|you / not wait for> me? = Dlaczego na mnie nie zaczekałeś?
 They <didn't wait for|not wait for> the green light. = Nie zaczekali na zielone światło.
 I <waited for|wait for> a sign, but nothing {happened|happen}. = Czekałem na znak, ale nic się nie wydarzyło.
+We <waited for|wait for> the bus in the snow. = Czekaliśmy na autobus w śniegu.
+The fans <waited for|wait for> the singer until midnight. = Fani czekali na piosenkarkę do północy.
+My mum <waited for|wait for> me at the gate. = Mama czekała na mnie przy bramie.
+She <waited for|wait for> the right moment. = Czekała na właściwy moment.
+The journalists <waited for|wait for> the president. = Dziennikarze czekali na prezydenta.
+The train <didn't wait for|not wait for> us. = Pociąg na nas nie zaczekał.
+Who <did you wait for|you / wait for>? = Na kogo czekałeś?
+<Did he wait for|he / wait for> an answer? = Czekał na odpowiedź?
+How long <did they wait for|they / wait for> the ambulance? = Jak długo czekali na karetkę?
 
-## prep | depend on | zależeć od, polegać na | 5
+## prep | depend on | zależeć od, polegać na
 ? Zależeć od czegoś: depend on, nie depend from.
 ! The price <depended on|depend on> the owner's mood.
 Our plans <depended on|depend on> the weather. = Nasze plany zależały od pogody.
@@ -185,8 +339,17 @@ What <did the result depend on|the result / depend on>? = Od czego zależał wyn
 My pocket money <depended on|depend on> my marks. = Moje kieszonkowe zależało od ocen. ~ My pocket money depended on my grades.
 She <didn't depend on|not depend on> anybody. = Nie polegała na nikim. ~ She did not depend on anyone.
 Everything <depended on|depend on> the last question. = Wszystko zależało od ostatniego pytania.
+The farmers <depended on|depend on> the rain. = Rolnicy byli zależni od deszczu.
+Our success <depended on|depend on> luck. = Nasz sukces zależał od szczęścia.
+The museum <depended on|depend on> private money. = Muzeum było zależne od prywatnych pieniędzy.
+My grandmother <depended on|depend on> her neighbours. = Moja babcia polegała na sąsiadach.
+The answer <depended on|depend on> the person. = Odpowiedź zależała od osoby.
+The price <didn't depend on|not depend on> the size. = Cena nie zależała od rozmiaru.
+<Did the plan depend on|the plan / depend on> the budget? = Czy plan zależał od budżetu?
+Who <did they depend on|they / depend on>? = Na kim polegali?
+<Did your answer depend on|your answer / depend on> mine? = Czy twoja odpowiedź zależała od mojej?
 
-## adv | hardly ever | prawie nigdy | 3
+## adv | hardly ever | prawie nigdy
 ? Znaczy „almost never”. Zdanie jest twierdzące, bez didn't.
 ! My boss [hardly ever] {smiled|smile}.
 We [hardly ever] {saw|see} our neighbours. = Prawie nigdy nie widywaliśmy sąsiadów.
@@ -194,8 +357,16 @@ It [hardly ever] {rained|rain} on the island. = Na wyspie prawie nigdy nie pada�
 He [hardly ever] {talked|talk} about the war. = Prawie nigdy nie mówił o wojnie.
 The old lift [hardly ever] {worked|work}. = Stara winda prawie nigdy nie działała.
 She {was|be} [hardly ever] at home. = Prawie nigdy nie było jej w domu.
+My parents [hardly ever] {argued|argue}. = Moi rodzice prawie nigdy się nie kłócili.
+The bus {was|be} [hardly ever] full. = Autobus prawie nigdy nie był pełny.
+I [hardly ever] {lost|lose} at chess. = Prawie nigdy nie przegrywałem w szachy.
+{Was he|he / be} [hardly ever] ill? = Prawie nigdy nie chorował?
+{Were they|they / be} [hardly ever] together? = Prawie nigdy nie byli razem?
+{Was the office|the office / be} [hardly ever] open? = Biuro prawie nigdy nie było otwarte?
+{Were you|you / be} [hardly ever] late for work? = Prawie nigdy nie spóźniałeś się do pracy?
+{Was the lake|the lake / be} [hardly ever] frozen? = Jezioro prawie nigdy nie było zamarznięte?
 
-## adv | too | zbyt, za | 3
+## adv | too | zbyt, za
 ? Więcej, niż trzeba: too hot, too much noise. Too stoi przed przymiotnikiem.
 ! The sofa {was|be} [too] big for the lift, so we {left|leave} it outside.
 It {was|be} [too] late to call anybody. = Było za późno, żeby do kogokolwiek dzwonić.
@@ -203,8 +374,17 @@ You {drove|drive} [too] fast and {missed|miss} the exit. = Jechałeś za szybko 
 There {was|be} [too] much salt in the soup. = W zupie było za dużo soli.
 I {was|be} [too] tired to argue. = Byłem zbyt zmęczony, żeby się kłócić.
 They {invited|invite} [too] many people to the wedding. = Zaprosili na wesele zbyt wielu ludzi.
+The coffee {was|be} [too] hot to drink. = Kawa była za gorąca, żeby ją pić.
+The dress {was|be} [too] expensive. = Sukienka była za droga.
+The questions {were|be} [too] easy. = Pytania były za łatwe.
+My boots {were|be} [too] tight. = Moje buty były za ciasne.
+The music {was|be} [too] loud for my grandparents. = Muzyka była za głośna dla moich dziadków.
+It {wasn't|not be} [too] cold to swim. = Nie było za zimno, żeby pływać.
+He {didn't drive|not drive} [too] fast. = Nie jechał za szybko.
+{Was the soup|the soup / be} [too] salty? = Zupa była za słona?
+{Were we|we / be} [too] loud last night? = Byliśmy za głośno wczoraj wieczorem?
 
-## adv | enough | wystarczająco | 5
+## adv | enough | wystarczająco
 ? Stoi po przymiotniku (old enough), ale przed rzeczownikiem (enough time).
 ! We {had|have} [enough] food, but the table {wasn't|not be} big [enough].
 He {wasn't|not be} old [enough] to vote. = Nie był wystarczająco dorosły, żeby głosować. ~ He was not old enough to vote.
@@ -213,8 +393,16 @@ The water {was|be} warm [enough] to swim. = Woda była wystarczająco ciepła, �
 {Did you get|you / get} [enough] sleep? = Wystarczająco się wyspałeś?
 She {didn't run|not run} fast [enough] to win. = Nie biegła wystarczająco szybko, żeby wygrać.
 There {weren't|not be} [enough] chairs, so we {sat|sit} on the floor. = Nie było dość krzeseł, więc usiedliśmy na podłodze.
+The rope {was|be} long [enough]. = Lina była wystarczająco długa.
+The room {was|be} big [enough] for a piano. = Pokój był wystarczająco duży na pianino.
+You {were|be} old [enough] to understand. = Byłeś wystarczająco dorosły, żeby zrozumieć.
+There {was|be} [enough] space for everyone. = Było dość miejsca dla wszystkich.
+The soup {was|be} hot [enough]. = Zupa była wystarczająco gorąca.
+He {had|have} [enough] courage to say no. = Miał dość odwagi, żeby odmówić.
+{Was the bed|the bed / be} big [enough]? = Łóżko było wystarczająco duże?
+{Did they give|they / give} you [enough] information? = Dali ci wystarczająco dużo informacji?
 
-## adv | such a | taki, tak | 5
+## adv | such a | taki, tak
 ? Such a + przymiotnik + rzeczownik: such a nice day. Sam przymiotnik: so nice.
 ! It {was|be} [such a] good book that I {read|read} it twice.
 We {had|have} [such a] terrible day. = Mieliśmy taki okropny dzień.
@@ -223,8 +411,17 @@ She {told|tell} [such a] funny story that Dad {cried|cry}. = Opowiedziała tak �
 It {was|be} [such a] small village that it {didn't have|not have} a name. = To była tak mała wieś, że nie miała nazwy.
 Why {did you make|you / make} [such a] big fire? = Dlaczego rozpaliłeś takie duże ognisko?
 I never {expected|expect} [such a] warm welcome. = Nigdy nie spodziewałem się tak ciepłego powitania.
+It {was|be} [such a] long flight. = To był taki długi lot.
+She {had|have} [such a] beautiful voice. = Miała taki piękny głos.
+It {was|be} [such an] easy question. = To było takie łatwe pytanie.
+You {were|be} [such a] quiet child. = Byłeś takim cichym dzieckiem.
+It {wasn't|not be} [such a] bad idea. = To nie był taki zły pomysł.
+He {didn't have|not have} [such a] big car then. = Nie miał wtedy takiego dużego samochodu.
+{Was it|it / be} [such a] big problem? = Czy to był taki duży problem?
+{Did you expect|you / expect} [such a] high price? = Spodziewałeś się takiej wysokiej ceny?
+Why {was she|she / be} in [such a] hurry? = Dlaczego tak się spieszyła?
 
-## modal | might | może, być może | 5
+## modal | might | może, być może
 ? Mówi, że coś jest możliwe teraz albo w przyszłości. Past Simple podaje powód.
 ! She [might] be angry. You {forgot|forget} her birthday.
 He [might] not come. He {didn't answer|not answer} my message. = Może nie przyjść. Nie odpowiedział na moją wiadomość.
@@ -233,8 +430,22 @@ We [might] win. Their best player {broke|break} his leg. = Możemy wygrać. Ich 
 You [might] need a coat. It {snowed|snow} there last night. = Możesz potrzebować płaszcza. Padał tam w nocy śnieg.
 They [might] know the answer. They {studied|study} physics. = Mogą znać odpowiedź. Studiowali fizykę.
 I [might] be late. The trains {stopped|stop} an hour ago. = Mogę się spóźnić. Pociągi stanęły godzinę temu.
+We [might] move. My mum {got|get} a job in Oslo. = Może się przeprowadzimy. Mama dostała pracę w Oslo.
+He [might] be ill. He {didn't come|not come} to work. = Może jest chory. Nie przyszedł do pracy.
+She [might] not know. We {didn't tell|not tell} her. = Może nie wiedzieć. Nie powiedzieliśmy jej.
+I [might] fail. I {didn't study|not study} enough. = Mogę oblać. Nie uczyłem się wystarczająco.
+They [might] be hungry. They {didn't have|not have} dinner. = Mogą być głodni. Nie jedli kolacji.
+It [might] be his umbrella. {Did he leave|he / leave} it here? = To może być jego parasol. Zostawił go tutaj?
+She [might] come. What {did she say|she / say}? = Ona może przyjść. Co powiedziała?
+You [might] know him. {Did you study|you / study} in Poznań? = Możesz go znać. Studiowałeś w Poznaniu?
+There [might] be a problem. {Did you hear|you / hear} that noise? = Może być jakiś problem. Słyszałeś ten hałas?
+He [might] be lost. He {didn't take|not take} the map. = Mógł się zgubić. Nie wziął mapy.
+We [might] be late. The taxi {didn't come|not come}. = Możemy się spóźnić. Taksówka nie przyjechała.
+It [might] be too late. {Did they close|they / close} at five? = Może być za późno. Zamknęli o piątej?
+He [might] help us. {Did you ask|you / ask} him? = On może nam pomóc. Zapytałeś go?
+I [might] buy it. How much {did you pay|you / pay}? = Może to kupię. Ile zapłaciłeś?
 
-## modal | was able to | zdołał, udało mu się | 5
+## modal | was able to | zdołał, udało mu się
 ? Jednorazowy sukces w przeszłości: was able to. Could mówi o ogólnej umiejętności.
 ! The door {was|be} locked, but we [were able to] climb in.
 The firemen [were able to] save all the horses. = Strażacy zdołali uratować wszystkie konie.
@@ -243,8 +454,22 @@ She [was able to] finish the race with one shoe. = Udało jej się ukończyć bi
 [Were you able to] fix it? = Udało ci się to naprawić?
 He {lost|lose} the map, but he [was able to] find the camp. = Zgubił mapę, ale zdołał znaleźć obóz.
 We {left|leave} late, but we [were able to] catch the train. = Wyszliśmy późno, ale udało nam się złapać pociąg.
+The door {was|be} heavy, but he [was able to] open it. = Drzwi były ciężkie, ale zdołał je otworzyć.
+The doctor {came|come} late, but she [was able to] help. = Lekarka przyszła późno, ale zdołała pomóc.
+We [weren't able to] find a hotel. = Nie udało nam się znaleźć hotelu.
+He {ran|run} fast, but he [wasn't able to] catch the thief. = Biegł szybko, ale nie zdołał złapać złodzieja.
+They [weren't able to] save the ship. = Nie zdołali uratować statku.
+[Was she able to] speak after the accident? = Była w stanie mówić po wypadku?
+[Were they able to] escape? = Udało im się uciec?
+How [were you able to] do it so fast? = Jak udało ci się to zrobić tak szybko?
+[Was he able to] repair the clock? = Udało mu się naprawić zegar?
+She [wasn't able to] walk after she {broke|break} her leg. = Nie mogła chodzić, po tym jak złamała nogę.
+I {read|read} it twice, but I [wasn't able to] understand it. = Przeczytałem to dwa razy, ale nie zdołałem zrozumieć.
+We [weren't able to] sleep because the baby {cried|cry}. = Nie mogliśmy spać, bo dziecko płakało.
+[Were you able to] see the stage when you {sat|sit} at the back? = Mogłeś zobaczyć scenę, kiedy siedziałeś z tyłu?
+[Was the pilot able to] land when the storm {started|start}? = Pilot zdołał wylądować, kiedy zaczęła się burza?
 
-## modal | used to | kiedyś zwykle | 5
+## modal | used to | kiedyś zwykle
 ? Dawny nawyk albo stan, którego już nie ma. Pytanie i przeczenie: did + use to.
 ! This cinema [used to] be a church.
 I [used to] hate olives, but then I {moved|move} to Greece. = Kiedyś nie znosiłem oliwek, ale potem przeprowadziłem się do Grecji.
@@ -253,8 +478,23 @@ She [used to] have long hair, and then she {joined|join} the army. = Kiedyś mia
 [Did you use to] play here as a child? = Bawiłeś się tu jako dziecko?
 There [used to] be a lake here, but it {dried|dry} up. = Kiedyś było tu jezioro, ale wyschło.
 My dad [didn't use to] cook. = Mój tata kiedyś nie gotował. ~ My dad never used to cook.
+My grandmother [used to] work in a circus. = Moja babcia kiedyś pracowała w cyrku.
+We [didn't use to] lock the door. = Kiedyś nie zamykaliśmy drzwi na klucz.
+I [didn't use to] like coffee. = Kiedyś nie lubiłem kawy.
+This street [didn't use to] be so busy. = Ta ulica kiedyś nie była taka ruchliwa.
+She [didn't use to] wear glasses. = Kiedyś nie nosiła okularów.
+[Did your dad use to] have a beard? = Twój tata miał kiedyś brodę?
+[Did they use to] live next door? = Mieszkali kiedyś obok?
+[Did this place use to] be a school? = Czy tu była kiedyś szkoła?
+Where [did you use to] go on holiday? = Dokąd kiedyś jeździłeś na wakacje?
+He [didn't use to] eat meat. = Kiedyś nie jadł mięsa.
+They [didn't use to] have a car. = Kiedyś nie mieli samochodu.
+There [used to] be a bakery here. = Kiedyś była tu piekarnia.
+My sister [used to] bite her nails. = Moja siostra kiedyś obgryzała paznokcie.
+[Did you use to] have a dog? = Miałeś kiedyś psa?
+[Did she use to] teach here? = Uczyła tu kiedyś?
 
-## func | I'd rather… | Wolałbym… | 5
+## func | I'd rather… | Wolałbym…
 ? Po I'd rather jest czasownik bez to: I'd rather stay.
 ! [I'd rather] stay in. I {didn't sleep|not sleep} at all last night.
 [I'd rather] walk. The last taxi driver {got|get} lost. = Wolałbym iść pieszo. Ostatni taksówkarz się zgubił.
@@ -263,8 +503,23 @@ My dad [didn't use to] cook. = Mój tata kiedyś nie gotował. ~ My dad never us
 [I'd rather] sit here. Somebody {spilled|spill} juice on that chair. = Wolałbym usiąść tutaj. Ktoś rozlał sok na tamto krzesło.
 [I'd rather] wait. The first offer {seemed|seem} strange. = Wolałbym poczekać. Pierwsza oferta wydawała się dziwna.
 [I'd rather] pay by card. I {spent|spend} all my cash. = Wolałbym zapłacić kartą. Wydałem całą gotówkę.
+[I'd rather] cook at home. That restaurant {was|be} awful. = Wolałbym gotować w domu. Tamta restauracja była okropna.
+[I'd rather] go tomorrow. I {didn't pack|not pack} my things. = Wolałbym jechać jutro. Nie spakowałem rzeczy.
+[I'd rather] take the bus. I {didn't like|not like} the last taxi. = Wolałbym autobus. Ostatnia taksówka mi się nie podobała.
+[I'd rather] call him. He {didn't read|not read} my email. = Wolałbym do niego zadzwonić. Nie przeczytał mojego maila.
+[I'd rather] see another flat. This one {didn't have|not have} a kitchen. = Wolałbym zobaczyć inne mieszkanie. To nie miało kuchni.
+[I'd rather] hear it from you. What {did he do|he / do}? = Wolałbym usłyszeć to od ciebie. Co on zrobił?
+[I'd rather] check first. {Did you lock|you / lock} the car? = Wolałbym najpierw sprawdzić. Zamknąłeś samochód?
+[I'd rather] know the truth. {Did they fire|they / fire} you? = Wolałbym znać prawdę. Zwolnili cię?
+[I'd rather] eat something else. {Did you put|you / put} garlic in it? = Wolałbym zjeść coś innego. Dodałeś do tego czosnku?
+[I'd rather] wait inside. You {didn't tell|not tell} me about the wind. = Wolałbym zaczekać w środku. Nie powiedziałeś mi o wietrze.
+[I'd rather] do it myself. You {didn't finish|not finish} last time. = Wolałbym zrobić to sam. Ostatnio nie skończyłeś.
+[I'd rather] use the old one. The new one {didn't work|not work}. = Wolałbym użyć starego. Nowy nie działał.
+[I'd rather] not guess. Who {told|tell} you? = Wolałbym nie zgadywać. Kto ci powiedział?
+[I'd rather] ask now. When {did you decide|you / decide}? = Wolałbym zapytać teraz. Kiedy się zdecydowałeś?
+[I'd rather] leave early. {Did you see|you / see} the traffic? = Wolałbym wyjechać wcześnie. Widziałeś korki?
 
-## func | Would you mind…? | Czy mógłbyś…? | 5
+## func | Would you mind…? | Czy mógłbyś…?
 ? Bardzo uprzejma prośba. Dalej czasownik z -ing. Zgoda brzmi: No, not at all.
 ! [Would you mind] repeating that? I {didn't catch|not catch} your name.
 [Would you mind] opening the window? Somebody {burned|burn} the toast. = Czy mógłbyś otworzyć okno? Ktoś spalił tosty.
@@ -273,8 +528,22 @@ My dad [didn't use to] cook. = Mój tata kiedyś nie gotował. ~ My dad never us
 [Would you mind] helping me? My car {broke|break} down. = Czy mógłby mi pan pomóc? Zepsuł mi się samochód.
 [Would you mind] checking the bill? We {didn't order|not order} oysters. = Czy mógłby pan sprawdzić rachunek? Nie zamawialiśmy ostryg.
 [Would you mind] speaking up? The music {got|get} louder. = Czy mógłbyś mówić głośniej? Muzyka zrobiła się głośniejsza.
+[Would you mind] signing it again? You {used|use} a pencil. = Czy mógłby pan podpisać jeszcze raz? Użył pan ołówka.
+[Would you mind] sending it again? I {didn't get|not get} the file. = Czy mógłbyś to wysłać jeszcze raz? Nie dostałem pliku.
+[Would you mind] closing the door? You {didn't shut|not shut} it. = Czy mógłbyś zamknąć drzwi? Nie zamknąłeś ich.
+[Would you mind] explaining that? I {didn't follow|not follow} the last part. = Czy mógłbyś to wyjaśnić? Nie zrozumiałem ostatniej części.
+[Would you mind] lending me a pen? I {didn't bring|not bring} one. = Czy mógłbyś pożyczyć mi długopis? Nie wziąłem żadnego.
+[Would you mind] telling me the price? How much {did you pay|you / pay}? = Czy mógłbyś mi podać cenę? Ile zapłaciłeś?
+[Would you mind] looking again? {Did you check|you / check} the drawer? = Czy mógłbyś poszukać jeszcze raz? Sprawdziłeś szufladę?
+[Would you mind] moving a bit? {Did I step|I / step} on your foot? = Czy mógłby się pan trochę przesunąć? Nadepnąłem panu na stopę?
+[Would you mind] waiting outside? {Did the nurse call|the nurse / call} you? = Czy mogłaby pani zaczekać na zewnątrz? Czy pielęgniarka panią wołała?
+[Would you mind] slowing down? I {didn't write|not write} everything down. = Czy mógłby pan zwolnić? Nie zapisałem wszystkiego.
+[Would you mind] changing the glass? You {didn't wash|not wash} it. = Czy mógłby pan wymienić szklankę? Nie umył jej pan.
+[Would you mind] saying that again? {Did you say|you / say} Monday? = Czy mógłbyś to powtórzyć? Powiedziałeś: poniedziałek?
+[Would you mind] calling her? {Did she forget|she / forget} our meeting? = Czy mógłbyś do niej zadzwonić? Zapomniała o naszym spotkaniu?
+[Would you mind] showing me? How {did you open|you / open} it? = Czy mógłbyś mi pokazać? Jak to otworzyłeś?
 
-## func | I'm looking forward to… | Nie mogę się doczekać… | 5
+## func | I'm looking forward to… | Nie mogę się doczekać…
 ? Po to stoi rzeczownik albo czasownik z -ing: looking forward to seeing you.
 ! [I'm looking forward to] the trip. We {booked|book} it months ago.
 [I'm looking forward to] meeting her. You {told|tell} me so much about her. = Nie mogę się doczekać, aż ją poznam. Tyle mi o niej opowiadałeś.
@@ -283,8 +552,22 @@ My dad [didn't use to] cook. = Mój tata kiedyś nie gotował. ~ My dad never us
 [I'm looking forward to] seeing the results. We {worked|work} really hard. = Nie mogę się doczekać wyników. Naprawdę ciężko pracowaliśmy.
 [I'm looking forward to] sleeping in my own bed. The hotel {was|be} awful. = Nie mogę się doczekać spania we własnym łóżku. Hotel był okropny.
 [I'm looking forward to] hearing from you. I {sent|send} my CV on Monday. = Czekam na wiadomość od państwa. Wysłałem CV w poniedziałek.
+[I'm looking forward to] the holidays. I {didn't have|not have} any last year. = Nie mogę się doczekać wakacji. W zeszłym roku ich nie miałem.
+[I'm looking forward to] the match. We {didn't play|not play} for a month. = Nie mogę się doczekać meczu. Nie graliśmy od miesiąca.
+[I'm looking forward to] dinner. I {didn't eat|not eat} anything all day. = Nie mogę się doczekać kolacji. Cały dzień nic nie jadłem.
+[I'm looking forward to] seeing Rome. We {didn't stop|not stop} there last time. = Nie mogę się doczekać, aż zobaczę Rzym. Ostatnio się tam nie zatrzymaliśmy.
+[I'm looking forward to] the concert. {Did you get|you / get} the tickets? = Nie mogę się doczekać koncertu. Dostałeś bilety?
+[I'm looking forward to] trying your soup. {Did you make|you / make} it yourself? = Nie mogę się doczekać, aż spróbuję twojej zupy. Sam ją zrobiłeś?
+[I'm looking forward to] your story. What {happened|happen} next? = Nie mogę się doczekać twojej historii. Co się stało potem?
+[I'm looking forward to] the party. Who {did you invite|you / invite}? = Nie mogę się doczekać imprezy. Kogo zaprosiłeś?
+[I'm looking forward to] the film. I {didn't read|not read} the book. = Nie mogę się doczekać filmu. Nie czytałem książki.
+[I'm looking forward to] a quiet evening. The phone {didn't stop|not stop} all day. = Nie mogę się doczekać spokojnego wieczoru. Telefon dzwonił bez przerwy cały dzień.
+[I'm looking forward to] the snow. It {didn't snow|not snow} last year. = Nie mogę się doczekać śniegu. W zeszłym roku nie padał.
+[I'm looking forward to] the trip. {Did you book|you / book} the hotel? = Nie mogę się doczekać wyjazdu. Zarezerwowałeś hotel?
+[I'm looking forward to] meeting them. Where {did you meet|you / meet}? = Nie mogę się doczekać, aż ich poznam. Gdzie się poznaliście?
+[I'm looking forward to] the wedding. {Did they choose|they / choose} a date? = Nie mogę się doczekać wesela. Wybrali datę?
 
-## phr | give up | poddać się, rzucić (nałóg) | 3
+## phr | give up | poddać się, rzucić (nałóg)
 ? Poddać się albo przestać coś robić. Przeszłość: gave up. Dalej czasownik z -ing.
 ! He <gave up|give up> smoking and {started|start} eating carrots.
 We <gave up|give up> after three hours and {called|call} a plumber. = Poddaliśmy się po trzech godzinach i zadzwoniliśmy po hydraulika.
@@ -292,8 +575,17 @@ She never <gave up|give up> her dream of a farm. = Nigdy nie zrezygnowała z mar
 Why <did you give up|you / give up> piano lessons? = Dlaczego zrezygnowałeś z lekcji gry na pianinie?
 I <didn't give up|not give up>, although it {hurt|hurt}. = Nie poddałem się, chociaż bolało.
 My brother <gave up|give up> meat for a month. = Mój brat zrezygnował z mięsa na miesiąc.
+The runner <gave up|give up> after two kilometres. = Biegacz poddał się po dwóch kilometrach.
+My aunt <gave up|give up> sugar in January. = Moja ciocia rzuciła cukier w styczniu.
+They <gave up|give up> the search at night. = W nocy przerwali poszukiwania.
+He <gave up|give up> his seat for an old lady. = Ustąpił miejsca starszej pani.
+The company <gave up|give up> the project. = Firma porzuciła projekt.
+She <didn't give up|not give up> her job. = Nie zrezygnowała z pracy.
+<Did you give up|you / give up> coffee? = Rzuciłeś kawę?
+When <did they give up|they / give up> hope? = Kiedy stracili nadzieję?
+<Did the police give up|the police / give up> the search? = Czy policja przerwała poszukiwania?
 
-## phr | run out of | (komuś) skończyło się coś | 5
+## phr | run out of | (komuś) skończyło się coś
 ? Po polsku „skończył nam się cukier”, po angielsku podmiotem jest osoba: We ran out of sugar.
 ! We <ran out of|run out of> petrol in the middle of the desert.
 They <ran out of|run out of> ideas after ten minutes. = Pomysły skończyły im się po dziesięciu minutach.
@@ -302,8 +594,16 @@ The café <ran out of|run out of> milk, so I {drank|drink} black coffee. = W kaw
 <Did you run out of|you / run out of> paper again? = Znowu skończył ci się papier?
 She <ran out of|run out of> patience and {left|leave} the room. = Skończyła jej się cierpliwość i wyszła z pokoju.
 We <didn't run out of|not run out of> food during the storm. = Podczas burzy nie skończyło nam się jedzenie.
+The printer <ran out of|run out of> ink. = W drukarce skończył się tusz.
+The restaurant <ran out of|run out of> fish. = W restauracji skończyła się ryba.
+The soldiers <ran out of|run out of> water. = Żołnierzom skończyła się woda.
+My phone <ran out of|run out of> battery. = W moim telefonie padła bateria.
+He <ran out of|run out of> luck. = Skończyło mu się szczęście.
+They <didn't run out of|not run out of> money. = Pieniądze im się nie skończyły.
+When <did we run out of|we / run out of> milk? = Kiedy skończyło nam się mleko?
+<Did the shop run out of|the shop / run out of> bread? = Czy w sklepie skończył się chleb?
 
-## phr | look after | opiekować się | 3
+## phr | look after | opiekować się
 ? Opiekować się kimś albo czymś. Look for to co innego: szukać.
 ! Our neighbour <looked after|look after> the plants, and they all {died|die}.
 She <looked after|look after> her little brothers every evening. = Co wieczór opiekowała się młodszymi braćmi.
@@ -311,8 +611,17 @@ Who <looked after|look after> the dog? = Kto opiekował się psem?
 He <looked after|look after> that car like a baby. = Dbał o ten samochód jak o dziecko.
 The nurses <looked after|look after> me really well. = Pielęgniarki naprawdę dobrze się mną opiekowały.
 You <didn't look after|not look after> your teeth. = Nie dbałeś o zęby.
+My grandparents <looked after|look after> us in summer. = Latem opiekowali się nami dziadkowie.
+A stranger <looked after|look after> my bag. = Obca osoba popilnowała mojej torby.
+The boy <looked after|look after> the sick bird. = Chłopiec opiekował się chorym ptakiem.
+I <looked after|look after> their garden for a month. = Przez miesiąc zajmowałem się ich ogrodem.
+She <looked after|look after> her father. = Opiekowała się ojcem.
+He <didn't look after|not look after> the plants. = Nie dbał o rośliny.
+<Did they look after|they / look after> you well? = Dobrze się tobą opiekowali?
+Who <did she look after|she / look after>? = Kim się opiekowała?
+<Did you look after|you / look after> the shop alone? = Sam zajmowałeś się sklepem?
 
-## phr | put off | odłożyć na później | 5
+## phr | put off | odłożyć na później
 ? Przełożyć coś na później. Przeszłość taka sama: put off. Dalej czasownik z -ing.
 ! They <put off|put off> the wedding because the groom {had|have} mumps.
 The teacher <put off|put off> the test until Friday. = Nauczycielka przełożyła test na piątek.
@@ -321,8 +630,16 @@ We <put off|put off> the meeting because nobody {was|be} ready. = Przełożyliś
 Why <did you put off|you / put off> the decision? = Dlaczego odłożyłeś tę decyzję?
 She <didn't put off|not put off> the operation. = Nie odłożyła operacji.
 The band <put off|put off> the concert because of the snow. = Zespół przełożył koncert z powodu śniegu.
+The school <put off|put off> the trip. = Szkoła przełożyła wycieczkę.
+He <put off|put off> the visit to the doctor. = Odłożył wizytę u lekarza.
+The airline <put off|put off> our flight. = Linia lotnicza przełożyła nasz lot.
+We <put off|put off> the move until spring. = Odłożyliśmy przeprowadzkę do wiosny.
+The council <put off|put off> the repairs again. = Gmina znowu odłożyła naprawy.
+They <didn't put off|not put off> the match. = Nie przełożyli meczu.
+<Did the boss put off|the boss / put off> the meeting? = Czy szef przełożył spotkanie?
+How long <did you put off|you / put off> the repairs? = Jak długo odkładałeś naprawę?
 
-## idiom | make up your mind | zdecydować się | 5
+## idiom | make up your mind | zdecydować się
 ? Podjąć decyzję. Your zmienia się z osobą: made up my mind, made up her mind.
 ! She <made up her mind|make up her mind> in the last minute of the sale.
 I <made up my mind|make up my mind> and {bought|buy} the yellow one. = Zdecydowałem się i kupiłem żółty.
@@ -331,8 +648,16 @@ When {did you make up|you / make up} [your mind]? = Kiedy podjąłeś decyzję?
 We finally <made up our minds|make up our minds> and {ordered|order} pizza. = W końcu się zdecydowaliśmy i zamówiliśmy pizzę.
 They never <made up their minds|make up their minds> about the name. = Nigdy się nie zdecydowali co do imienia.
 The voters <made up their minds|make up their minds> early. = Wyborcy zdecydowali wcześnie.
+My father <made up his mind|make up his mind> in five seconds. = Mój ojciec zdecydował się w pięć sekund.
+The judge <made up her mind|make up her mind> before lunch. = Sędzia podjęła decyzję przed obiadem.
+They <made up their minds|make up their minds> about the school. = Zdecydowali się w sprawie szkoły.
+You <made up your mind|make up your mind> too fast. = Zdecydowałeś się za szybko.
+The team <made up their minds|make up their minds> without us. = Zespół podjął decyzję bez nas.
+I <didn't make up my mind|not make up my mind> in time. = Nie zdecydowałem się na czas.
+<Did she make up her mind|she / make up her mind> about the job? = Podjęła decyzję w sprawie pracy?
+How <did you make up your mind|you / make up your mind>? = Jak podjąłeś decyzję?
 
-## idiom | keep in touch | być w kontakcie | 3
+## idiom | keep in touch | być w kontakcie
 ? Utrzymywać kontakt. Przeszłość: kept in touch. Z kimś: with.
 ! We <kept in touch|keep in touch> for years, although we {lived|live} on different continents.
 They <didn't keep in touch|not keep in touch> after school. = Nie utrzymywali kontaktu po szkole.
@@ -340,8 +665,16 @@ She <kept in touch|keep in touch> with her first teacher. = Utrzymywała kontakt
 {Did you keep|you / keep} [in touch] with anybody from the camp? = Utrzymywałeś kontakt z kimś z obozu?
 My grandparents <kept in touch|keep in touch> by letter. = Moi dziadkowie utrzymywali kontakt listownie.
 He {promised|promise} to write, but he <didn't keep in touch|not keep in touch>. = Obiecał pisać, ale nie utrzymywał kontaktu.
+My old boss <kept in touch|keep in touch> with me. = Mój dawny szef utrzymywał ze mną kontakt.
+The two families <kept in touch|keep in touch> after the war. = Po wojnie te dwie rodziny utrzymywały kontakt.
+I <kept in touch|keep in touch> with my host family. = Utrzymywałem kontakt z rodziną, u której mieszkałem.
+The sisters <kept in touch|keep in touch> by phone. = Siostry utrzymywały kontakt telefoniczny.
+We <kept in touch|keep in touch> for ten years. = Utrzymywaliśmy kontakt przez dziesięć lat.
+<Did you keep in touch|you / keep in touch> after the course? = Utrzymywaliście kontakt po kursie?
+How <did they keep in touch|they / keep in touch> without phones? = Jak utrzymywali kontakt bez telefonów?
+<Did your brother keep in touch|your brother / keep in touch> with her? = Czy twój brat utrzymywał z nią kontakt?
 
-## idiom | under the weather | nie w formie, trochę chory | 3
+## idiom | under the weather | nie w formie, trochę chory
 ? Idiom: czuć się trochę chorym. Zwykle z feel albo be.
 ! I {felt|feel} [under the weather], so I {stayed|stay} in bed.
 She {was|be} [under the weather] on her birthday. = W swoje urodziny była trochę chora.
@@ -349,3 +682,11 @@ He {looked|look} [under the weather], but he {came|come} to work. = Wyglądał n
 {Did you feel|you / feel} [under the weather] after the trip? = Czułeś się po wyjeździe trochę chory?
 The whole team {felt|feel} [under the weather] before the final. = Przed finałem cała drużyna była nie w formie.
 I {wasn't|not be} really ill, just a bit [under the weather]. = Nie byłem naprawdę chory, tylko trochę nie w formie.
+The boss {was|be} [under the weather] on Monday. = W poniedziałek szef był nie w formie.
+My grandfather {felt|feel} [under the weather] after lunch. = Po obiedzie dziadek źle się czuł.
+The singer {was|be} [under the weather]. = Piosenkarka była trochę chora.
+We {were|be} both [under the weather]. = Oboje byliśmy trochę chorzy.
+The cat {looked|look} [under the weather]. = Kot wyglądał na chorego.
+She {didn't feel|not feel} [under the weather] at all. = Wcale nie czuła się chora.
+{Were you|you / be} [under the weather] last week? = Byłeś w zeszłym tygodniu trochę chory?
+{Was the teacher|the teacher / be} [under the weather]? = Czy nauczycielka była nie w formie?

@@ -137,7 +137,7 @@ const LESSON_KEY = "engmaster_lesson_v1";
 export function useLesson() {
   const [lesson, setLesson] = useState(() => {
     const l = readLocal(LESSON_KEY);
-    return l?.v === 1 && Array.isArray(l.steps) ? l : null;
+    return l?.v === 2 && Array.isArray(l.steps) ? l : null;
   });
   const latest = useRef(lesson);
   const update = useCallback(next => {

@@ -410,7 +410,7 @@ function buildSingleExercise(index, blockIndex, structureId, takeVerb, subject, 
   const v = takeVerb(POOLS[actualStruct] ?? ACTION_VERBS);
   const s = subject;
   const hg = hgObj;
-  const pass = PASSIVE_TEMPLATES[index % PASSIVE_TEMPLATES.length];
+  const pass = passiveOrder[index % passiveOrder.length];
   const cond = CONDITIONAL_CLAUSES[index % CONDITIONAL_CLAUSES.length];
 
   const useCould = index % 2 === 1;
@@ -822,7 +822,7 @@ function buildSingleExercise(index, blockIndex, structureId, takeVerb, subject, 
         break;
       }
       case "passive": {
-        const subjLow = pass.subjEn.charAt(0).toLowerCase() + pass.subjEn.slice(1);
+        const subjLow = pass.subjEn === "English" ? "English" : pass.subjEn.charAt(0).toLowerCase() + pass.subjEn.slice(1);
         if (usePastPassive) {
           const aux = pass.plural ? "Were" : "Was";
           accepted = [`${aux} ${subjLow} ${pass.v3}`];
@@ -1118,7 +1118,10 @@ function buildSingleExercise(index, blockIndex, structureId, takeVerb, subject, 
   };
 }
 
+let passiveOrder = PASSIVE_TEMPLATES; // tasowane przy każdym arkuszu, inaczej strona bierna daje zawsze te same zdania
+
 export function generateWorksheet(structureId, count = 25) {
+  passiveOrder = shuffleArray(PASSIVE_TEMPLATES);
   const perBlock = count / 5;
   const queue = shuffleArray(ACTION_VERBS);
   const shuffledHg = shuffleArray(HAVE_GOT_OBJECTS);

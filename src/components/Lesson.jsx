@@ -1,9 +1,10 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, Check, Eye, ListChecks, RefreshCw, Sparkles, Volume2, X } from "lucide-react";
+import { ArrowRight, Check, Eye, ListChecks, RefreshCw, Shuffle, Sparkles, Volume2, X } from "lucide-react";
 import { structById } from "../data/grammar.js";
-import { TENSES } from "../data/addons.js";
-import { askJson, explainPrompt, useClaude } from "../lib/claude.js";
-import { blockDone, checkTask, extraTask, isFilled, plain, stepDone, stepScore } from "../lib/lesson.js";
+import { addonById, TENSES } from "../data/addons.js";
+import { askJson, explainPrompt, sentencesPrompt, useClaude } from "../lib/claude.js";
+import { blockDone, blockMastered, blockTasks, canDraw, checkTask, cleanWords, isFilled, plain, redraw, SECTIONS, sectionState, stepDone } from "../lib/lesson.js";
+import { useCustomWords } from "../lib/store.js";
 import { speak } from "../lib/speech.js";
 import { ReadingView } from "./Readings.jsx";
 import { VerbPractice } from "./VerbPractice.jsx";
@@ -11,8 +12,8 @@ import { Chip, Marked } from "./marks.jsx";
 import { plainInput } from "./ui.jsx";
 
 export const tenseName = id => TENSES.find(t => t.id === id)?.name ?? id;
-const primary = "inline-flex min-h-13 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-7 text-lg font-bold text-white hover:bg-indigo-700 disabled:opacity-60";
-const secondary = "inline-flex min-h-13 items-center justify-center gap-2 rounded-lg border border-slate-400 bg-white px-5 text-base font-semibold text-slate-900 hover:border-slate-900";
+const primary = "inline-flex min-h-13 items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 text-lg font-bold text-white hover:bg-indigo-700 disabled:opacity-60 sm:px-7";
+const secondary = "inline-flex min-h-13 items-center justify-center gap-2 rounded-lg border border-slate-400 bg-white px-3.5 text-base font-semibold text-slate-900 hover:border-slate-900 sm:px-5";
 const small = "inline-flex min-h-10 items-center gap-1.5 rounded-md px-2 text-sm font-semibold text-indigo-700 hover:bg-indigo-50";
 
 const blockName = (lesson, block) => (block.word ? lesson.words[block.word].label : block.id.endsWith("-mix") ? "wszystkie razem" : "");
@@ -33,23 +34,22 @@ function Rail({ lesson, at, block, goBlock, onPick }) {
   return (
     <ol className="flex flex-col gap-0.5">
       {lesson.steps.map((s, i) => {
-        const current = i === at, done = stepDone(lesson, s), score = s.blocks ? stepScore(lesson, s) : null;
+        const current = i === at, done = stepDone(lesson, s), good = s.blocks?.filter(b => blockMastered(lesson, b)).length;
         return (
           <li key={s.id}>
             <a href={`#krok-${i}`} onClick={onPick} aria-current={current ? "step" : undefined} className={`flex min-h-11 items-center gap-2.5 rounded-lg px-2.5 py-2 text-slate-900 ${current ? "bg-indigo-100 font-bold" : "font-medium hover:bg-slate-50"}`}>
               <span aria-hidden="true" className={`flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full border-[1.5px] ${done ? "border-ok bg-ok text-white" : current ? "border-indigo-600 bg-white" : "border-slate-400 bg-white"}`}>{done && <Check className="h-3.5 w-3.5" strokeWidth={3} />}</span>
               <span className="flex-1 leading-tight">{s.name}{done && <span className="sr-only"> (zrobione)</span>}</span>
-              {score?.done > 0 && <span className="text-sm font-medium text-slate-600">{score.ok} z {score.max}</span>}
+              {s.blocks?.length > 1 && good > 0 && <span className="text-sm font-medium text-slate-600">{good} z {s.blocks.length}</span>}{s.blocks?.length === 1 && <Bars lesson={lesson} block={s.blocks[0]} />}
             </a>
             {current && s.blocks?.length > 1 && (
               <ul className="mb-2 ml-9 mt-0.5 flex flex-col">
                 {s.blocks.map((b, k) => {
-                  const ready = blockDone(lesson, b), slip = b.tasks.some(t => lesson.mistakes[t.id]);
                   return (
                     <li key={b.id}>
                       <button type="button" onClick={() => { goBlock(k); onPick?.(); }} aria-current={k === block ? "true" : undefined} className="flex min-h-10 w-full items-center justify-between gap-2 rounded-md px-2 text-left hover:bg-slate-50">
                         <span className={`${b.word ? "font-en" : ""} rounded px-1.5 ${k === block ? "bg-extra font-bold" : ""}`}>{blockName(lesson, b)}</span>
-                        <span className={`text-sm ${ready && !slip ? "text-ok" : "text-slate-600"}`}>{ready ? (slip ? "do powtórki" : "umiesz") : k === block ? "teraz" : ""}</span>
+                        {blockMastered(lesson, b) ? <span className="text-sm font-semibold text-ok">umiesz</span> : <Bars lesson={lesson} block={b} />}
                       </button>
                     </li>
                   );
@@ -61,6 +61,13 @@ function Rail({ lesson, at, block, goBlock, onPick }) {
       })}
     </ol>
   );
+}
+
+// Małe kreski: ile działów (twierdzenia, przeczenia, pytania…) jest już opanowanych
+function Bars({ lesson, block }) {
+  if (block.sections.length < 2) return null;
+  const on = block.sections.map(x => sectionState(lesson, block, x).mastered);
+  return <span role="img" aria-label={`Opanowane działy: ${on.filter(Boolean).length} z ${on.length}`} className="flex gap-0.5">{on.map((x, i) => <span key={i} className={`h-3 w-1.5 rounded-sm ${x ? "bg-ok" : "bg-slate-300"}`} />)}</span>;
 }
 
 export function LessonRun({ lesson, update, at, readings, stats, updateStats, verbs }) {
@@ -116,7 +123,7 @@ const Missing = ({ next }) => (
   <div className="space-y-4"><p>Tej czytanki już nie ma na liście, więc ten krok pomijamy.</p><button type="button" className={primary} onClick={next}>Dalej</button></div>
 );
 
-/* ---------- Ćwiczenie: jedno słowo albo mieszanka ---------- */
+/* ---------- Lista zadań: jeden temat, działy jak w arkuszu (docs/BIBLE.md) ---------- */
 
 const given = (task, v) => {
   if (task.type === "gap") { let i = 0; return plain(task.parts.map(p => (typeof p === "string" || p.k === "add" ? p : { form: v?.[i++]?.trim() || "…" }))); }
@@ -127,73 +134,94 @@ const given = (task, v) => {
 
 function Block({ lesson, update, step, block, next, nextName, verbs }) {
   const ai = useClaude();
+  const { wordsFor, saveWords } = useCustomWords();
   const [note, setNote] = useState("");
-  const [why, setWhy] = useState({}); // { [id]: tekst albo "…" }
+  const [why, setWhy] = useState({}); // { [id]: tekst }
+  const [adding, setAdding] = useState(false);
   const form = useRef(null);
   const word = block.word && lesson.words[block.word];
   const tense = structById(lesson.structure);
   const get = t => lesson.answers[t.id] ?? {};
-  const allDone = block.tasks.every(t => get(t).state);
-  const nextButton = useRef(null);
+  const tasks = blockTasks(block);
+  const states = block.sections.map(x => sectionState(lesson, block, x));
+  const doneCount = tasks.filter(t => get(t).state).length;
+  const allDone = doneCount === tasks.length;
+  const weak = block.sections.filter((_, i) => !states[i].mastered);
+  const draws = canDraw(block);
 
   const type = (task, v) => {
     setNote("");
-    update(l => ({ ...l, answers: { ...l.answers, [task.id]: { v } } }));
+    update(l => ({ ...l, answers: { ...l.answers, [task.id]: { ...l.answers[task.id], v } } }));
   };
 
-  const settle = (list, reveal = false) => update(l => {
-    let next = { ...l, answers: { ...l.answers }, mistakes: { ...l.mistakes } };
-    const failed = [];
+  // Zapisuje wynik zadań, błędy i opanowane działy. slip = pierwsza odpowiedź była zła.
+  const settle = (list, verdict) => update(l => {
+    const next = { ...l, answers: { ...l.answers }, mistakes: { ...l.mistakes }, mastered: { ...l.mastered } };
     for (const t of list) {
-      const v = next.answers[t.id]?.v;
-      const ok = !reveal && checkTask(t, v);
-      next.answers[t.id] = { v, state: ok ? "ok" : "bad" };
-      if (ok && t.of) delete next.mistakes[t.of]; // udana powtórka
-      if (!ok && !t.of && !next.mistakes[t.id]) {
-        next.mistakes[t.id] = { v: v ?? null };
-        failed.push(t);
-      }
+      const { v, slip } = next.answers[t.id] ?? {};
+      const ok = verdict === "accept" || (verdict !== "reveal" && checkTask(t, v));
+      next.answers[t.id] = { v, state: ok ? "ok" : "bad", ...((verdict !== "accept" && (slip || !ok)) ? { slip: true } : {}) };
+      if (!ok) next.mistakes[t.sid ?? t.id] = { v: v ?? null, task: t };
+      else if (verdict === "accept" || !slip) delete next.mistakes[t.sid ?? t.id]; // dobre za pierwszym razem: już umie
     }
-    // Po błędzie jeszcze jedno zdanie z tym samym słowem, najwyżej dwa na blok
-    const extras = block.tasks.filter(t => t.extra).length;
-    const bad = failed.find(t => t.word);
-    if (bad && block.word && extras < 2) {
-      const extra = extraTask(next, block, bad, verbs);
-      if (extra) next = { ...next, steps: next.steps.map(s => (s.id !== step.id ? s : { ...s, blocks: s.blocks.map(b => (b.id === block.id ? { ...b, tasks: [...b.tasks, extra] } : b)) })) };
-    }
+    const fresh = next.steps.find(x => x.id === step.id).blocks.find(b => b.id === block.id);
+    for (const x of fresh.sections) if (sectionState(next, fresh, x).passed) next.mastered[`${block.id}/${x.id}`] = true;
     return next;
   });
 
   const check = () => {
-    const ready = block.tasks.filter(t => !get(t).state && isFilled(t, get(t).v));
+    const ready = tasks.filter(t => !get(t).state && isFilled(t, get(t).v));
     if (!ready.length) return setNote("Najpierw uzupełnij chociaż jedno zadanie do końca.");
     setNote("");
     settle(ready);
   };
   const onEnter = e => {
     e.preventDefault();
-    const inputs = [...form.current.querySelectorAll("input:not([disabled])")];
+    const inputs = [...form.current.querySelectorAll("input:not([disabled]), textarea:not([disabled])")];
     const empty = inputs.slice(inputs.indexOf(document.activeElement) + 1).find(x => !x.value.trim());
     empty ? empty.focus() : check();
   };
-  useEffect(() => { if (allDone) nextButton.current?.focus({ preventScroll: true }); }, [allDone]);
 
-  const reopen = t => update(l => ({ ...l, answers: { ...l.answers, [t.id]: { v: get(t).v } } }));
-  const accept = t => update(l => {
-    const mistakes = { ...l.mistakes };
-    delete mistakes[t.id];
-    if (t.of) delete mistakes[t.of];
-    return { ...l, mistakes, answers: { ...l.answers, [t.id]: { v: get(t).v, state: "ok" } } };
-  });
+  const draw = only => {
+    setNote("");
+    setWhy({});
+    update(l => redraw(l, step.id, block.id, only, verbs));
+    const target = only?.length ? document.getElementById(`dzial-${only[0]}`) : form.current;
+    target?.scrollIntoView({ block: "start" });
+  };
+  const reopen = t => update(l => ({ ...l, answers: { ...l.answers, [t.id]: { v: get(t).v, slip: true } } }));
   const explain = async t => {
     setWhy(w => ({ ...w, [t.id]: "Claude czyta…" }));
     try {
-      const ex = { id: t.id, num: 1, structureName: tense.name, inputType: "translate", promptPl: `${HEAD(t, word)}: ${t.pl || t.source || t.wrong || t.answer}`, accepted: t.accepted.length > 1 || t.type !== "choice" ? [t.answer, ...t.accepted] : [t.answer] };
+      const ex = { id: t.id, num: 1, structureName: tense.name, inputType: "translate", promptPl: `${HEAD(t, word)}: ${t.pl || t.source || t.wrong || t.answer}`, accepted: [...new Set([t.answer, ...t.accepted])] };
       const [r] = await askJson(explainPrompt([ex], { [t.id]: given(t, get(t).v) }));
-      if (r?.ok === true && !["choice", "gap"].includes(t.type)) accept(t);
+      if (r?.ok === true && !["choice", "gap"].includes(t.type)) settle([t], "accept");
       setWhy(w => ({ ...w, [t.id]: String(r?.why ?? "") || (r?.ok ? "Ta odpowiedź też jest poprawna." : "") }));
     } catch (e) {
       setWhy(w => ({ ...w, [t.id]: e.message }));
+    }
+  };
+
+  // Większa pula: Claude dopisuje zdania do tego słowa, zostają na koncie i wchodzą do losowania
+  const addMore = async () => {
+    if (adding) return;
+    setAdding(true);
+    setNote("");
+    try {
+      const { structure, level } = lesson;
+      const [got] = cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: addonById(word.addon).name, labels: [word.label], avoid: word.sentences.map(x => x.text).slice(-40) })), { structure, level, addon: word.addon, labels: [word.label], stamp: Date.now().toString(36) });
+      const have = new Set(word.sentences.map(x => x.text));
+      const fresh = (got?.sentences ?? []).filter(x => !have.has(x.text));
+      if (!fresh.length) throw new Error("Tym razem nie wyszły żadne nowe zdania. Spróbuj jeszcze raz.");
+      const key = `${structure}-${level}-${word.addon}`, saved = wordsFor(key), old = saved.find(w => w.label === word.label);
+      saveWords(key, [...saved.filter(w => w !== old), old ? { ...old, sentences: [...old.sentences, ...fresh] } : { ...got, extra: true, sentences: fresh }]);
+      update(l => redraw({ ...l, words: { ...l.words, [word.id]: { ...l.words[word.id], sentences: [...l.words[word.id].sentences, ...fresh] } } }, step.id, block.id, null, verbs));
+      setNote(`Doszło nowych zdań: ${fresh.length}. Lista jest wylosowana od nowa.`);
+      form.current?.scrollIntoView({ block: "start" });
+    } catch (e) {
+      setNote(e.message);
+    } finally {
+      setAdding(false);
     }
   };
   const skip = () => {
@@ -201,40 +229,74 @@ function Block({ lesson, update, step, block, next, nextName, verbs }) {
     next();
   };
 
+  let num = 0;
+  const forward = <>Dalej{nextName ? `: ${nextName}` : ""}<ArrowRight className="h-5 w-5" /></>;
   return (
     <div className="space-y-5">
       <Intro word={word} tense={tense} step={step} block={block} lesson={lesson} />
-      <form ref={form} onSubmit={onEnter} className="rounded-xl border border-slate-200 bg-white px-4 pb-5 sm:px-7">
-        <ul className="divide-y divide-slate-100">
-          {block.tasks.map(t => {
-            const { v, state } = get(t);
-            return (
-              <li key={t.id} className="space-y-3 py-5">
-                <h2 className="font-semibold text-slate-900">{t.extra && <span className="text-extra-ink">Jeszcze jedno. </span>}{HEAD(t, word)}</h2>
-                <Task task={t} v={v} state={state} onChange={x => type(t, x)} />
-                {state && (
-                  <div role="status" className="space-y-1">
-                    <p className={`font-semibold ${state === "ok" ? "text-ok" : "text-bad"}`}>{state === "ok" ? "Dobrze" : "Poprawnie:"}{(state === "bad" || t.type === "gap") && <span className={`ml-2 font-en text-lg font-normal text-slate-900 ${state === "ok" ? "hidden" : ""}`} lang="en">{t.answer}</span>}</p>
-                    {t.type === "gap" && t.pl && <p className="text-slate-600">{t.pl}</p>}
-                    {why[t.id] && <p className="max-w-[65ch] rounded-lg bg-indigo-50 px-3 py-2 text-slate-800">{why[t.id]}</p>}
-                    <div className="-ml-2 flex flex-wrap">
-                      <button type="button" className={small} onClick={() => speak(t.answer)}><Volume2 className="h-4 w-4" />Posłuchaj</button>
-                      {state === "bad" && <button type="button" className={small} onClick={() => reopen(t)}><RefreshCw className="h-4 w-4" />Popraw</button>}
-                      {state === "bad" && !["choice"].includes(t.type) && <button type="button" className={small} onClick={() => accept(t)}><Check className="h-4 w-4" />Uznaj odpowiedź</button>}
-                      {state === "bad" && ai.sample && !why[t.id] && isFilled(t, v) && <button type="button" className={small} onClick={() => explain(t)}><Sparkles className="h-4 w-4" />Wyjaśnij</button>}
-                    </div>
-                  </div>
-                )}
-                {!state && <button type="button" className={`${small} -ml-2`} onClick={() => settle([t], true)}><Eye className="h-4 w-4" />Pokaż odpowiedź</button>}
-              </li>
-            );
-          })}
-        </ul>
-        <div className="flex flex-wrap items-center gap-3 border-t border-slate-100 pt-5">
-          {allDone
-            ? <button ref={nextButton} type="button" className={primary} onClick={next}>Dalej{nextName ? `: ${nextName}` : ""}<ArrowRight className="h-5 w-5" /></button>
-            : <><button type="button" className={primary} onClick={check}>Sprawdź</button><button type="button" className={secondary} onClick={skip}>Umiem, dalej</button></>}
-          {note && <p role="alert" className="font-semibold text-bad">{note}</p>}
+      <form ref={form} onSubmit={onEnter} className="scroll-mt-4 space-y-4">
+        {block.sections.map((x, n) => {
+          const st = states[n];
+          return (
+            <section key={x.id} id={`dzial-${x.id}`} aria-labelledby={`tytul-${x.id}`} className="scroll-mt-4 overflow-hidden rounded-xl border border-slate-200 bg-white">
+              <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-b border-slate-200 bg-slate-100 px-4 py-2 sm:px-6">
+                <h2 id={`tytul-${x.id}`} className="text-lg font-bold text-slate-900">{block.sections.length > 1 && `${n + 1}. `}{x.title}</h2>
+                <div className="flex items-center gap-3">
+                  <span className={`text-sm font-semibold ${st.mastered ? "text-ok" : "text-slate-600"}`}>{st.mastered ? "umiesz" : st.done ? `${st.ok} z ${st.max} dobrze` : `${st.max} zadań`}</span>
+                  {draws && <button type="button" className={small} onClick={() => draw([x.id])} aria-label={`Losuj nowe zadania: ${x.title}`}><Shuffle className="h-4 w-4" />Losuj</button>}
+                </div>
+              </div>
+              <ol className="divide-y divide-slate-100 px-4 sm:px-6">
+                {x.tasks.map(t => {
+                  const { v, state } = get(t);
+                  num += 1;
+                  return (
+                    <li key={t.id} className="grid grid-cols-[1.75rem_minmax(0,1fr)] gap-x-2 py-4">
+                      <span className="pt-0.5 font-semibold text-slate-600">{num}.</span>
+                      <div className="space-y-2.5">
+                        <div className="flex items-start justify-between gap-3">
+                          <h3 className="pt-0.5 text-sm font-semibold text-slate-600">{HEAD(t, word)}</h3>
+                          {!state && <button type="button" className={`${small} -my-2 shrink-0 font-medium`} onClick={() => settle([t], "reveal")}><Eye className="h-4 w-4" />Pokaż<span className="sr-only"> odpowiedź</span></button>}
+                        </div>
+                        <Task task={t} v={v} state={state} onChange={y => type(t, y)} />
+                        {state && (
+                          <div role="status">
+                            {state === "bad" && <p className="font-semibold text-bad">Poprawnie: <span className="ml-1 font-en text-lg font-normal text-slate-900" lang="en">{t.answer}</span></p>}
+                            {t.type === "gap" && t.pl && <p className="text-slate-600">{t.pl}</p>}
+                            {why[t.id] && <p className="my-1.5 max-w-[65ch] rounded-lg bg-indigo-50 px-3 py-2 text-slate-800">{why[t.id]}</p>}
+                            <div className="-ml-2 flex flex-wrap items-center">
+                              {state === "ok" && <span className="inline-flex items-center gap-1.5 px-2 text-sm font-semibold text-ok"><Check className="h-4 w-4" />Dobrze</span>}
+                              <button type="button" className={small} onClick={() => speak(t.answer)}><Volume2 className="h-4 w-4" />Posłuchaj</button>
+                              {state === "bad" && <button type="button" className={small} onClick={() => reopen(t)}><RefreshCw className="h-4 w-4" />Popraw</button>}
+                              {state === "bad" && t.type !== "choice" && isFilled(t, v) && <button type="button" className={small} onClick={() => settle([t], "accept")}><Check className="h-4 w-4" />Uznaj odpowiedź</button>}
+                              {state === "bad" && ai.sample && !why[t.id] && isFilled(t, v) && <button type="button" className={small} onClick={() => explain(t)}><Sparkles className="h-4 w-4" />Wyjaśnij</button>}
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          );
+        })}
+
+        {word && ai.sample && (
+          <button type="button" onClick={addMore} disabled={adding} className={secondary}><Sparkles className="h-5 w-5 text-violet-600" />{adding ? "Claude dopisuje zdania…" : "Dopisz nowe zdania z Claude"}</button>
+        )}
+
+        <div className="sticky bottom-0 z-20 -mx-4 border-t border-slate-200 bg-white px-4 py-3 sm:mx-0 sm:rounded-xl sm:border">
+          {note && <p role="alert" className="mb-2 font-semibold text-slate-900">{note}</p>}
+          {allDone && weak.length > 0 && draws && <p className="mb-2">Jeszcze nieopanowane: <span className="font-semibold">{weak.map(x => SECTIONS[x.id]?.short ?? x.title.toLowerCase()).join(", ")}</span>. Błędne zdania wrócą w losowaniu.</p>}
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+            {!allDone && <button type="button" className={primary} onClick={check}>Sprawdź</button>}
+            {allDone && (weak.length === 0 || !draws) && <button type="button" className={primary} onClick={next}>{forward}</button>}
+            {allDone && weak.length > 0 && draws && <button type="button" className={primary} onClick={() => draw(weak.map(x => x.id))}><Shuffle className="h-5 w-5" />Losuj jeszcze raz</button>}
+            {draws && !(allDone && weak.length > 0) && <button type="button" className={secondary} onClick={() => draw(null)}><Shuffle className="h-5 w-5" /><span>Losuj<span className="max-sm:hidden"> całość</span></span></button>}
+            {(!allDone || (weak.length > 0 && draws)) && <button type="button" className={secondary} onClick={allDone ? next : skip}>{allDone ? "Dalej mimo to" : <span>Umiem<span className="max-sm:hidden">, dalej</span></span>}</button>}
+            <span className="ml-auto whitespace-nowrap font-semibold text-slate-600 max-sm:hidden">{doneCount} z {tasks.length}</span>
+          </div>
         </div>
       </form>
     </div>
@@ -276,6 +338,8 @@ function Intro({ word, tense, step, block, lesson }) {
 const HEAD = (t, word) => ({
   gap: t.gaps?.length > 1 ? "Wpisz czasowniki w dobrej formie" : "Wpisz czasownik w dobrej formie",
   order: "Ułóż zdanie, klikając słowa",
+  neg: "Zamień na przeczenie",
+  que: "Zamień na pytanie",
   translate: "Napisz po angielsku",
   build: "Zbuduj zdanie po angielsku",
   join: word ? `Powiedz to samo, używając: ${word.label}` : "Połącz w jedno zdanie",
@@ -333,11 +397,12 @@ function Task({ task: t, v, state, onChange }) {
     );
   }
 
-  const source = t.type === "join" ? <p className="font-en text-xl text-slate-900" lang="en">{t.source}</p> : <p className="text-lg text-slate-900">{t.pl}</p>;
+  const source = t.source ? <p className="font-en text-xl text-slate-900" lang="en">{t.source}</p> : <p className="text-lg text-slate-900">{t.pl}</p>;
   return (
     <div className="space-y-3">
       {source}
-      <input {...plainInput} lang="en" disabled={locked} aria-label={`${HEAD(t)}: ${t.source ?? t.pl}`} value={v ?? (t.type === "fix" ? t.wrong : "")} onChange={e => onChange(e.target.value)} className={`h-13 w-full px-3.5 text-lg sm:text-xl ${field}`} />
+      <textarea {...plainInput} rows={1} lang="en" disabled={locked} aria-label={`${HEAD(t)}: ${t.source ?? t.pl}`} value={v ?? (t.type === "fix" ? t.wrong : "")} onChange={e => onChange(e.target.value.replace(/\n/g, " "))}
+        onKeyDown={e => { if (e.key === "Enter") { e.preventDefault(); e.currentTarget.form.requestSubmit(); } }} className={`block min-h-13 w-full resize-none px-3.5 py-2.5 text-lg leading-snug [field-sizing:content] max-sm:min-h-19 sm:text-xl ${field}`} />
     </div>
   );
 }
@@ -347,16 +412,15 @@ function Task({ task: t, v, state, onChange }) {
 function Summary({ lesson, update, reading }) {
   const rows = [];
   for (const s of lesson.steps.filter(x => x.kind === "tasks" && x.id !== "review" && x.id !== "all")) {
-    const done = s.blocks.filter(b => blockDone(lesson, b) || b.tasks.some(t => lesson.answers[t.id]?.state));
+    const done = s.blocks.filter(b => blockDone(lesson, b) || blockTasks(b).some(t => lesson.answers[t.id]?.state));
     if (!done.length) continue;
-    rows.push(s.id === "tense" ? ["Czas", tenseName(lesson.structure)] : [s.name, done.filter(b => b.word).map(b => lesson.words[b.word].label).join(", "), true]);
+    rows.push(s.id === "tense" ? ["Czas", tenseName(lesson.structure) + (blockMastered(lesson, s.blocks[0]) ? " ✓" : "")] : [s.name, done.filter(b => b.word).map(b => lesson.words[b.word].label + (blockMastered(lesson, b) ? " ✓" : "")).join(", "), true]);
   }
   if (reading && lesson.seen.reading) rows.push(["Czytanka", reading.title, true]);
   const tried = Object.keys(lesson.verbs?.done ?? {});
   if (tried.length) rows.push(["Czasowniki z czytanki", tried.join(", "), true]);
 
-  const tasks = new Map(lesson.steps.flatMap(s => s.blocks ?? []).flatMap(b => b.tasks).map(t => [t.id, t]));
-  const wrong = Object.entries(lesson.mistakes).map(([id, m]) => [tasks.get(id), m]).filter(([t]) => t);
+  const wrong = Object.values(lesson.mistakes).filter(m => m.task).map(m => [m.task, m]);
   const badVerbs = Object.entries(lesson.verbs?.done ?? {}).filter(([, ok]) => !ok).map(([v]) => v);
 
   const repeat = () => {
@@ -364,7 +428,7 @@ function Summary({ lesson, update, reading }) {
     let at = 0;
     update(l => {
       const steps = l.steps.filter(s => s.id !== "review");
-      const review = { id: "review", kind: "tasks", name: "Powtórka", blocks: [{ id: `review-${stamp}`, tasks: wrong.map(([t]) => ({ ...t, id: `${t.id}:${stamp}`, of: t.id, extra: false })) }] };
+      const review = { id: "review", kind: "tasks", name: "Powtórka", blocks: [{ id: `review-${stamp}`, word: null, sections: [{ id: "review", title: SECTIONS.review.title, tasks: wrong.map(([t]) => ({ ...t, id: `${t.id}:${stamp}` })) }] }] };
       at = steps.length - 1;
       return { ...l, steps: [...steps.slice(0, -1), review, steps.at(-1)] };
     });
@@ -402,7 +466,7 @@ function Summary({ lesson, update, reading }) {
         {wrong.length > 0 && <button type="button" className={primary} onClick={repeat}>Powtórz błędy ({wrong.length})</button>}
         <a href="#lekcja" className={wrong.length ? secondary : primary}>Ułóż nową lekcję</a>
       </div>
-      <p className="text-sm text-slate-600">Podsumowanie zostaje tu do czasu, aż zaczniesz następną lekcję.</p>
+      <p className="text-sm text-slate-600">Znak ✓ oznacza temat opanowany w całości. Podsumowanie zostaje tu do czasu, aż zaczniesz następną lekcję.</p>
     </div>
   );
 }

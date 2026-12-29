@@ -23,8 +23,28 @@ Why {did he run|he / run} away? = Dlaczego uciekł?
 When {did the lesson start|the lesson / start}? = Kiedy zaczęła się lekcja?
 How {did you open|you / open} the box? = Jak otworzyłeś to pudełko?
 {Was the water|the water / be} cold? = Czy woda była zimna?
+The teacher {smiled|smile} at me. = Nauczycielka uśmiechnęła się do mnie.
+Our train {left|leave} at seven. = Nasz pociąg odjechał o siódmej.
+Dad {painted|paint} the kitchen blue. = Tata pomalował kuchnię na niebiesko.
+The boys {swam|swim} in the river. = Chłopcy pływali w rzece.
+My aunt {sent|send} us a postcard. = Ciocia wysłała nam pocztówkę.
+The baby {slept|sleep} all morning. = Dziecko spało cały ranek.
+She {wrote|write} a long letter. = Napisała długi list.
+You {were|be} right. = Miałeś rację.
+They {caught|catch} a big fish. = Złowili dużą rybę.
+Mum {cut|cut} my hair. = Mama obcięła mi włosy.
+The birds {built|build} a nest on our roof. = Ptaki zbudowały gniazdo na naszym dachu.
+He {forgot|forget} his lunch. = Zapomniał drugiego śniadania.
+I {didn't understand|not understand} the question. = Nie zrozumiałem pytania.
+Our team {didn't win|not win}. = Nasza drużyna nie wygrała.
+The children {weren't|not be} tired. = Dzieci nie były zmęczone.
+He {didn't wash|not wash} the dishes. = Nie umył naczyń.
+What time {did you go|you / go} to bed? = O której poszedłeś spać?
+{Were they|they / be} at the party? = Czy byli na imprezie?
+Who {called|call} you? = Kto do ciebie dzwonił?
+Where {did they stay|they / stay}? = Gdzie się zatrzymali?
 
-## conj | and | i | 2
+## conj | and | i
 ? Łączy dwie podobne rzeczy albo dwie czynności, jedna po drugiej.
 ! Dad {opened|open} the door [and] a bird {flew|fly} in.
 ! I {washed|wash} the car [and] Mum {cleaned|clean} the windows.
@@ -40,8 +60,23 @@ The baby {smiled|smile} [and] {fell|fall} asleep. = Dziecko uśmiechnęło się 
 & The baby smiled. It fell asleep.
 ~ The baby smiled and it fell asleep.
 I {bought|buy} two apples [and] a melon. = Kupiłem dwa jabłka i melona.
+Mum {made|make} tea [and] we {talked|talk}. = Mama zrobiła herbatę i rozmawialiśmy.
+The dog {saw|see} a cat [and] {barked|bark}. = Pies zobaczył kota i zaszczekał.
+I {didn't eat|not eat} breakfast [and] I {was|be} hungry. = Nie zjadłem śniadania i byłem głodny.
+He {didn't stop|not stop} [and] he {didn't look|not look} back. = Nie zatrzymał się i nie obejrzał się.
+We {didn't have|not have} a tent [and] it {rained|rain}. = Nie mieliśmy namiotu i padało.
+She {didn't call|not call} [and] she {didn't write|not write}. = Nie zadzwoniła i nie napisała.
+{Did you wash|you / wash} your hands [and] face? = Umyłeś ręce i twarz?
+{Did they sing|they / sing} [and] dance? = Śpiewali i tańczyli?
+{Did he close|he / close} the door [and] the windows? = Zamknął drzwi i okna?
+{Was the soup|the soup / be} hot [and] good? = Zupa była gorąca i dobra?
+Where {did you meet|you / meet} Ola [and] Kuba? = Gdzie spotkałeś Olę i Kubę?
+He {didn't wash|not wash} his hands [and] Mum {was|be} angry. = Nie umył rąk i mama była zła.
+We {didn't run|not run} [and] we {missed|miss} the train. = Nie biegliśmy i uciekł nam pociąg.
+{Did you buy|you / buy} eggs [and] butter? = Kupiłeś jajka i masło?
+{Were Mum|Mum / be} [and] Dad at home? = Mama i tata byli w domu?
 
-## conj | but | ale | 2
+## conj | but | ale
 ? Pokazuje różnicę albo niespodziankę. Przed but stawiamy przecinek.
 ! I {opened|open} the box, [but] it {was|be} empty.
 ! Dad {cooked|cook} soup, [but] nobody {ate|eat} it.
@@ -56,8 +91,23 @@ Kuba {had|have} a map, [but] he {got|get} lost. = Kuba miał mapę, ale się zgu
 & Kuba had a map. He got lost.
 It {was|be} sunny, [but] the sea {was|be} very cold. = Było słonecznie, ale morze było bardzo zimne.
 & It was sunny. The sea was very cold.
+I {liked|like} the coat, [but] it {was|be} too big. = Podobał mi się płaszcz, ale był za duży.
+He {was|be} tired, [but] he {didn't sleep|not sleep}. = Był zmęczony, ale nie spał.
+We {didn't win|not win}, [but] we {played|play} well. = Nie wygraliśmy, ale graliśmy dobrze.
+I {knocked|knock}, [but] nobody {was|be} there. = Zapukałem, ale nikogo tam nie było.
+The dog {didn't bite|not bite}, [but] it {barked|bark}. = Pies nie ugryzł, ale szczekał.
+She {didn't speak|not speak} Polish, [but] she {understood|understand} me. = Nie mówiła po polsku, ale mnie zrozumiała.
+You {had|have} a key, [but] {did you use|you / use} it? = Miałeś klucz, ale czy go użyłeś?
+I {called|call} you, [but] where {were you|you / be}? = Dzwoniłem do ciebie, ale gdzie byłeś?
+He {said|say} sorry, [but] {was he|he / be} really sorry? = Przeprosił, ale czy naprawdę żałował?
+The film {was|be} long, [but] {did you like|you / like} it? = Film był długi, ale czy ci się podobał?
+We {found|find} a map, [but] who {drew|draw} it? = Znaleźliśmy mapę, ale kto ją narysował?
+I {didn't know|not know} the song, [but] I {sang|sing}. = Nie znałem piosenki, ale śpiewałem.
+We {looked|look} everywhere, [but] we {didn't find|not find} the cat. = Szukaliśmy wszędzie, ale nie znaleźliśmy kota.
+You {were|be} ill, [but] {did you go|you / go} to school? = Byłeś chory, ale poszedłeś do szkoły?
+The shoes {were|be} nice, [but] how much {were they|they / be}? = Buty były ładne, ale ile kosztowały?
 
-## conj | or | albo, czy | 2
+## conj | or | albo, czy
 ? Daje wybór między dwiema rzeczami.
 ! {Did you walk|you / walk} to school [or] {did you take|you / take} the bus?
 ! {Was it|it / be} a dog [or] a wolf?
@@ -66,8 +116,24 @@ It {was|be} sunny, [but] the sea {was|be} very cold. = Było słonecznie, ale mo
 {Was the test|the test / be} easy [or] difficult? = Test był łatwy czy trudny?
 {Did they go|they / go} by car [or] by plane? = Pojechali samochodem czy polecieli samolotem? ~ Did they go by plane or by car?
 I {didn't have|not have} a pen [or] a pencil. = Nie miałem długopisu ani ołówka. ~ I didn't have a pencil or a pen.
+We {played|play} cards [or] chess every evening. = Co wieczór graliśmy w karty albo w szachy.
+Grandpa {wore|wear} a hat [or] a cap. = Dziadek nosił kapelusz albo czapkę.
+They always {ate|eat} rice [or] potatoes. = Zawsze jedli ryż albo ziemniaki.
+On Sundays we {went|go} to the park [or] the zoo. = W niedziele chodziliśmy do parku albo do zoo.
+She {didn't call|not call} [or] write. = Nie zadzwoniła ani nie napisała.
+We {didn't see|not see} any lions [or] tigers. = Nie widzieliśmy żadnych lwów ani tygrysów.
+He {didn't eat|not eat} the meat [or] the fish. = Nie zjadł mięsa ani ryby.
+The room {didn't have|not have} a window [or] a lamp. = Pokój nie miał okna ani lampy.
+{Were you|you / be} happy [or] sad? = Byłeś szczęśliwy czy smutny?
+{Did she buy|she / buy} the red dress [or] the green one? = Kupiła czerwoną sukienkę czy zieloną?
+My aunt {sent|send} a card [or] a present every year. = Ciocia co roku wysyłała kartkę albo prezent.
+The answer {was|be} three [or] four. = Odpowiedź to było trzy albo cztery.
+They {came|come} by bus [or] by train. = Przyjechali autobusem albo pociągiem.
+I {didn't like|not like} the hat [or] the shoes. = Nie podobał mi się kapelusz ani buty.
+Dad {didn't eat|not eat} [or] drink all day. = Tata cały dzień nie jadł ani nie pił.
+{Did you see|you / see} a fox [or] a dog? = Widziałeś lisa czy psa?
 
-## conj | because | bo, ponieważ | 3
+## conj | because | bo, ponieważ
 ? Podaje powód. Odpowiada na pytanie Why?
 ! I {laughed|laugh} [because] Dad {wore|wear} two different shoes.
 ! We {went|go} home [because] Tom {lost|lose} a shoe.
@@ -86,8 +152,17 @@ We {had|have} pizza [because] nobody {wanted|want} to cook. = Jedliśmy pizzę, 
 ~ We ate pizza because nobody wanted to cook.
 He {took|take} a taxi [because] his bike {had|have} no wheels. = Wziął taksówkę, bo jego rower nie miał kół.
 & He took a taxi. His bike had no wheels.
+I {opened|open} the window [because] it {was|be} hot. = Otworzyłem okno, bo było gorąco.
+Tom {ran|run} home [because] he {saw|see} a snake. = Tomek pobiegł do domu, bo zobaczył węża.
+We {laughed|laugh} [because] Grandpa {danced|dance}. = Śmialiśmy się, bo dziadek tańczył.
+She {bought|buy} a lamp [because] her room {was|be} dark. = Kupiła lampę, bo w jej pokoju było ciemno.
+The dog {barked|bark} [because] it {heard|hear} a noise. = Pies szczekał, bo usłyszał hałas.
+I {was|be} late [because] I {lost|lose} my shoe. = Spóźniłem się, bo zgubiłem but.
+We {didn't go|not go} out [because] it {snowed|snow}. = Nie wyszliśmy, bo padał śnieg.
+{Were you|you / be} sad [because] we {lost|lose}? = Byłeś smutny, bo przegraliśmy?
+{Did she cry|she / cry} [because] the film {was|be} sad? = Płakała, bo film był smutny?
 
-## conj | so | więc | 3
+## conj | so | więc
 ? Mówi, co się stało w rezultacie. Najpierw powód, potem so i skutek.
 ! It {rained|rain}, [so] we {played|play} cards.
 ! The shop {was|be} closed, [so] we {had|have} cereal for dinner.
@@ -103,48 +178,110 @@ The room {was|be} dark, [so] he {turned|turn} on the lamp. = W pokoju było ciem
 & The room was dark. He turned on the lamp.
 We {didn't know|not know} the way, [so] we {asked|ask} a policeman. = Nie znaliśmy drogi, więc zapytaliśmy policjanta.
 & We didn't know the way. We asked a policeman.
+It {was|be} late, [so] we {went|go} home. = Było późno, więc poszliśmy do domu.
+I {didn't have|not have} a coat, [so] I {was|be} cold. = Nie miałem płaszcza, więc było mi zimno.
+The soup {was|be} bad, [so] we {didn't eat|not eat} it. = Zupa była niedobra, więc jej nie zjedliśmy.
+He {didn't study|not study}, [so] the test {was|be} hard. = Nie uczył się, więc test był trudny.
+The bus {was|be} full, [so] I {didn't get|not get} on. = Autobus był pełny, więc nie wsiadłem.
+The shop {was|be} closed, [so] what {did you eat|you / eat}? = Sklep był zamknięty, więc co jedliście?
+You {lost|lose} your key, [so] how {did you open|you / open} the door? = Zgubiłeś klucz, więc jak otworzyłeś drzwi?
+It {rained|rain}, [so] {did you stay|you / stay} at home? = Padało, więc zostaliście w domu?
+The car {was|be} old, [so] {was it|it / be} cheap? = Samochód był stary, więc był tani?
+There {were|be} no chairs, [so] where {did they sit|they / sit}? = Nie było krzeseł, więc gdzie siedzieli?
+I {didn't hear|not hear} the clock, [so] I {was|be} late. = Nie usłyszałem zegara, więc się spóźniłem.
+You {were|be} hungry, [so] what {did you cook|you / cook}? = Byłeś głodny, więc co ugotowałeś?
+He {broke|break} the lamp, [so] {did he buy|he / buy} a new one? = Stłukł lampę, więc kupił nową?
 
-## adj | big – small | duży – mały | 2
+## adj | big – small | duży – mały
 ! The box {was|be} [big], but the present inside {was|be} [small].
 The elephant {was|be} [big], but it {was|be} afraid of a mouse. = Słoń był duży, ale bał się myszy.
 We {lived|live} in a [small] flat with four cats. = Mieszkaliśmy w małym mieszkaniu z czterema kotami.
 My shoes {were|be} too [small], so my feet {hurt|hurt}. = Moje buty były za małe, więc bolały mnie stopy.
 He {made|make} a [big] pizza for ten people. = Zrobił dużą pizzę dla dziesięciu osób.
 {Was your school|your school / be} [big] or [small]? = Twoja szkoła była duża czy mała?
+The [small] dog {was|be} very loud. = Mały pies był bardzo głośny.
+They {bought|buy} a [big] red bus. = Kupili duży czerwony autobus.
+The bedroom {was|be} [small]. = Sypialnia była mała.
+A [big] spider {sat|sit} on my pillow. = Duży pająk siedział na mojej poduszce.
+She {drew|draw} a [small] house. = Narysowała mały dom.
+Dad {cooked|cook} a [big] fish. = Tata ugotował dużą rybę.
+The hole in my sock {was|be} [big]. = Dziura w mojej skarpetce była duża.
+The garden {wasn't|not be} [big]. = Ogród nie był duży.
+{Did you see|you / see} the [small] door? = Widziałeś małe drzwi?
 
-## adj | hot – cold | gorący – zimny | 2
+## adj | hot – cold | gorący – zimny
 ! The tea {was|be} [hot], but the soup {was|be} [cold].
 The sand {was|be} so [hot] that we {ran|run} to the water. = Piasek był tak gorący, że pobiegliśmy do wody.
 He {jumped|jump} into the [cold] lake and {screamed|scream}. = Wskoczył do zimnego jeziora i krzyknął.
 I {didn't eat|not eat} the pizza because it {was|be} [cold]. = Nie zjadłem pizzy, bo była zimna.
 She {burned|burn} her tongue on the [hot] chocolate. = Oparzyła sobie język gorącą czekoladą.
 We {had|have} [cold] hands, so we {put|put} on gloves. = Mieliśmy zimne ręce, więc założyliśmy rękawiczki.
+The water in the pool {was|be} [cold]. = Woda w basenie była zimna.
+We {drank|drink} [hot] tea with lemon. = Piliśmy gorącą herbatę z cytryną.
+The night {was|be} [cold]. = Noc była zimna.
+My feet {were|be} [cold] in the morning. = Rano miałem zimne stopy.
+The engine {was|be} very [hot]. = Silnik był bardzo gorący.
+Mum {made|make} [hot] soup for us. = Mama zrobiła nam gorącą zupę.
+The cat {slept|sleep} next to the [hot] stove. = Kot spał obok gorącego pieca.
+It {wasn't|not be} [hot] in June. = W czerwcu nie było gorąco.
+{Did you want|you / want} a [cold] drink? = Chciałeś zimny napój?
+{Was the bath|the bath / be} too [hot]? = Kąpiel była za gorąca?
 
-## adj | new – old | nowy – stary | 2
+## adj | new – old | nowy – stary
 ! Dad {sold|sell} the [old] car and {bought|buy} a [new] bike.
 Our [new] teacher {told|tell} us a joke. = Nasza nowa nauczycielka opowiedziała nam dowcip. ~ Our new teacher told us a joke.
 We {found|find} an [old] coin under the floor. = Znaleźliśmy starą monetę pod podłogą.
 The [old] clock {stopped|stop} at midnight. = Stary zegar zatrzymał się o północy.
 She {got|get} a [new] phone, but she {lost|lose} it in a week. = Dostała nowy telefon, ale zgubiła go w tydzień.
 I {gave|give} my [old] toys to my cousin. = Oddałem swoje stare zabawki kuzynowi. ~ I gave my cousin my old toys.
+He {wore|wear} his [old] trainers. = Nosił swoje stare adidasy.
+We {met|meet} our [new] neighbours. = Poznaliśmy naszych nowych sąsiadów.
+The castle {was|be} very [old]. = Zamek był bardzo stary.
+Grandma {told|tell} us an [old] story. = Babcia opowiedziała nam starą historię.
+The school {bought|buy} [new] computers. = Szkoła kupiła nowe komputery.
+My bike {was|be} [new]. = Mój rower był nowy.
+I {didn't like|not like} my [new] room. = Nie podobał mi się mój nowy pokój.
+The song {wasn't|not be} [old]. = Piosenka nie była stara.
+{Was the house|the house / be} [old]? = Dom był stary?
+Where {did you put|you / put} the [new] towels? = Gdzie położyłeś nowe ręczniki?
 
-## adj | full – empty | pełny – pusty | 2
+## adj | full – empty | pełny – pusty
 ! The fridge {was|be} [full] in the morning and [empty] at night.
 The bus {was|be} [full], so we {stood|stand}. = Autobus był pełny, więc staliśmy.
 I {opened|open} the biscuit tin, but it {was|be} [empty]. = Otworzyłem puszkę z ciastkami, ale była pusta.
 The street {was|be} [empty] because everybody {watched|watch} the match. = Ulica była pusta, bo wszyscy oglądali mecz.
 He {carried|carry} a bag [full] of stones. = Niósł torbę pełną kamieni.
 We {sat|sit} alone in an [empty] cinema. = Siedzieliśmy sami w pustym kinie.
+The glass {was|be} [empty]. = Szklanka była pusta.
+My pockets {were|be} [full] of sand. = Moje kieszenie były pełne piasku.
+We {slept|sleep} in an [empty] house. = Spaliśmy w pustym domu.
+The box {was|be} [full] of old photos. = Pudełko było pełne starych zdjęć.
+She {gave|give} me an [empty] bottle. = Dała mi pustą butelkę.
+The train {was|be} [full] on Friday. = W piątek pociąg był pełny.
+The fridge {wasn't|not be} [full]. = Lodówka nie była pełna.
+The boxes {weren't|not be} [empty]. = Pudełka nie były puste.
+{Was the car park|the car park / be} [full]? = Parking był pełny?
+{Did you find|you / find} an [empty] seat? = Znalazłeś puste miejsce?
 
-## adj | early – late | wcześnie – późno | 2
+## adj | early – late | wcześnie – późno
 ! I {got|get} up [early], but I {was|be} [late] for school.
 Grandpa {went|go} to bed [early]. = Dziadek poszedł wcześnie spać.
 The plane {was|be} [late], so we {slept|sleep} on a bench. = Samolot był spóźniony, więc spaliśmy na ławce.
 We {came|come} too [early] and nobody {was|be} there. = Przyszliśmy za wcześnie i nikogo tam nie było.
 She {called|call} me [late] at night. = Zadzwoniła do mnie późno w nocy.
 The birds {woke|wake} us up very [early]. = Ptaki obudziły nas bardzo wcześnie.
+Dad {left|leave} [early] for work. = Tata wyszedł wcześnie do pracy.
+We {had|have} dinner [late]. = Późno zjedliśmy kolację.
+The film {finished|finish} [late]. = Film skończył się późno.
+She {arrived|arrive} [early] at the station. = Przyjechała wcześnie na dworzec.
+The bus {was|be} ten minutes [late]. = Autobus był spóźniony dziesięć minut.
+My brother {was|be} [late] for dinner. = Mój brat spóźnił się na kolację.
+I {didn't get|not get} up [early]. = Nie wstałem wcześnie.
+We {weren't|not be} [late]. = Nie spóźniliśmy się.
+{Did the shop open|the shop / open} [early]? = Czy sklep otworzył się wcześnie?
+Why {were you|you / be} [late]? = Dlaczego się spóźniłeś?
 
-## prep | in | w | 2
+## prep | in | w
 ? Wewnątrz czegoś (in the bag) oraz z miesiącami i latami (in May, in 2020).
 ! The keys {were|be} [in] the fridge!
 We {saw|see} a mouse [in] the kitchen. = Widzieliśmy mysz w kuchni. ~ We saw a mouse in our kitchen.
@@ -152,8 +289,18 @@ My sister {was|be} born [in] May. = Moja siostra urodziła się w maju.
 He {hid|hide} the letter [in] a book. = Schował list w książce.
 They {lived|live} [in] Spain for a year. = Mieszkali rok w Hiszpanii. ~ They lived in Spain for one year.
 I {left|leave} my phone [in] the car. = Zostawiłem telefon w samochodzie.
+The children {played|play} [in] the garden. = Dzieci bawiły się w ogrodzie.
+We {got|get} married [in] June. = Pobraliśmy się w czerwcu.
+She {found|find} a ring [in] her soup. = Znalazła pierścionek w zupie.
+He {worked|work} [in] a big hospital. = Pracował w dużym szpitalu.
+A bear {slept|sleep} [in] our tent! = Niedźwiedź spał w naszym namiocie!
+The match {started|start} [in] the afternoon. = Mecz zaczął się po południu.
+I {didn't put|not put} salt [in] the soup. = Nie wsypałem soli do zupy.
+The milk {wasn't|not be} [in] the fridge. = Mleka nie było w lodówce.
+{Was he|he / be} [in] the bathroom? = Był w łazience?
+{Did you leave|you / leave} your bag [in] the classroom? = Zostawiłeś plecak w klasie?
 
-## prep | on | na, w (dzień) | 2
+## prep | on | na, w (dzień)
 ? Na powierzchni (on the table) oraz z dniami (on Monday).
 ! The cat {slept|sleep} [on] the piano.
 We {met|meet} [on] Friday. = Spotkaliśmy się w piątek.
@@ -161,8 +308,18 @@ Somebody {wrote|write} my name [on] the wall. = Ktoś napisał moje imię na śc
 She {sat|sit} [on] a wet chair. = Usiadła na mokrym krześle.
 I {had|have} a test [on] Tuesday. = Miałem test we wtorek.
 He {put|put} his feet [on] the table. = Położył nogi na stole.
+The book {was|be} [on] the floor. = Książka była na podłodze.
+We {put|put} the lamp [on] the desk. = Postawiliśmy lampę na biurku.
+A bird {sat|sit} [on] my head. = Ptak usiadł mi na głowie.
+The shop {closed|close} early [on] Saturday. = Sklep zamknął się wcześnie w sobotę.
+He {drew|draw} a dragon [on] the window. = Narysował smoka na oknie.
+They {had|have} a picnic [on] the beach. = Zrobili piknik na plaży.
+The keys {weren't|not be} [on] the table. = Kluczy nie było na stole.
+We {didn't work|not work} [on] Sunday. = Nie pracowaliśmy w niedzielę.
+{Did you see|you / see} the clock [on] the wall? = Widziałeś zegar na ścianie?
+What {did she do|she / do} [on] her birthday? = Co robiła w swoje urodziny?
 
-## prep | at | o (godzina), w (miejscu) | 3
+## prep | at | o (godzina), w (miejscu)
 ? Z godzinami (at six) i miejscami, gdzie coś robimy (at school, at home).
 ! The lesson {started|start} [at] eight.
 They {were|be} [at] home all weekend. = Byli w domu cały weekend.
@@ -170,8 +327,18 @@ I {met|meet} her [at] the bus stop. = Spotkałem ją na przystanku.
 We {had|have} lunch [at] two o'clock. = Zjedliśmy obiad o drugiej. ~ We ate lunch at two o'clock.
 He {fell|fall} asleep [at] the cinema. = Zasnął w kinie. ~ He fell asleep in the cinema.
 The phone {rang|ring} [at] midnight. = Telefon zadzwonił o północy.
+I {woke|wake} up [at] five. = Obudziłem się o piątej.
+She {waited|wait} [at] the door. = Czekała przy drzwiach.
+The party {ended|end} [at] eleven. = Impreza skończyła się o jedenastej.
+We {learned|learn} a new song [at] school. = Nauczyliśmy się w szkole nowej piosenki.
+Dad {was|be} [at] work all day. = Tata był cały dzień w pracy.
+They {bought|buy} fruit [at] the market. = Kupili owoce na targu.
+He {wasn't|not be} [at] the meeting. = Nie było go na spotkaniu.
+The bus {didn't stop|not stop} [at] the hospital. = Autobus nie zatrzymał się przy szpitalu.
+{Were you|you / be} [at] home last night? = Byłeś wczoraj wieczorem w domu?
+{Did the film start|the film / start} [at] nine? = Film zaczął się o dziewiątej?
 
-## prep | under | pod | 2
+## prep | under | pod
 ? Niżej niż coś innego.
 ! I {found|find} my sock [under] the sofa.
 The dog {hid|hide} [under] the bed. = Pies schował się pod łóżkiem.
@@ -179,8 +346,18 @@ We {sat|sit} [under] a tree and {ate|eat} plums. = Usiedliśmy pod drzewem i jed
 A cat {slept|sleep} [under] our car. = Kot spał pod naszym samochodem.
 {Did you look|you / look} [under] the table? = Zajrzałeś pod stół?
 She {kept|keep} her money [under] the carpet. = Trzymała pieniądze pod dywanem.
+The ball {was|be} [under] the car. = Piłka była pod samochodem.
+I {hid|hide} the present [under] my bed. = Schowałem prezent pod łóżkiem.
+The mouse {lived|live} [under] the stairs. = Mysz mieszkała pod schodami.
+He {slept|sleep} [under] three blankets. = Spał pod trzema kocami.
+They {stood|stand} [under] one umbrella. = Stali pod jednym parasolem.
+We {found|find} a key [under] the stone. = Znaleźliśmy klucz pod kamieniem.
+The boat {went|go} [under] the bridge. = Łódka przepłynęła pod mostem.
+The shoes {weren't|not be} [under] the chair. = Butów nie było pod krzesłem.
+I {didn't look|not look} [under] the bed. = Nie zajrzałem pod łóżko.
+{Was the cat|the cat / be} [under] the blanket? = Kot był pod kocem?
 
-## prep | next to | obok | 2
+## prep | next to | obok
 ? Bardzo blisko, z boku.
 ! I {sat|sit} [next to] a man with a parrot.
 Our tent {was|be} [next to] a river. = Nasz namiot był obok rzeki.
@@ -188,8 +365,18 @@ He {parked|park} his bike [next to] a police car. = Zaparkował rower obok radio
 They {built|build} a house [next to] the forest. = Zbudowali dom obok lasu.
 Who {sat|sit} [next to] you? = Kto siedział obok ciebie?
 I {put|put} the milk [next to] the bread. = Postawiłem mleko obok chleba.
+The bank {was|be} [next to] the post office. = Bank był obok poczty.
+She {stood|stand} [next to] a tall man. = Stała obok wysokiego mężczyzny.
+The dog {slept|sleep} [next to] my bed. = Pies spał obok mojego łóżka.
+We {lived|live} [next to] a noisy pub. = Mieszkaliśmy obok głośnego pubu.
+Dad {left|leave} the keys [next to] the phone. = Tata zostawił klucze obok telefonu.
+Our seats {were|be} [next to] the window. = Nasze miejsca były przy oknie.
+I {didn't sit|not sit} [next to] him. = Nie siedziałem obok niego.
+The café {wasn't|not be} [next to] the station. = Kawiarnia nie była obok dworca.
+{Did you stand|you / stand} [next to] the teacher? = Stałeś obok nauczycielki?
+{Was your room|your room / be} [next to] the kitchen? = Twój pokój był obok kuchni?
 
-## adv | always | zawsze | 2
+## adv | always | zawsze
 ? Stoi przed czasownikiem, ale po was i were.
 ! Grandpa [always] {told|tell} the same joke.
 My uncle [always] {brought|bring} us sweets. = Wujek zawsze przynosił nam słodycze. ~ My uncle always brought sweets for us.
@@ -197,8 +384,18 @@ She {was|be} [always] late. = Zawsze się spóźniała. ~ She always {was|be} la
 We [always] {had|have} fish on Fridays. = W piątki zawsze jedliśmy rybę. ~ We always ate fish on Fridays.
 He [always] {sat|sit} in the last row. = Zawsze siadał w ostatnim rzędzie.
 Our old car [always] {stopped|stop} on the hill. = Nasz stary samochód zawsze stawał na górce.
+Mum [always] {knew|know} the answer. = Mama zawsze znała odpowiedź.
+They [always] {walked|walk} to school. = Zawsze chodzili do szkoły pieszo.
+The old man [always] {fed|feed} the birds. = Starszy pan zawsze karmił ptaki.
+Our teacher [always] {wore|wear} a tie. = Nasz nauczyciel zawsze nosił krawat.
+Grandma [always] {made|make} too much food. = Babcia zawsze robiła za dużo jedzenia.
+We [always] {sang|sing} in the car. = Zawsze śpiewaliśmy w samochodzie.
+The shop {wasn't|not be} [always] open. = Sklep nie zawsze był otwarty.
+My brother {wasn't|not be} [always] nice. = Mój brat nie zawsze był miły.
+{Was she|she / be} [always] so quiet? = Zawsze była taka cicha?
+{Were you|you / be} [always] tall? = Zawsze byłeś wysoki?
 
-## adv | never | nigdy | 3
+## adv | never | nigdy
 ? Po never czasownik jest twierdzący: I never saw, a nie I never didn't see.
 ! She [never] {answered|answer} my letter.
 He [never] {said|say} thank you. = Nigdy nie powiedział dziękuję.
@@ -206,8 +403,19 @@ I [never] {met|meet} my great-grandfather. = Nigdy nie poznałem mojego pradziad
 The sun [never] {came|come} out on our holiday. = Na naszych wakacjach słońce ani razu nie wyszło.
 They [never] {found|find} the treasure. = Nigdy nie znaleźli skarbu.
 We {were|be} [never] bored at Grandma's house. = U babci nigdy się nie nudziliśmy.
+The dog [never] {bit|bite} anybody. = Pies nigdy nikogo nie ugryzł.
+We [never] {went|go} back there. = Nigdy tam nie wróciliśmy.
+Grandpa [never] {had|have} a car. = Dziadek nigdy nie miał samochodu.
+He [never] {ate|eat} vegetables. = Nigdy nie jadł warzyw.
+The bus {was|be} [never] on time. = Autobus nigdy nie był na czas.
+{Were you|you / be} [never] afraid of dogs? = Nigdy nie bałeś się psów?
+{Was he|he / be} [never] at home? = Nigdy nie było go w domu?
+{Were they|they / be} [never] late? = Nigdy się nie spóźniali?
+{Was she|she / be} [never] angry? = Nigdy nie była zła?
+{Were you|you / be} [never] in Kraków? = Nigdy nie byłeś w Krakowie?
+{Was the shop|the shop / be} [never] open? = Sklep nigdy nie był otwarty?
 
-## adv | some | trochę, kilka | 2
+## adv | some | trochę, kilka
 ? W zdaniach twierdzących, z rzeczami, których nie liczymy dokładnie.
 ! We {bought|buy} [some] cherries at the market.
 I {made|make} [some] tea for you. = Zrobiłem ci herbatę. ~ I made you some tea.
@@ -215,8 +423,23 @@ She {found|find} [some] money in her old coat. = Znalazła trochę pieniędzy w 
 He {asked|ask} me [some] strange questions. = Zadał mi kilka dziwnych pytań.
 We {saw|see} [some] monkeys at the zoo. = Widzieliśmy kilka małp w zoo.
 Mum {put|put} [some] salt in my coffee! = Mama wsypała mi sól do kawy! ~ Mum put some salt into my coffee!
+Dad {put|put} [some] flowers on the table. = Tata postawił kwiaty na stole.
+There {was|be} [some] cake, but there {wasn't|not be} any tea. = Było trochę ciasta, ale nie było herbaty.
+I {had|have} [some] paper, but I {didn't have|not have} a pen. = Miałem trochę papieru, ale nie miałem długopisu.
+We {found|find} [some] shells, but we {didn't see|not see} any crabs. = Znaleźliśmy trochę muszelek, ale nie widzieliśmy krabów.
+He {ate|eat} [some] bread, but he {didn't drink|not drink} anything. = Zjadł trochę chleba, ale niczego nie wypił.
+{Did you want|you / want} [some] soup? = Chciałeś trochę zupy?
+Who {brought|bring} [some] water? = Kto przyniósł trochę wody?
+{Did she give|she / give} you [some] money? = Dała ci trochę pieniędzy?
+{Did you buy|you / buy} [some] apples for Grandma? = Kupiłeś jabłka dla babci?
+She {bought|buy} [some] milk, but she {didn't buy|not buy} any bread. = Kupiła mleko, ale nie kupiła chleba.
+We {had|have} [some] food, but we {didn't have|not have} any plates. = Mieliśmy trochę jedzenia, ale nie mieliśmy talerzy.
+There {were|be} [some] boats, but there {weren't|not be} any people. = Było kilka łodzi, ale nie było ludzi.
+{Did he make|he / make} [some] tea for us? = Zrobił nam herbatę?
+Where {did you find|you / find} [some] ice? = Gdzie znalazłeś trochę lodu?
+{Did Mum leave|Mum / leave} [some] pizza for me? = Mama zostawiła mi trochę pizzy?
 
-## adv | any | żaden, jakiś, trochę | 3
+## adv | any | żaden, jakiś, trochę
 ? W przeczeniach i pytaniach zamiast some.
 ! There {wasn't|not be} [any] bread, so we {ate|eat} pancakes.
 I {didn't have|not have} [any] homework. = Nie miałem żadnej pracy domowej.
@@ -224,8 +447,18 @@ I {didn't have|not have} [any] homework. = Nie miałem żadnej pracy domowej.
 We {didn't buy|not buy} [any] milk. = Nie kupiliśmy mleka.
 She {didn't make|not make} [any] mistakes. = Nie zrobiła żadnych błędów.
 {Did he get|he / get} [any] presents? = Dostał jakieś prezenty?
+There {weren't|not be} [any] buses at night. = W nocy nie było żadnych autobusów.
+He {didn't have|not have} [any] friends there. = Nie miał tam żadnych przyjaciół.
+We {didn't hear|not hear} [any] music. = Nie słyszeliśmy żadnej muzyki.
+I {didn't eat|not eat} [any] sweets. = Nie zjadłem żadnych słodyczy.
+{Did they ask|they / ask} [any] questions? = Zadali jakieś pytania?
+{Were there|there / be} [any] eggs in the fridge? = Były jakieś jajka w lodówce?
+{Did you find|you / find} [any] mushrooms? = Znaleźliście jakieś grzyby?
+{Was there|there / be} [any] milk left? = Zostało trochę mleka?
+I {didn't see|not see} [any] stars. = Nie widziałem żadnych gwiazd.
+{Did he bring|he / bring} [any] games? = Przyniósł jakieś gry?
 
-## adv | a lot of | dużo | 2
+## adv | a lot of | dużo
 ? Duża ilość, z rzeczami policzalnymi i niepoliczalnymi.
 ! They {had|have} [a lot of] books and no TV.
 It {was|be} hot, so I {drank|drink} [a lot of] water. = Było gorąco, więc wypiłem dużo wody.
@@ -233,8 +466,20 @@ She {took|take} [a lot of] photos of her cat. = Zrobiła dużo zdjęć swojemu k
 We {spent|spend} [a lot of] money on ice cream. = Wydaliśmy dużo pieniędzy na lody.
 There {were|be} [a lot of] people at the concert. = Na koncercie było dużo ludzi.
 He {told|tell} us [a lot of] stories about pirates. = Opowiedział nam dużo historii o piratach.
+Grandpa {had|have} [a lot of] tools. = Dziadek miał dużo narzędzi.
+We {didn't have|not have} [a lot of] time. = Nie mieliśmy dużo czasu.
+She {didn't eat|not eat} [a lot of] meat. = Nie jadła dużo mięsa.
+There {weren't|not be} [a lot of] cars on the road. = Na drodze nie było dużo samochodów.
+He {didn't make|not make} [a lot of] noise. = Nie robił dużo hałasu.
+{Did you get|you / get} [a lot of] presents? = Dostałeś dużo prezentów?
+{Was there|there / be} [a lot of] snow? = Było dużo śniegu?
+{Did they have|they / have} [a lot of] animals? = Mieli dużo zwierząt?
+{Did you spend|you / spend} [a lot of] money? = Wydałeś dużo pieniędzy?
+I {didn't get|not get} [a lot of] sleep. = Niewiele spałem.
+They {didn't buy|not buy} [a lot of] food. = Nie kupili dużo jedzenia.
+There {wasn't|not be} [a lot of] water in the lake. = W jeziorze nie było dużo wody.
 
-## modal | can | umieć, móc | 2
+## modal | can | umieć, móc
 ? Can mówi o teraz, a zdanie obok w Past Simple wyjaśnia dlaczego.
 ! I [can] swim now. I {learned|learn} last summer.
 She [can] play the drums. Her dad {taught|teach} her. = Ona umie grać na perkusji. Tata ją nauczył.
@@ -242,8 +487,23 @@ We [can] go in. I {bought|buy} the tickets. = Możemy wejść. Kupiłem bilety.
 You [can't] eat that cake. It {fell|fall} on the floor. = Nie możesz zjeść tego ciasta. Spadło na podłogę.
 [Can] you drive? {Did you pass|you / pass} the test? = Umiesz prowadzić? Zdałeś egzamin?
 He [can't] walk today. He {hurt|hurt} his foot. = On nie może dziś chodzić. Skaleczył się w stopę. ~ He can't walk today. He hurt his leg.
+He [can] cook. He {worked|work} in a restaurant. = On umie gotować. Pracował w restauracji.
+We [can] start. Everybody {came|come}. = Możemy zacząć. Wszyscy przyszli.
+You [can't] come in. You {didn't buy|not buy} a ticket. = Nie możesz wejść. Nie kupiłeś biletu.
+I [can't] tell you. She {didn't tell|not tell} me. = Nie mogę ci powiedzieć. Nie powiedziała mi.
+He [can] speak Spanish. {Did he live|he / live} in Spain? = On umie mówić po hiszpańsku. Mieszkał w Hiszpanii?
+You [can] swim so well! Who {taught|teach} you? = Tak dobrze pływasz! Kto cię nauczył?
+[Can] I see the photo? Where {did you take|you / take} it? = Mogę zobaczyć to zdjęcie? Gdzie je zrobiłeś?
+[Can] she play today? {Did she feel|she / feel} better this morning? = Czy ona może dziś grać? Czuła się lepiej rano?
+She [can] run fast. She {won|win} the race. = Ona umie szybko biegać. Wygrała wyścig.
+We [can] eat now. Dad {made|make} soup. = Możemy teraz jeść. Tata zrobił zupę.
+You [can] have my bike. I {got|get} a new one. = Możesz wziąć mój rower. Dostałem nowy.
+We [can't] play. Ola {didn't bring|not bring} the ball. = Nie możemy grać. Ola nie przyniosła piłki.
+I [can] read this now. I {didn't know|not know} the letters last year. = Umiem to teraz przeczytać. W zeszłym roku nie znałem liter.
+He [can't] eat fish. {Did you know|you / know}? = On nie może jeść ryb. Wiedziałeś?
+You [can] dance! Where {did you learn|you / learn}? = Umiesz tańczyć! Gdzie się nauczyłeś?
 
-## modal | must | musieć | 2
+## modal | must | musieć
 ? Must też mówi o teraz. O przeszłości powiemy had to (poziom A2).
 ! I [must] find my phone. I {left|leave} it on the bus.
 You [must] wash your hands. You {touched|touch} a frog. = Musisz umyć ręce. Dotknąłeś żaby.
@@ -251,8 +511,23 @@ We [must] buy a new ball. The dog {ate|eat} the old one. = Musimy kupić nową p
 She [must] rest. She {ran|run} ten kilometres. = Ona musi odpocząć. Przebiegła dziesięć kilometrów.
 You [must] say sorry. You {broke|break} her cup. = Musisz przeprosić. Stłukłeś jej kubek.
 I [must] write it again. The computer {lost|lose} my text. = Muszę to napisać jeszcze raz. Komputer zgubił mój tekst.
+We [must] go now. The film {started|start} at six. = Musimy już iść. Film zaczął się o szóstej.
+I [must] stay at home. I {didn't do|not do} my homework. = Muszę zostać w domu. Nie odrobiłem lekcji.
+You [must] eat something. You {didn't have|not have} lunch. = Musisz coś zjeść. Nie jadłeś obiadu.
+We [must] hurry. We {didn't pack|not pack} the bags. = Musimy się spieszyć. Nie spakowaliśmy toreb.
+She [must] ask again. He {didn't hear|not hear} her. = Ona musi zapytać jeszcze raz. Nie usłyszał jej.
+I [must] call him. {Did he leave|he / leave} a number? = Muszę do niego zadzwonić. Zostawił numer?
+We [must] find the cat. When {did you see|you / see} it? = Musimy znaleźć kota. Kiedy go widziałeś?
+You [must] show me the letter. What {did they write|they / write}? = Musisz mi pokazać list. Co napisali?
+I [must] pay you. How much {was it|it / be}? = Muszę ci zapłacić. Ile to było?
+We [must] clean the kitchen. We {didn't do|not do} it on Friday. = Musimy posprzątać kuchnię. Nie zrobiliśmy tego w piątek.
+You [must] drink some water. You {didn't drink|not drink} all day. = Musisz się napić wody. Nie piłeś cały dzień.
+I [must] go back. I {didn't lock|not lock} the door. = Muszę wrócić. Nie zamknąłem drzwi na klucz.
+You [must] tell Mum. {Did you break|you / break} the window? = Musisz powiedzieć mamie. Zbiłeś okno?
+We [must] go to the doctor. When {did you fall|you / fall}? = Musimy iść do lekarza. Kiedy upadłeś?
+I [must] know. Who {won|win}? = Muszę wiedzieć. Kto wygrał?
 
-## modal | would like | chciałbym | 3
+## modal | would like | chciałbym
 ? Uprzejme „chcę”. Skrót: I'd like. Przed czasownikiem dodajemy to.
 ! [I'd like] some soup. I {didn't eat|not eat} lunch.
 [I'd like] to sleep now. We {got|get} up at four. = Chciałbym teraz spać. Wstaliśmy o czwartej.
@@ -260,8 +535,22 @@ She [would like] to see your photos. She {didn't come|not come} on the trip. = O
 [I'd like] a new umbrella. The wind {broke|break} my old one. = Chciałbym nową parasolkę. Wiatr połamał moją starą.
 He [would like] to say something. He {found|find} your wallet. = On chciałby coś powiedzieć. Znalazł twój portfel.
 [We'd like] a table for four. We {called|call} this morning. = Chcielibyśmy stolik dla czterech osób. Dzwoniliśmy dziś rano.
+[I'd like] a new bed. I {slept|sleep} badly. = Chciałbym nowe łóżko. Źle spałem.
+[We'd like] to see the room. We {didn't see|not see} it online. = Chcielibyśmy zobaczyć pokój. Nie widzieliśmy go w internecie.
+[I'd like] to try the cake. I {didn't try|not try} it before. = Chciałbym spróbować ciasta. Wcześniej go nie próbowałem.
+He [would like] to go home. He {didn't sleep|not sleep} well. = On chciałby iść do domu. Nie spał dobrze.
+[I'd like] some tea. {Did you buy|you / buy} any milk? = Chciałbym herbatę. Kupiłeś mleko?
+[I'd like] that hat. Where {did you find|you / find} it? = Chciałbym taką czapkę. Gdzie ją znalazłeś?
+[We'd like] to help. What {happened|happen}? = Chcielibyśmy pomóc. Co się stało?
+She [would like] to thank you. {Did you send|you / send} the flowers? = Ona chciałaby ci podziękować. To ty wysłałeś kwiaty?
+[I'd like] another room. This one {wasn't|not be} clean. = Chciałbym inny pokój. Ten nie był czysty.
+[We'd like] some bread. We {didn't get|not get} any. = Chcielibyśmy trochę chleba. Nie dostaliśmy.
+He [would like] a new phone. The old one {didn't work|not work}. = On chciałby nowy telefon. Stary nie działał.
+[I'd like] to meet him. {Was he|he / be} nice? = Chciałbym go poznać. Był miły?
+[I'd like] the same cake. Where {did you buy|you / buy} yours? = Chciałbym takie samo ciasto. Gdzie kupiłeś swoje?
+She [would like] to know. Why {did you laugh|you / laugh}? = Ona chciałaby wiedzieć. Dlaczego się śmiałeś?
 
-## func | Can I have…? | Czy mogę dostać…? | 2
+## func | Can I have…? | Czy mogę dostać…?
 ? Prosisz o coś w sklepie, w domu albo w kawiarni.
 ! [Can I have] some water? I {ran|run} all the way here.
 [Can I have] a plaster? I {cut|cut} my finger. = Mogę dostać plaster? Skaleczyłem się w palec. ~ Can I have a plaster, please? I cut my finger.
@@ -269,8 +558,23 @@ He [would like] to say something. He {found|find} your wallet. = On chciałby co
 [Can I have] your number? I {lost|lose} it. = Mogę dostać twój numer? Zgubiłem go.
 [Can I have] a pen? I {forgot|forget} my pencil case. = Mogę dostać długopis? Zapomniałem piórnika.
 [Can I have] the bill, please? We {finished|finish}. = Czy mogę prosić o rachunek? Skończyliśmy.
+[Can I have] a towel? I {fell|fall} into the lake. = Mogę dostać ręcznik? Wpadłem do jeziora.
+[Can I have] a spoon? I {didn't get|not get} one. = Mogę dostać łyżkę? Nie dostałem.
+[Can I have] a map? We {didn't bring|not bring} ours. = Mogę dostać mapę? Nie wzięliśmy naszej.
+[Can I have] more time? I {didn't finish|not finish}. = Mogę dostać więcej czasu? Nie skończyłem.
+[Can I have] your pencil? Mine {wasn't|not be} in my bag. = Mogę dostać twój ołówek? Mojego nie było w plecaku.
+[Can I have] some cake? Who {made|make} it? = Mogę dostać trochę ciasta? Kto je zrobił?
+[Can I have] my ball back? Where {did it land|it / land}? = Mogę dostać z powrotem moją piłkę? Gdzie wylądowała?
+[Can I have] the recipe? {Did you use|you / use} butter? = Mogę dostać przepis? Użyłaś masła?
+[Can I have] a ticket for the film? {Did it start|it / start}? = Mogę prosić bilet na film? Już się zaczął?
+[Can I have] an apple? I {didn't eat|not eat} breakfast. = Mogę dostać jabłko? Nie jadłem śniadania.
+[Can I have] a chair? There {weren't|not be} any in my room. = Mogę dostać krzesło? W moim pokoju nie było żadnych.
+[Can I have] that book? You {didn't like|not like} it. = Mogę dostać tę książkę? Nie podobała ci się.
+[Can I have] your address? {Did you move|you / move}? = Mogę dostać twój adres? Przeprowadziłeś się?
+[Can I have] some soup too? {Was it|it / be} good? = Ja też mogę dostać zupę? Była dobra?
+[Can I have] one? How many {did you make|you / make}? = Mogę dostać jedno? Ile zrobiłeś?
 
-## func | Let's… | Zróbmy…, chodźmy… | 2
+## func | Let's… | Zróbmy…, chodźmy…
 ? Propozycja dla nas wszystkich. Po Let's jest czasownik bez to.
 ! [Let's] order pizza. I {burned|burn} the dinner.
 [Let's] go home. It {got|get} dark. = Chodźmy do domu. Zrobiło się ciemno.
@@ -278,8 +582,23 @@ He [would like] to say something. He {found|find} your wallet. = On chciałby co
 [Let's] play again. You {won|win} three times! = Zagrajmy jeszcze raz. Wygrałeś trzy razy!
 [Let's] take a taxi. We {missed|miss} the bus. = Weźmy taksówkę. Autobus nam uciekł. ~ Let's take a taxi. We missed our bus.
 [Let's] be quiet. The baby {fell|fall} asleep. = Bądźmy cicho. Dziecko zasnęło.
+[Let's] open the window. The fish {smelled|smell} bad. = Otwórzmy okno. Ryba brzydko pachniała.
+[Let's] try again. It {didn't work|not work}. = Spróbujmy jeszcze raz. Nie zadziałało.
+[Let's] go in. They {didn't lock|not lock} the door. = Wejdźmy. Nie zamknęli drzwi na klucz.
+[Let's] buy bread. We {didn't have|not have} any this morning. = Kupmy chleb. Rano go nie mieliśmy.
+[Let's] wait for Ola. She {didn't get|not get} my message. = Zaczekajmy na Olę. Nie dostała mojej wiadomości.
+[Let's] eat. {Did you wash|you / wash} your hands? = Jedzmy. Umyłeś ręce?
+[Let's] watch a film. {Did you see|you / see} the new one? = Obejrzyjmy film. Widziałeś ten nowy?
+[Let's] go back. Where {did we park|we / park}? = Wracajmy. Gdzie zaparkowaliśmy?
+[Let's] call him. {Did he give|he / give} you his number? = Zadzwońmy do niego. Dał ci swój numer?
+[Let's] sit here. We {didn't sit|not sit} all day. = Usiądźmy tutaj. Nie siedzieliśmy cały dzień.
+[Let's] turn left. We {didn't see|not see} that street. = Skręćmy w lewo. Nie widzieliśmy tamtej ulicy.
+[Let's] sing it again. You {didn't know|not know} the words. = Zaśpiewajmy to jeszcze raz. Nie znałeś słów.
+[Let's] have a break. {Did you bring|you / bring} the sandwiches? = Zróbmy przerwę. Wziąłeś kanapki?
+[Let's] help her. What {did she lose|she / lose}? = Pomóżmy jej. Co zgubiła?
+[Let's] go by bike. {Did you fix|you / fix} the wheel? = Pojedźmy rowerami. Naprawiłeś koło?
 
-## func | How about…? | A może…? | 2
+## func | How about…? | A może…?
 ? Podsuwasz pomysł. Po How about jest rzeczownik albo czasownik z -ing.
 ! [How about] a walk? We {sat|sit} at home all day.
 [How about] some ice cream? You {worked|work} hard today. = A może lody? Ciężko dziś pracowałeś.
@@ -287,8 +606,23 @@ He [would like] to say something. He {found|find} your wallet. = On chciałby co
 [How about] fish for dinner? We {had|have} meat at lunch. = A może ryba na kolację? Na obiad jedliśmy mięso.
 [How about] a new game? This one {was|be} boring. = A może nowa gra? Ta była nudna.
 [How about] calling Kasia? She {was|be} ill last week. = A może zadzwonimy do Kasi? Była chora w zeszłym tygodniu.
+[How about] soup? I {bought|buy} fresh tomatoes. = A może zupa? Kupiłem świeże pomidory.
+[How about] a short break? We {didn't stop|not stop} for three hours. = A może krótka przerwa? Nie zatrzymaliśmy się przez trzy godziny.
+[How about] the blue shirt? You {didn't wear|not wear} it last time. = A może niebieska koszula? Ostatnio jej nie miałeś.
+[How about] a sandwich? You {didn't eat|not eat} much. = A może kanapka? Niewiele zjadłeś.
+[How about] going by train? We {didn't like|not like} the bus. = A może pojedziemy pociągiem? Nie podobało nam się w autobusie.
+[How about] the lake? {Did you swim|you / swim} there last year? = A może nad jezioro? Pływałeś tam w zeszłym roku?
+[How about] a card? What {did we give|we / give} her last time? = A może kartka? Co jej ostatnio daliśmy?
+[How about] the Italian place? {Was it|it / be} good? = A może ta włoska restauracja? Była dobra?
+[How about] Friday? {Did you ask|you / ask} your mum? = A może w piątek? Zapytałeś mamę?
+[How about] a story? You {didn't sleep|not sleep} last night. = A może bajka? Nie spałeś zeszłej nocy.
+[How about] the zoo? We {didn't go|not go} there in summer. = A może zoo? Nie byliśmy tam latem.
+[How about] tea? I {didn't buy|not buy} coffee. = A może herbata? Nie kupiłem kawy.
+[How about] a hat for Dad? What {did he say|he / say}? = A może czapka dla taty? Co mówił?
+[How about] pasta? {Did you have|you / have} rice for lunch? = A może makaron? Jadłeś ryż na obiad?
+[How about] a swim? {Was the water|the water / be} warm? = A może popływamy? Woda była ciepła?
 
-## phr | get up | wstawać | 2
+## phr | get up | wstawać
 ? Wychodzić z łóżka. Przeszłość: got up.
 ! We <got up|get up> at five and {saw|see} the sun.
 My sister <got up|get up> at noon. = Moja siostra wstała w południe.
@@ -296,8 +630,17 @@ I <got up|get up> because the cat {sat|sit} on my face. = Wstałem, bo kot usiad
 What time <did you get up|you / get up>? = O której wstałeś? ~ When did you get up?
 He <didn't get up|not get up> for breakfast. = Nie wstał na śniadanie.
 Grandma <got up|get up> first and {made|make} pancakes. = Babcia wstała pierwsza i zrobiła naleśniki.
+Dad <got up|get up> at four. = Tata wstał o czwartej.
+The baby <got up|get up> before us. = Dziecko wstało przed nami.
+She <got up|get up> and {made|make} coffee. = Wstała i zrobiła kawę.
+They <got up|get up> late on Sunday. = W niedzielę wstali późno.
+He <got up|get up> in the middle of the night. = Wstał w środku nocy.
+The farmer <got up|get up> with the sun. = Rolnik wstał razem ze słońcem.
+We <didn't get up|not get up> early. = Nie wstaliśmy wcześnie.
+Why <did he get up|he / get up> so late? = Dlaczego wstał tak późno?
+<Did they get up|they / get up> before the storm? = Wstali przed burzą?
 
-## phr | sit down | siadać | 2
+## phr | sit down | siadać
 ? Przeszłość: sat down.
 ! The king <sat down|sit down> and everybody {stopped|stop} talking.
 She <sat down|sit down> on my hat! = Usiadła na mojej czapce!
@@ -305,8 +648,17 @@ We <sat down|sit down> because our legs {hurt|hurt}. = Usiedliśmy, bo bolały n
 He <sat down|sit down> next to the window. = Usiadł przy oknie. ~ He sat down by the window.
 The dog <sat down|sit down> in front of the fridge. = Pies usiadł przed lodówką.
 They <didn't sit down|not sit down> for two hours. = Nie usiedli przez dwie godziny.
+The teacher <sat down|sit down> on a small chair. = Nauczycielka usiadła na małym krześle.
+He <sat down|sit down> and {opened|open} his book. = Usiadł i otworzył książkę.
+The old man <sat down|sit down> slowly. = Starszy pan powoli usiadł.
+We <sat down|sit down> under a tree. = Usiedliśmy pod drzewem.
+A clown <sat down|sit down> next to me. = Klaun usiadł obok mnie.
+She <didn't sit down|not sit down> at the table. = Nie usiadła przy stole.
+<Did you sit down|you / sit down> on the wet paint? = Usiadłeś na mokrej farbie?
+Where <did the king sit down|the king / sit down>? = Gdzie usiadł król?
+Who <sat down|sit down> on my glasses? = Kto usiadł na moich okularach?
 
-## phr | turn on | włączać | 2
+## phr | turn on | włączać
 ? Włączać światło, telewizor, wodę. Przeszłość: turned on.
 ! I <turned on|turn on> the light and {saw|see} a spider.
 Dad <turned on|turn on> the radio and {danced|dance}. = Tata włączył radio i zatańczył.
@@ -314,8 +666,17 @@ Who <turned on|turn on> the TV? = Kto włączył telewizor?
 She <turned on|turn on> the computer, but nothing {happened|happen}. = Włączyła komputer, ale nic się nie stało.
 We <didn't turn on|not turn on> the heating. = Nie włączyliśmy ogrzewania.
 He <turned on|turn on> the tap and {washed|wash} the plums. = Odkręcił kran i umył śliwki.
+Mum <turned on|turn on> the oven. = Mama włączyła piekarnik.
+The boy <turned on|turn on> the torch. = Chłopiec włączył latarkę.
+They <turned on|turn on> the music at midnight. = O północy włączyli muzykę.
+She <turned on|turn on> the washing machine. = Włączyła pralkę.
+The driver <turned on|turn on> the lights. = Kierowca włączył światła.
+I <didn't turn on|not turn on> the fan. = Nie włączyłem wentylatora.
+<Did you turn on|you / turn on> the alarm? = Włączyłeś alarm?
+Why <did he turn on|he / turn on> the hot water? = Dlaczego odkręcił gorącą wodę?
+When <did they turn on|they / turn on> the heating? = Kiedy włączyli ogrzewanie?
 
-## phr | put on | zakładać (ubranie) | 2
+## phr | put on | zakładać (ubranie)
 ? Zakładać buty, kurtkę, okulary. Przeszłość jest taka sama: put on.
 ! It {was|be} cold, so I <put on|put on> two jumpers.
 She <put on|put on> her coat and {left|leave}. = Założyła płaszcz i wyszła.
@@ -323,8 +684,17 @@ He <put on|put on> his glasses to read the menu. = Założył okulary, żeby prz
 The boys <put on|put on> silly hats for the photo. = Chłopcy założyli śmieszne czapki do zdjęcia.
 I <didn't put on|not put on> any socks. = Nie założyłem skarpetek.
 Why <did you put on|you / put on> my shoes? = Dlaczego założyłeś moje buty?
+Dad <put on|put on> a funny apron. = Tata założył śmieszny fartuch.
+We <put on|put on> our boots before the walk. = Założyliśmy buty przed spacerem.
+The clown <put on|put on> a red nose. = Klaun założył czerwony nos.
+She <put on|put on> a warm scarf. = Założyła ciepły szalik.
+They <put on|put on> masks for the party. = Założyli maski na imprezę.
+He <didn't put on|not put on> his gloves. = Nie założył rękawiczek.
+<Did you put on|you / put on> sun cream? = Posmarowałeś się kremem z filtrem?
+What <did she put on|she / put on> for the wedding? = Co założyła na wesele?
+<Did the kids put on|the kids / put on> their hats? = Dzieci założyły czapki?
 
-## idiom | do homework | odrabiać lekcje | 2
+## idiom | do homework | odrabiać lekcje
 ? Z lekcjami używamy do, nie make: do my homework.
 ! I <did my homework|do my homework> on the bus.
 She <did her homework|do her homework> before dinner. = Odrobiła lekcje przed kolacją.
@@ -332,8 +702,17 @@ We <did our homework|do our homework> together. = Odrobiliśmy lekcje razem. ~ W
 Tomek <didn't do his homework|not do his homework>. = Tomek nie odrobił lekcji.
 When {did you do|you / do} [your homework]? = Kiedy odrobiłeś lekcje?
 They <did their homework|do their homework> in ten minutes. = Odrobili lekcje w dziesięć minut.
+He <did his homework|do his homework> in the kitchen. = Odrobił lekcje w kuchni.
+My sister <did her homework|do her homework> after school. = Moja siostra odrobiła lekcje po szkole.
+The twins <did their homework|do their homework> on Sunday. = Bliźniaki odrobiły lekcje w niedzielę.
+I <did my homework|do my homework> with Dad. = Odrobiłem lekcje z tatą.
+We <did our homework|do our homework> on the floor. = Odrobiliśmy lekcje na podłodze.
+I <didn't do my homework|not do my homework> last night. = Nie odrobiłem wczoraj wieczorem lekcji.
+<Did she do her homework|she / do her homework>? = Odrobiła lekcje?
+Where <did you do your homework|you / do your homework>? = Gdzie odrabiałeś lekcje?
+Who <did my homework|do my homework>? = Kto odrobił moje lekcje?
 
-## idiom | make a cake | robić ciasto | 2
+## idiom | make a cake | robić ciasto
 ? Z jedzeniem używamy make: make a cake, make dinner.
 ! Dad <made a cake|make a cake>, but he {forgot|forget} the sugar.
 We <made a cake|make a cake> for Mum's birthday. = Zrobiliśmy ciasto na urodziny mamy.
@@ -341,8 +720,17 @@ Who <made this cake|make this cake>? = Kto zrobił to ciasto?
 I <made a cake|make a cake> with carrots. = Zrobiłem ciasto z marchewką. ~ I made a carrot cake.
 The girls <made a cake|make a cake> and {ate|eat} it all. = Dziewczyny zrobiły ciasto i zjadły je całe.
 She <didn't make a cake|not make a cake> this year. = Nie zrobiła w tym roku ciasta.
+Grandma <made a cake|make a cake> with apples. = Babcia zrobiła ciasto z jabłkami.
+He <made a cake|make a cake> without eggs. = Zrobił ciasto bez jajek.
+My brother <made a cake|make a cake> for the teacher. = Mój brat zrobił ciasto dla nauczycielki.
+They <made a cake|make a cake> in the shape of a car. = Zrobili ciasto w kształcie samochodu.
+The baker <made a cake|make a cake> for the king. = Piekarz zrobił ciasto dla króla.
+We <didn't make a cake|not make a cake> for the party. = Nie zrobiliśmy ciasta na imprezę.
+<Did you make a cake|you / make a cake> for him? = Zrobiłeś dla niego ciasto?
+Why <did they make a cake|they / make a cake> at night? = Dlaczego robili ciasto w nocy?
+<Did Dad make a cake|Dad / make a cake> again? = Tata znowu zrobił ciasto?
 
-## idiom | have breakfast | jeść śniadanie | 2
+## idiom | have breakfast | jeść śniadanie
 ? O posiłkach mówimy have: have breakfast, have lunch.
 ! We <had breakfast|have breakfast> on the balcony.
 He <had breakfast|have breakfast> at eleven. = Zjadł śniadanie o jedenastej. ~ He ate breakfast at eleven.
@@ -350,8 +738,17 @@ I <didn't have breakfast|not have breakfast> today. = Nie jadłem dziś śniadan
 Where {did you have|you / have} [breakfast]? = Gdzie jadłeś śniadanie?
 They <had breakfast|have breakfast> in their pyjamas. = Zjedli śniadanie w piżamach.
 She <had breakfast|have breakfast> and {went|go} to school. = Zjadła śniadanie i poszła do szkoły.
+We <had breakfast|have breakfast> in bed. = Zjedliśmy śniadanie w łóżku.
+My parents <had breakfast|have breakfast> at the hotel. = Moi rodzice zjedli śniadanie w hotelu.
+Dad <had breakfast|have breakfast> on the train. = Tata zjadł śniadanie w pociągu.
+The team <had breakfast|have breakfast> together. = Drużyna zjadła razem śniadanie.
+I <had breakfast|have breakfast> with my cousin. = Zjadłem śniadanie z kuzynem.
+She <didn't have breakfast|not have breakfast> with us. = Nie jadła z nami śniadania.
+<Did you have breakfast|you / have breakfast>? = Jadłeś śniadanie?
+When <did they have breakfast|they / have breakfast>? = Kiedy jedli śniadanie?
+<Did he have breakfast|he / have breakfast> at school? = Jadł śniadanie w szkole?
 
-## idiom | take a photo | robić zdjęcie | 2
+## idiom | take a photo | robić zdjęcie
 ? Zdjęcia „bierzemy”: take a photo, nie make a photo.
 ! I <took a photo|take a photo> of a sleeping bear.
 She <took a photo|take a photo> of her lunch. = Zrobiła zdjęcie swojego obiadu.
@@ -359,3 +756,12 @@ We <took a photo|take a photo> in front of the castle. = Zrobiliśmy zdjęcie pr
 Grandpa <took a photo|take a photo> of his own thumb. = Dziadek zrobił zdjęcie własnego kciuka.
 Who <took this photo|take this photo>? = Kto zrobił to zdjęcie?
 He <didn't take any photos|not take any photos>. = Nie zrobił żadnych zdjęć.
+Dad <took a photo|take a photo> of the snake. = Tata zrobił zdjęcie węża.
+I <took a photo|take a photo> from the bridge. = Zrobiłem zdjęcie z mostu.
+They <took a photo|take a photo> with the winner. = Zrobili sobie zdjęcie ze zwycięzcą.
+A tourist <took a photo|take a photo> of our house. = Turysta zrobił zdjęcie naszego domu.
+My sister <took a photo|take a photo> of the menu. = Moja siostra zrobiła zdjęcie menu.
+We <didn't take a photo|not take a photo> of the queen. = Nie zrobiliśmy zdjęcia królowej.
+<Did you take a photo|you / take a photo> of the cake? = Zrobiłeś zdjęcie tortu?
+Where <did she take this photo|she / take this photo>? = Gdzie zrobiła to zdjęcie?
+<Did he take a photo|he / take a photo> of the car? = Zrobił zdjęcie samochodu?
