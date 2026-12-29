@@ -84,3 +84,61 @@ He {won't sign|not sign} it [before] he {reads|read} it. = Nie podpisze tego, za
 {Will you help|you / help} me [before] you {leave|leave}? = Pomożesz mi, zanim wyjdziesz?
 What {will she do|she / do} [before] the party {starts|start}? = Co ona zrobi, zanim zacznie się impreza?
 They {won't leave|not leave} [before] the rain {stops|stop}. = Nie wyjdą, zanim deszcz nie przestanie padać.
+
+## modal | will have to | będę musiał
+? Przyszłość od must i have to: will have to. „Will must” nie istnieje.
+! You <will have to carry|have to + carry> me. My shoes are broken.
+We <will have to wait|have to + wait> until Monday. = Będziemy musieli czekać do poniedziałku.
+x We will must wait until Monday.
+She <will have to change|have to + change> schools. = Będzie musiała zmienić szkołę.
+x She will has to change schools.
+He <will have to pay|have to + pay> for the window. = Będzie musiał zapłacić za okno.
+I <will have to ask|have to + ask> my parents. = Będę musiał zapytać rodziców.
+They <will have to get|have to + get> up early. = Będą musieli wcześnie wstać.
+You <will have to learn|have to + learn> the rules. = Będziesz musiał nauczyć się zasad.
+You <won't have to walk|not have to + walk>. = Nie będziesz musiał iść pieszo.
+We <won't have to share|not have to + share> a room. = Nie będziemy musieli dzielić pokoju.
+x We won't must share a room.
+She <won't have to work|not have to + work> at night. = Nie będzie musiała pracować w nocy.
+<Will I have to sing|I / have to + sing>? = Będę musiał śpiewać?
+x Will I must sing?
+<Will they have to move|they / have to + move>? = Czy będą musieli się przeprowadzić?
+What <will we have to do|we / have to + do>? = Co będziemy musieli zrobić?
+
+## modal | will be able to | będę mógł, będę umiał
+? Przyszłość od can: will be able to. „Will can” nie istnieje.
+! After this course I <will be able to order|be able to + order> soup in five languages.
+You <will be able to see|be able to + see> the sea from here. = Będziesz mógł stąd zobaczyć morze.
+x You will can see the sea from here.
+She <will be able to help|be able to + help> us on Sunday. = Będzie mogła nam pomóc w niedzielę.
+We <will be able to buy|be able to + buy> tickets online. = Będziemy mogli kupić bilety przez internet.
+x We will be able buy tickets online.
+He <will be able to run|be able to + run> again in May. = W maju znów będzie mógł biegać.
+Robots <will be able to cook|be able to + cook>. = Roboty będą umiały gotować.
+I <won't be able to come|not be able to + come>. = Nie będę mógł przyjść.
+x I won't can come.
+They <won't be able to park|not be able to + park> here. = Nie będą mogli tu zaparkować.
+You <won't be able to stop|not be able to + stop> laughing. = Nie będziesz mógł przestać się śmiać.
+<Will you be able to sleep|you / be able to + sleep> there? = Będziesz mógł tam spać?
+<Will she be able to drive|she / be able to + drive>? = Czy ona będzie mogła prowadzić?
+When <will we be able to talk|we / be able to + talk>? = Kiedy będziemy mogli porozmawiać?
+You <will be able to read|be able to + read> this without glasses. = Będziesz mógł to przeczytać bez okularów.
+
+## cons | if | jeśli (to się stanie)
+? Po if stoi Present Simple, a will jest w drugiej części zdania.
+! The dog {will eat|eat} your shoes [if] you {leave|leave} them here.
+We {will stay|stay} at home [if] it {rains|rain}. = Zostaniemy w domu, jeśli będzie padać.
+x We will stay at home if it will rain.
+She {will be|be} angry [if] you {forget|forget} her birthday. = Będzie zła, jeśli zapomnisz o jej urodzinach.
+They {will win|win} [if] they {play|play} like this. = Wygrają, jeśli będą tak grać.
+You {will feel|feel} better [if] you {sleep|sleep}. = Poczujesz się lepiej, jeśli się prześpisz.
+x You will feel better if you will sleep.
+He {will call|call} us [if] he {gets|get} lost. = Zadzwoni do nas, jeśli się zgubi.
+The plant {will die|die} [if] we {don't water|not water} it. = Roślina umrze, jeśli jej nie podlejemy.
+I {won't go|not go} [if] you {don't come|not come} with me. = Nie pójdę, jeśli nie pójdziesz ze mną.
+We {won't tell|not tell} anyone [if] you {say|say} sorry. = Nikomu nie powiemy, jeśli przeprosisz.
+She {won't pass|not pass} [if] she {doesn't study|not study}. = Nie zda, jeśli nie będzie się uczyć.
+x She won't pass if she won't study.
+What {will you do|you / do} [if] the shop {is|be} closed? = Co zrobisz, jeśli sklep będzie zamknięty?
+{Will you help|you / help} me [if] I {ask|ask} nicely? = Pomożesz mi, jeśli ładnie poproszę?
+Where {will they sleep|they / sleep} [if] the hotel {is|be} full? = Gdzie będą spać, jeśli hotel będzie pełny?

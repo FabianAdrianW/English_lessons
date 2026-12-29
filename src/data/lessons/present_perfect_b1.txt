@@ -66,3 +66,60 @@ He {hasn't taken|not take} a day off [this year]. = Nie wziął w tym roku ani d
 How many books {have you read|you / read} [this year]? = Ile książek przeczytałeś w tym roku?
 {Has the rent gone|the rent / go} up [this year]? = Czy czynsz wzrósł w tym roku?
 They {haven't cut|not cut} the grass [this month]. = Nie skosili w tym miesiącu trawy.
+
+## modal | have had to | musieć (do tej pory)
+? Have to w Present Perfect: have had to, has had to.
+! I <have had to move|have to + move> three times this year.
+She <has had to cancel|have to + cancel> the trip. = Musiała odwołać wyjazd.
+x She has must cancel the trip.
+We <have had to wait|have to + wait> for two hours. = Musieliśmy czekać dwie godziny.
+x We have have to wait for two hours.
+They <have had to sell|have to + sell> their car. = Musieli sprzedać samochód.
+He <has had to learn|have to + learn> to cook. = Musiał nauczyć się gotować.
+My parents <have had to work|have to + work> hard all their lives. = Moi rodzice musieli całe życie ciężko pracować.
+You <have had to explain|have to + explain> it twice. = Musiałeś wyjaśniać to dwa razy.
+I <haven't had to pay|not have to + pay> yet. = Nie musiałem jeszcze płacić.
+He <hasn't had to ask|not have to + ask> for help. = Nie musiał prosić o pomoc.
+x He hasn't must ask for help.
+We <haven't had to use|not have to + use> the umbrella. = Nie musieliśmy używać parasola.
+<Have you ever had to sleep|you / ever / have to + sleep> at an airport? = Musiałeś kiedyś spać na lotnisku?
+<Has she had to change|she / have to + change> the plan? = Czy musiała zmienić plan?
+How often <have you had to repair|you / have to + repair> it? = Jak często musiałeś to naprawiać?
+
+## modal | have been able to | móc, zdołać (do tej pory)
+? Can w Present Perfect: have been able to. „Have could” nie istnieje.
+! I <have been able to whistle|be able to + whistle> since I was three.
+She <has been able to walk|be able to + walk> since May. = Może chodzić od maja.
+x She has could walk since May.
+We <have been able to save|be able to + save> a little money. = Udało nam się trochę zaoszczędzić.
+They <have been able to find|be able to + find> a flat. = Udało im się znaleźć mieszkanie.
+x They have been able find a flat.
+He <has been able to swim|be able to + swim> since he was four. = Umie pływać, odkąd skończył cztery lata.
+Doctors <have been able to help|be able to + help> him. = Lekarzom udało się mu pomóc.
+I <haven't been able to sleep|not be able to + sleep> lately. = Ostatnio nie mogę spać.
+x I haven't could sleep lately.
+We <haven't been able to reach|not be able to + reach> her. = Nie udało nam się z nią skontaktować.
+He <hasn't been able to work|not be able to + work> since Monday. = Nie może pracować od poniedziałku.
+<Have you been able to talk|you / be able to + talk> to him? = Udało ci się z nim porozmawiać?
+<Has she been able to fix|she / be able to + fix> it? = Udało jej się to naprawić?
+How long <have you been able to drive|you / be able to + drive>? = Od jak dawna umiesz prowadzić?
+My grandmother <has been able to read|be able to + read> since the operation. = Moja babcia może czytać od czasu operacji.
+
+## cons | has been made | został zrobiony (strona bierna)
+? Have, has + been + III forma. Ważny jest skutek, a nie to, kto to zrobił.
+! My sandwich <has been stolen|steal (passive)> again.
+The road <has been closed|close (passive)>. = Droga została zamknięta.
+x The road has been close.
+All the tickets <have been sold|sell (passive)>. = Wszystkie bilety zostały sprzedane.
+x All the tickets have been sell.
+Your room <has been cleaned|clean (passive)>. = Twój pokój został posprzątany.
+Three players <have been injured|injure (passive)>. = Trzech zawodników odniosło kontuzje.
+The meeting <has been moved|move (passive)> to Friday. = Zebranie przeniesiono na piątek.
+The winner <hasn't been chosen|not choose (passive)> yet. = Zwycięzca nie został jeszcze wybrany.
+We <haven't been paid|not pay (passive)> since June. = Nie dostaliśmy wypłaty od czerwca.
+The letters <haven't been opened|not open (passive)>. = Listy nie zostały otwarte.
+x The letters hasn't been opened.
+<Has the dog been fed|the dog / feed (passive)>? = Czy pies został nakarmiony?
+<Have you ever been bitten|you / ever / bite (passive)>? = Ugryzło cię kiedyś jakieś zwierzę?
+How many people <have been invited|invite (passive)>? = Ile osób zaproszono?
+The cheese <has been eaten|eat (passive)> by a mouse. = Ser został zjedzony przez mysz.

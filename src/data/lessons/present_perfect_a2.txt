@@ -115,3 +115,61 @@ She {hasn't eaten|not eat} [since] breakfast. = Nie jadła od śniadania.
 What {have you done|you / do} [since] this morning? = Co zrobiłeś od rana?
 {Has he called|he / call} [since] yesterday? = Czy dzwonił od wczoraj?
 They {haven't spoken|not speak} [since] the party. = Nie rozmawiali ze sobą od imprezy.
+
+## modal | can | móc
+? Present Perfect mówi, co się stało, a can lub can't, co z tego wynika teraz.
+! We [can't] get in because Dad {has lost|lose} the key.
+You [can] go home because you {have finished|finish}. = Możesz iść do domu, bo skończyłeś.
+x You can to go home because you have finished.
+We [can] eat now because everybody {has arrived|arrive}. = Możemy teraz jeść, bo wszyscy przyszli.
+She [can] drive because she {has passed|pass} the test. = Ona może prowadzić, bo zdała egzamin.
+They [can] play outside because the rain {has stopped|stop}. = Mogą bawić się na dworze, bo przestało padać.
+He [can] buy the bike because he {has saved|save} enough. = Może kupić rower, bo zaoszczędził wystarczająco.
+I [can't] walk because I {have hurt|hurt} my foot. = Nie mogę chodzić, bo skaleczyłem się w stopę.
+We [can't] cook because the gas {has run|run} out. = Nie możemy gotować, bo skończył się gaz.
+She [can't] read it because she {has forgotten|forget} her glasses. = Nie może tego przeczytać, bo zapomniała okularów.
+x She doesn't can read it because she has forgotten her glasses.
+[Can] I go out? I {have done|do} my homework. = Mogę wyjść? Odrobiłem lekcje.
+[Can] you help her? She {has dropped|drop} everything. = Możesz jej pomóc? Wszystko upuściła.
+[Can] we start, or {has somebody gone|somebody / go} out? = Możemy zacząć, czy ktoś wyszedł?
+You [can] have my old phone because I {have bought|buy} a new one. = Możesz wziąć mój stary telefon, bo kupiłem nowy.
+
+## modal | have to | musieć
+? Coś się stało (Present Perfect), więc teraz trzeba działać (have to).
+! I [have to] wear Dad's shoes because the dog {has eaten|eat} mine.
+We [have to] walk because the bus {has left|leave}. = Musimy iść pieszo, bo autobus odjechał.
+She [has to] stay at home because she {has caught|catch} a cold. = Musi zostać w domu, bo się przeziębiła.
+x She have to stay at home because she has caught a cold.
+You [have to] start again because you {have made|make} a mistake. = Musisz zacząć od nowa, bo popełniłeś błąd.
+They [have to] wait because the pilot {has disappeared|disappear}. = Muszą czekać, bo pilot zniknął.
+He [has to] buy a new phone because he {has broken|break} the old one. = Musi kupić nowy telefon, bo zepsuł stary.
+I [don't have to] cook because we {have ordered|order} pizza. = Nie muszę gotować, bo zamówiliśmy pizzę.
+You [don't have to] explain because she {has told|tell} me. = Nie musisz wyjaśniać, bo ona mi powiedziała.
+x You haven't to explain because she has told me.
+He [doesn't have to] work because he {has won|win} the lottery. = Nie musi pracować, bo wygrał na loterii.
+[Do we have to] pay? They {haven't brought|not bring} the food. = Czy musimy płacić? Nie przynieśli jedzenia.
+[Do you have to] go? You {have just come|just / come}! = Musisz iść? Dopiero co przyszedłeś!
+Why [does she have to] leave if she {has just arrived|just / arrive}? = Dlaczego ona musi wyjść, skoro dopiero przyjechała?
+[Do I have to] say it again? You {have heard|hear} me. = Muszę to powtarzać? Słyszałeś mnie.
+[Does he have to] pay for the vase that he {has broken|break}? = Czy musi zapłacić za wazon, który stłukł?
+
+## cons | if | jeśli (już coś zrobiłeś)
+? If + Present Perfect: jeśli coś jest już zrobione. If you've finished, close the book.
+! You can feed the shark [if] you {have washed|wash} your hands.
+You can go out [if] you {have finished|finish}. = Możesz wyjść, jeśli skończyłeś.
+x You can go out if you will have finish.
+Call me [if] you {have lost|lose} the address. = Zadzwoń do mnie, jeśli zgubiłeś adres.
+We can start [if] everybody {has arrived|arrive}. = Możemy zacząć, jeśli wszyscy przyszli.
+Sit down [if] you {have hurt|hurt} your leg. = Usiądź, jeśli zraniłeś się w nogę.
+Tell him [if] he {has made|make} a mistake. = Powiedz mu, jeśli popełnił błąd.
+x Tell him if he have made a mistake.
+Don't watch it [if] you {haven't read|not read} the book. = Nie oglądaj tego, jeśli nie przeczytałeś książki.
+You can have my sandwich [if] you {haven't eaten|not eat}. = Możesz zjeść moją kanapkę, jeśli nic nie jadłeś.
+Buy a ticket now [if] you {haven't got|not get} one yet. = Kup bilet teraz, jeśli jeszcze go nie masz.
+We can wait [if] she {hasn't finished|not finish}. = Możemy zaczekać, jeśli nie skończyła.
+Ask Ola [if] you {haven't understood|not understand} it. = Zapytaj Olę, jeśli tego nie zrozumiałeś.
+What do we do [if] they {have gone|go} home? = Co robimy, jeśli poszli do domu?
+Can I leave [if] I {have done|do} everything? = Mogę wyjść, jeśli wszystko zrobiłem?
+Can she play [if] she {has broken|break} a finger? = Czy ona może grać, jeśli złamała palec?
+Who do I tell [if] I {have seen|see} a thief? = Komu mam powiedzieć, jeśli widziałem złodzieja?
+Is it bad [if] I {have forgotten|forget} his name? = Czy to źle, jeśli zapomniałem, jak ma na imię?

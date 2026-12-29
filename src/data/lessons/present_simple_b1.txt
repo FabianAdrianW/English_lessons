@@ -81,3 +81,44 @@ The plan {works|work} [most of the time]. = Plan zazwyczaj się sprawdza.
 [Most of the time] we {don't use|not use} the car. = Przez większość czasu nie używamy samochodu.
 {Are you|you / be} busy [most of the time]? = Czy przez większość czasu jesteś zajęty?
 {Does it work|it / work} [most of the time]? = Czy to przez większość czasu działa?
+
+## modal | might | może, być może
+? Może tak, może nie. Dalej czasownik bez to. Przeczenie: might not, bez skrótu.
+! Don't open it. It [might] bite.
+She [might] know the answer. = Ona może znać odpowiedź.
+x She might knows the answer.
+They [might] need our help. = Mogą potrzebować naszej pomocy.
+The key [might] be under the mat. = Klucz może być pod wycieraczką.
+x The key might to be under the mat.
+Your boss [might] disagree. = Twój szef może się nie zgodzić.
+We [might] have a spare tent. = Może mamy zapasowy namiot.
+He [might not] like seafood. = On może nie lubić owoców morza.
+x He mightn't to like seafood.
+The shop [might not] accept cards. = Sklep może nie przyjmować kart.
+They [might not] want visitors. = Może nie chcą gości.
+You [might not] agree with me. = Możesz się ze mną nie zgodzić.
+She [might not] remember us. = Ona może nas nie pamiętać.
+{Do you think|you / think} it [might] rain? = Myślisz, że może padać?
+{Do you think|you / think} he [might] be ill? = Myślisz, że on może być chory?
+Who [might] have a key? = Kto może mieć klucz?
+Where [might] she be? = Gdzie ona może być?
+{Do they know|they / know} what [might] happen? = Czy oni wiedzą, co może się stać?
+
+## modal | need to | musieć, potrzebować
+? Coś jest potrzebne. He, she, it: needs to. Needn't i don't need to znaczą „nie trzeba”.
+! We [need to] talk about the goat.
+He [needs to] sleep more. = On musi więcej spać.
+x He need to sleep more.
+I [need to] charge my phone. = Muszę naładować telefon.
+x I need charge my phone.
+The roof [needs to] be stronger. = Dach musi być mocniejszy.
+You [need to] sign both pages. = Musisz podpisać obie strony.
+My sister [needs to] find a flat. = Moja siostra musi znaleźć mieszkanie.
+We [need to] leave before the traffic {gets|get} worse. = Musimy wyjechać, zanim korki się zwiększą.
+You [don't need to] explain. = Nie musisz wyjaśniać.
+She [doesn't need to] work. = Ona nie musi pracować.
+x She doesn't needs to work.
+They [don't need to] know. = Oni nie muszą wiedzieć.
+[Do we need to] book a table? = Czy musimy zarezerwować stolik?
+[Does he need to] be here? = Czy on musi tu być?
+What [do I need to] bring? = Co muszę przynieść ze sobą?

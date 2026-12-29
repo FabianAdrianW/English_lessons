@@ -48,3 +48,41 @@ Your luck {is going to run|run} out [sooner or later]. = Prędzej czy później 
 [Sooner or later] we {aren't going to have|not have} a choice. = Prędzej czy później nie będziemy mieć wyboru.
 {Is he going to pay|he / pay} [sooner or later]? = Czy on prędzej czy później zapłaci?
 {Are we going to meet|we / meet} them [sooner or later]? = Czy prędzej czy później ich spotkamy?
+
+## modal | going to have to | trzeba będzie, będę musiał
+? Going to + have to: widzimy już, że coś będzie konieczne.
+! We <are going to have to eat|have to + eat> this soup with our hands.
+I <am going to have to tell|have to + tell> her. = Będę musiał jej powiedzieć.
+x I am going to must tell her.
+You <are going to have to choose|have to + choose>. = Będziesz musiał wybrać.
+She <is going to have to sell|have to + sell> the house. = Będzie musiała sprzedać dom.
+x She is going to has to sell the house.
+They <are going to have to borrow|have to + borrow> money. = Będą musieli pożyczyć pieniądze.
+He <is going to have to apologise|have to + apologise>. = Będzie musiał przeprosić.
+We <aren't going to have to pay|not have to + pay>. = Nie będziemy musieli płacić.
+You <aren't going to have to wait|not have to + wait> long. = Nie będziesz musiał długo czekać.
+x You aren't going have to wait long.
+She <isn't going to have to move|not have to + move>. = Nie będzie musiała się przeprowadzać.
+<Are we going to have to walk|we / have to + walk>? = Będziemy musieli iść pieszo?
+<Is he going to have to resign|he / have to + resign>? = Czy będzie musiał zrezygnować?
+What <are they going to have to change|they / have to + change>? = Co będą musieli zmienić?
+The kids <are going to have to share|have to + share> a room. = Dzieci będą musiały dzielić pokój.
+
+## cons | is going to be made | ma być zrobiony (strona bierna)
+? Going to be + III forma: plan albo coś, co na pewno zostanie zrobione.
+! The statue <is going to be painted|paint (passive)> pink.
+A school <is going to be built|build (passive)> here. = Ma tu powstać szkoła.
+x A school is going to build here.
+The shop <is going to be closed|close (passive)> for good. = Sklep zostanie zamknięty na stałe.
+They <are going to be punished|punish (passive)>. = Zostaną ukarani.
+x They are going to be punish.
+The film <is going to be shown|show (passive)> in three languages. = Film będzie pokazywany w trzech językach.
+You <are going to be promoted|promote (passive)>. = Dostaniesz awans.
+The trees <aren't going to be cut|not cut (passive)> down. = Drzewa nie zostaną wycięte.
+We <aren't going to be invited|not invite (passive)>. = Nie zostaniemy zaproszeni.
+x We aren't going be invited.
+The date <isn't going to be changed|not change (passive)>. = Data nie zostanie zmieniona.
+<Is the wedding going to be filmed|the wedding / film (passive)>? = Czy wesele będzie filmowane?
+<Are the tickets going to be checked|the tickets / check (passive)>? = Czy bilety będą sprawdzane?
+Where <is the party going to be held|the party / hold (passive)>? = Gdzie odbędzie się przyjęcie?
+The bridge <is going to be opened|open (passive)> by the mayor. = Most zostanie otwarty przez burmistrza.

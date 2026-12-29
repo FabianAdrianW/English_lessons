@@ -63,3 +63,44 @@ They {aren't going to sell|not sell} the house [next year]. = Nie sprzedadzą do
 {Is she going to visit|she / visit} you [next week]? = Czy ona cię odwiedzi w przyszłym tygodniu?
 What {are we going to learn|we / learn} [next month]? = Czego będziemy się uczyć w przyszłym miesiącu?
 He {isn't going to drive|not drive} to work [next week]. = W przyszłym tygodniu nie będzie jeździł do pracy samochodem.
+
+## modal | would like | chciałbym
+? Would like to marzenie albo chęć, a going to gotowy plan.
+! I [would like] a lion, but I {am going to get|get} a hamster.
+She [would like] to stay, but she {is going to leave|leave}. = Chciałaby zostać, ale wychodzi.
+x She would like stay, but she is going to leave.
+We [would like] a big car, but we {are going to buy|buy} a small one. = Chcielibyśmy duży samochód, ale kupimy mały.
+He [would like] to be a chef, so he {is going to learn|learn} to cook. = Chciałby być kucharzem, więc nauczy się gotować.
+They [would like] some peace. = Oni chcieliby trochę spokoju.
+My dad [would like] to dance at the party. = Mój tata chciałby zatańczyć na przyjęciu.
+The children [would like] to sleep in the tent. = Dzieci chciałyby spać w namiocie.
+I [wouldn't like] to be there when he {is going to sing|sing}. = Nie chciałbym tam być, kiedy będzie śpiewał.
+She [wouldn't like] to fly, so she {is going to take|take} a train. = Nie chciałaby lecieć, więc pojedzie pociągiem.
+x She doesn't would like to fly, so she is going to take a train.
+We [wouldn't like] to wait, so we {are going to book|book} a table. = Nie chcielibyśmy czekać, więc zarezerwujemy stolik.
+[Would you like] to come? We {are going to swim|swim}. = Chciałbyś przyjść? Będziemy pływać.
+x Do you would like to come? We are going to swim.
+What [would you like]? I {am going to order|order} now. = Czego byś chciał? Zaraz będę zamawiać.
+[Would she like] a sandwich? I {am going to make|make} some. = Czy ona chciałaby kanapkę? Zaraz zrobię kilka.
+
+## cons | have got | mieć
+? Have got mówi, co masz teraz, a going to, co z tym zrobisz.
+! I <have got|have got> a rope, and I {am going to catch|catch} that chicken.
+She <has got|have got> some eggs and {is going to make|make} a cake. = Ona ma jajka i zrobi ciasto.
+x She have got some eggs and is going to make a cake.
+We <have got|have got> tickets and {are going to see|see} the match. = Mamy bilety i obejrzymy mecz.
+He <has got|have got> a plan and {is going to tell|tell} us. = On ma plan i zaraz nam powie.
+They <have got|have got> a boat and {are going to sail|sail} to Hel. = Mają łódkę i popłyną na Hel.
+My aunt <has got|have got> a surprise for you. = Moja ciocia ma dla ciebie niespodziankę.
+I <haven't got|not have got> a costume, so I {am going to make|make} one. = Nie mam przebrania, więc je zrobię.
+We <haven't got|not have got> any bread, so I {am going to buy|buy} some. = Nie mamy chleba, więc kupię.
+x We don't have got any bread, so I am going to buy some.
+He <hasn't got|not have got> a bike, so he {is going to walk|walk}. = On nie ma roweru, więc pójdzie pieszo.
+She <hasn't got|not have got> her key, so she {is going to wait|wait}. = Ona nie ma klucza, więc zaczeka.
+They <haven't got|not have got> a tent, so they {are going to sleep|sleep} in the car. = Nie mają namiotu, więc będą spać w samochodzie.
+<Have you got|you / have got> a bag? We {are going to pick|pick} apples. = Masz torbę? Będziemy zbierać jabłka.
+x Do you have got a bag? We are going to pick apples.
+<Has he got|he / have got> a ticket, or {is he going to buy|he / buy} one? = Czy on ma bilet, czy zamierza go kupić?
+What <have we got|we / have got> in the fridge? I {am going to cook|cook}. = Co mamy w lodówce? Będę gotować.
+<Have they got|they / have got> warm coats? It {is going to snow|snow}. = Czy oni mają ciepłe płaszcze? Będzie padać śnieg.
+<Has she got|she / have got> a pen? She {is going to need|need} one. = Czy ona ma długopis? Będzie go potrzebować.

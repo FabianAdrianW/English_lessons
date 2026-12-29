@@ -742,3 +742,25 @@ We [once] {didn't have|not have} water for a week. = Kiedyś przez tydzień nie 
 {Did they|they / do} [once] {own|own} this castle? = Czy ten zamek kiedyś do nich należał?
 {Did he|he / do} [once] {play|play} for Poland? = Czy grał kiedyś w reprezentacji Polski?
 {Were you|you / be} [once] neighbours? = Byliście kiedyś sąsiadami?
+
+## cons | if | gdyby
+? Coś nierealnego teraz: If + Past Simple, a w drugiej części would.
+! I would call him [if] I {had|have} his number.
+We would travel more [if] tickets {were|be} cheaper. = Więcej byśmy podróżowali, gdyby bilety były tańsze.
+x We would travel more if tickets would be cheaper.
+She would help us [if] she {knew|know} the truth. = Pomogłaby nam, gdyby znała prawdę.
+He would be happier [if] he {lived|live} by the sea. = Byłby szczęśliwszy, gdyby mieszkał nad morzem.
+I would buy that house [if] I {won|win} the lottery. = Kupiłbym ten dom, gdybym wygrał na loterii.
+x I would buy that house if I win the lottery.
+They would come [if] you {asked|ask} them nicely. = Przyszliby, gdybyś ich ładnie poprosił.
+Life would be easier [if] we {didn't argue|not argue} so much. = Życie byłoby łatwiejsze, gdybyśmy tyle się nie kłócili.
+I would sleep better [if] he {didn't snore|not snore}. = Lepiej bym spał, gdyby nie chrapał.
+x I would sleep better if he wouldn't snore.
+She would be a good driver [if] she {didn't text|not text} so much. = Byłaby dobrym kierowcą, gdyby tyle nie pisała na telefonie.
+We would save money [if] we {didn't eat|not eat} out every day. = Oszczędzalibyśmy, gdybyśmy nie jedli codziennie na mieście.
+He would pass [if] the exam {weren't|not be} in French. = Zdałby, gdyby egzamin nie był po francusku.
+What would you do [if] you {found|find} a wallet? = Co byś zrobił, gdybyś znalazł portfel?
+Would you stay [if] they {paid|pay} you more? = Zostałbyś, gdyby płacili ci więcej?
+Where would you go [if] you {had|have} a month off? = Dokąd byś pojechał, gdybyś miał miesiąc wolnego?
+Would she forgive me [if] I {told|tell} her everything? = Czy wybaczyłaby mi, gdybym jej wszystko powiedział?
+How would you feel [if] your phone {disappeared|disappear}? = Jak byś się czuł, gdyby zniknął ci telefon?

@@ -1,5 +1,5 @@
 // Lekcja: bank zdań -> zadania -> kroki. Czyste funkcje bez Reacta, sprawdzane w tests/lesson.test.js.
-import { ADDONS } from "../data/addons.js";
+import { ADDONS, FREE, isOwnTopic } from "../data/addons.js";
 import { isAnswerCorrect } from "./answers.js";
 import { generateWorksheet, getBlockMeta, shuffleArray } from "./generator.js";
 import { LEVELS, parseText } from "./content.js";
@@ -24,6 +24,21 @@ export function parseSentence(raw) {
 export const plain = parts => parts.map(p => (typeof p === "string" ? p : p.form)).join("");
 const strip = raw => plain(parseSentence(raw)).trim();
 
+// Zdania ze wspólnego banku są w różnych czasach, więc czas rozpoznajemy po formie
+export function guessTense(parts) {
+  const p = parts.find(x => typeof x !== "string" && x.k !== "add");
+  if (!p) return "present_simple";
+  const f = p.form.toLowerCase(), last = p.base.replace(/\([^)]*\)/g, "").split(/[/+]/).at(-1).replace(/\bnot\b/, "").trim();
+  if (/\b(will|won't)\b|'ll\b/.test(f)) return "future_simple";
+  if (/\bgoing to\b/.test(f)) return "going_to";
+  if (/\b(am|is|are|isn't|aren't)\b|'(m|re)\b/.test(f)) return /\w{2,}ing\b/.test(f) ? "present_continuous" : "present_simple";
+  if (/\b(was|were|wasn't|weren't)\b/.test(f)) return /\w{2,}ing\b/.test(f) ? "past_continuous" : "past_simple";
+  if (/\b(did|didn't)\b/.test(f)) return "past_simple";
+  if (/^(has|have|hasn't|haven't)\b/.test(f) && !/^have\b/.test(last)) return "present_perfect";
+  if (/^(had|hadn't)\b/.test(f) && !/^have\b/.test(last)) return "past_perfect";
+  return /^(do|does|don't|doesn't)\b/.test(f) || f === last || f === thirdPerson(last) ? "present_simple" : "past_simple";
+}
+
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export function parseBank(raw) {
@@ -37,14 +52,16 @@ export function parseBank(raw) {
     const list = addon === "tense" ? bank.tense : word.sentences;
     for (const line of lines.map(l => l.trim()).filter(Boolean)) {
       if (line.startsWith("? ")) word.rule = line.slice(2);
-      else if (line.startsWith("! ")) word.models.push(parseSentence(line.slice(2)));
+      else if (line.startsWith("! ")) word.models.push(parseSentence(line.slice(2).replace(/^(.*?) >> /, "– $1 – ")));
+      else if (line.startsWith("x ")) list.at(-1).bad = line.slice(2);
       else if (line.startsWith("& ")) list.at(-1).join = line.slice(2);
       else if (line.startsWith("~ ")) list.at(-1).alts.push(strip(line.slice(2)));
       else {
-        const [en, rest = ""] = line.split(" = ");
+        const [ask, said] = line.split(" >> "); // kwestia rozmówcy >> odpowiedź ucznia
+        const [en, rest = ""] = (said ?? ask).split(" = ");
         const [plText, ...alts] = rest.split(" ~ ");
         const parts = parseSentence(en);
-        list.push({ id: `${structure}-${level}-${addon}-${slug(label ?? "")}-${list.length}`, word: addon === "tense" ? null : word.id, st: structure, parts, text: plain(parts), pl: plText.trim(), alts: alts.map(strip) });
+        list.push({ id: `${structure}-${level}-${addon}-${slug(label ?? "")}-${list.length}`, word: addon === "tense" ? null : word.id, st: structure === "any" ? guessTense(parts) : structure, own: structure, parts, text: plain(parts), pl: plText.trim(), alts: alts.map(strip), ...(said ? { ctx: strip(ask) } : {}) });
       }
     }
     if (addon !== "tense") bank.words.push(word);
@@ -92,6 +109,8 @@ const isPerfect = st => /perfect/.test(st ?? "");
 
 // Typowy błąd ucznia w jednym czasowniku: goed, didn't went, she drink, is sleep, has went, will comes
 export function wrongForm({ form, base }, verbs, st, strict = false) {
+  if (/\(passive\)/.test(base)) return swapFirst(form) ?? form.replace(/\b[a-z]+$/, base.split("/").at(-1).replace(/\([^)]*\)|\bnot\b/g, "").trim()); // The rooms is cleaned, It will be sell
+  if (/\bhave got\b/.test(base) && /^(has|have|hasn't|haven't)\b/i.test(form)) return swapFirst(form);
   const v1 = base.split("/").at(-1).split("+").at(-1).replace(/\b(not|still|never|always|probably|just|already)\b/g, "").trim();
   const [head, ...rest] = v1.split(" ");
   const v = verbs.get(v1) ?? verbs.get(head);
@@ -119,14 +138,26 @@ export function wrongForm({ form, base }, verbs, st, strict = false) {
   return v.v2.includes(goed) ? now : goed;
 }
 
+// She can to ride, He have to go, They must sleeping
+const MODAL_SLIPS = { "has to": "have to", "have to": "has to", "needs to": "need to", "need to": "needs to", "don't have to": "doesn't have to", "doesn't have to": "don't have to", "don't need to": "doesn't need to", "doesn't need to": "don't need to", "didn't have to": "didn't had to", "would like": "would likes", "wouldn't like": "wouldn't likes" };
+function wrongModal(s) {
+  if (!/^modal-/.test(s.word ?? "") || s.own === "past_simple") return null;
+  const i = s.parts.findIndex(p => typeof p !== "string" && p.k !== "verb"), { form, k } = s.parts[i];
+  const slip = k === "both"
+    ? form.replace(/\b(must|can|can't|might|might not)( \w+)? (be|have been) (\w+ing)$/, (_, a, b = "", c, d) => `${a}${b} ${c === "be" ? "" : "been "}${d}`).replace(/\bhad to\b/, "must").replace(/\bbeen able to\b/, "could")
+    : MODAL_SLIPS[form] ?? (/^(do|does|did) /i.test(form) ? form.replace(/^(do|does|did) /i, x => ({ do: "Does ", does: "Do ", did: "Do " })[x.trim().toLowerCase()]).replace(/^\w/, c => (/^[A-Z]/.test(form) ? c : c.toLowerCase())) : /^(can|could|must|should|might)('t|n't| not)?$/.test(form) && /^ [a-z]/.test(s.parts[i + 1] ?? "") ? form + " to" : null);
+  return slip && slip !== form ? plain(s.parts.map((p, n) => (n === i ? { form: slip } : p))) : null;
+}
+
 /* Rodzaj zdania liczymy po czasie, a nie po całym tekście: „Can I have a pen? I forgot mine.” to twierdzenie. */
 export function kindOf(s) {
-  const marks = s.parts.some(hasVerb) ? hasVerb : isMark;
+  const modal = /^modal-/.test(s.word ?? "") && s.own !== "past_simple"; // tu ćwiczymy zwrot modalny, więc liczy się on, a nie zdanie obok
+  const marks = modal ? p => isMark(p) && p.k !== "verb" : s.parts.some(hasVerb) ? hasVerb : isMark;
   let pos = 0, neg = false, que = false;
   for (const p of s.parts) {
     const text = typeof p === "string" ? p : p.form;
     pos += text.length;
-    if (isMark(p) && p.k === "add" && /n't\b/.test(p.form)) neg = true;
+    if (isMark(p) && p.k === "add" && /n't\b|\bnot\b/.test(p.form)) neg = true;
     if (!marks(p)) continue;
     if (/n't\b|\bnot\b/.test(p.form)) neg = true;
     if (/^[^.!?]*\?/.test(s.text.slice(pos))) que = true;
@@ -135,31 +166,57 @@ export function kindOf(s) {
 }
 
 const NAMES = /^(I|Mum|Dad|Grandma|Grandpa|Tom|Tomek|Ola|Kuba|Maja|Zosia|Ania|Anna|Piotr|Marek|Adam|Kasia|Mr|Mrs|Ms|Dr|Poland)\b/;
-const LINK = /\b(because|when|whenever|before|after|until|while|as soon as|as|since|by the time)\b/;
+const LINK = /\b(because|if|when|whenever|before|after|until|while|as soon as|as|since|by the time)\b/;
 const FREQ = / (always|usually|often|sometimes)$/;
 // Podmiot w zdaniach z czytanek: zaimek, krótka grupa z rodzajnikiem albo imię. Reszta za często zaczyna się od okolicznika.
 const READING_SUBJECT = /^(?:he|she|it|we|they|you|(?:the|my|our|his|her|their)(?: (?!next|last|first|other|same|whole|morning|day|week|evening|night|year|month|time)[a-z]+){1,2}|(?:Mr|Mrs|Ms|Dr) [A-Z][a-z]+)$/i;
 
+const MODAL = {
+  can: ["can't", "Can"], could: ["couldn't", "Could"], should: ["shouldn't", "Should"], "would like": ["wouldn't like", "Would", "like"],
+  "have to": ["don't have to", "Do", "have to"], "has to": ["doesn't have to", "Does", "have to"], "had to": ["didn't have to", "Did", "have to"], "need to": ["don't need to", "Do", "need to"], "needs to": ["doesn't need to", "Does", "need to"]
+};
+function turnModal(s, to) {
+  const i = s.parts.findIndex(isMark), subject = plain(s.parts.slice(0, i)).trim(), [neg, help, again] = MODAL[s.parts[i].form] ?? [];
+  const rest = plain(s.parts.slice(i + 1)).replace(/[.!]$/, "");
+  if (!neg || !subject || (to === "que" && subject === "I") || /,|\b(what|who|that|if|there|nobody|then|always|also|only)\b/i.test(subject)) return null;
+  if (/,|\b(but|so|because|or|and|some(?!times)\w*|both|already|just|please|until|before)\b/.test(rest)) return null;
+  const low = NAMES.test(subject) ? subject : subject[0].toLowerCase() + subject.slice(1);
+  return to === "neg" ? `${subject} ${neg}${rest}.` : `${help} ${low}${again ? " " + again : ""}${rest}?`;
+}
+// „She has got a cold and is staying in bed.”, „We can go out because…”: zamieniamy tylko pierwszą część
+export function shorten(s) {
+  if (!/^(modal-|cons-have-got)/.test(s.word ?? "")) return s;
+  const parts = [];
+  for (const [k, p] of s.parts.entries()) {
+    const cut = typeof p === "string" && k > 1 ? p.match(/^(.*?),? (because|but|so|and|that)\b/) : null;
+    if (cut) { parts.push(cut[1] + "."); return { ...s, parts, text: plain(parts) }; }
+    parts.push(p);
+  }
+  return s;
+}
+
 // Z twierdzenia robi przeczenie ("neg") albo pytanie ("que") w każdym czasie. Gdy wyszłoby nienaturalnie, zwraca null.
 export function transform(s, to, verbs) {
-  if (kindOf(s) !== "pos" || !single(s) || /^(modal|func)-/.test(s.word ?? "")) return null;
+  if (kindOf(s) !== "pos" || !single(s) || s.ctx || /^(func|talk|build)-/.test(s.word ?? "")) return null;
+  if (/^modal-/.test(s.word ?? "") && s.parts.find(isMark)?.k === "add") return turnModal(s, to);
+  if (/^modal-/.test(s.word ?? "") && s.own === "past_simple") return null;
   const i = s.parts.findIndex(hasVerb);
-  if (i < 0) return null;
+  if (i < 0 || s.parts.slice(0, i).some(p => isMark(p) && /^(if|although|unless)$/i.test(p.form))) return null;
   const verb = { ...s.parts[i], base: s.parts[i].base.replace(/ \+ /g, " ") };
   let subject = plain(s.parts.slice(0, i)).trim();
   const freq = subject.match(FREQ)?.[1] ?? "";
   if (freq) subject = subject.slice(0, -freq.length - 1);
   if (/^time-/.test(s.word ?? "") && s.parts.slice(0, i).some(p => isMark(p) && p.form !== freq)) return null; // zdanie zaczyna się od określenia czasu
-  if (!subject || /\S (I|we|he|she|they|you|it)$/i.test(subject) || /\bprobably\b/.test(verb.form) || /,|\b(never|finally|nearly|even|hardly|rarely|still|just|only|easily|quickly|probably|and|or)\b/i.test(subject)) return null;
+  if (!subject || /\S (I|we|he|she|they|you|it)$/i.test(subject) || /\bprobably\b/.test(verb.form) || /,|\b(who|that|never|finally|nearly|even|hardly|rarely|still|just|only|easily|quickly|probably|and|or)\b/i.test(subject)) return null;
   if (/^(when|after|before|while|although|as soon|if|in|on|at|during|unless|to|who|what|which|whose|how|nobody|somebody|half|all|both|most|some|many|a few|there)\b/i.test(subject) && !(/^there$/i.test(subject) && verb.base === "be")) return null;
   if (s.reading && !READING_SUBJECT.test(subject)) return null;
 
   // Czasownik posiłkowy: is sleeping, has lost, will come, is going to, a także rozdzielone „has [already] left”
   const [w1, ...others] = verb.form.split(" ");
   const next = s.parts.findIndex((p, k) => k > i && hasVerb(p));
-  const glued = next > 0 && s.parts.slice(i + 1, next).every(p => isMark(p) || !p.trim());
-  const mainHave = /^(has|have|had)$/.test(w1) && (verb.base === "have" ? !others.length && !glued : /^have /.test(verb.base));
-  const aux = /^(am|is|are|was|were|has|have|had|will)$/.test(w1) && !mainHave && (verb.base === "be" || others.length || glued);
+  const glued = next > 0 && s.parts.slice(i + 1, next).every(p => (isMark(p) ? !/^(and|or)$/i.test(p.form) : !p.trim()));
+  const mainHave = /^(has|have|had)$/.test(w1) && (verb.base === "have" ? !others.length && !glued : /^have (?!got\b)/.test(verb.base) && !/^\w+ had to\b/.test(verb.form));
+  const aux = /^(am|is|are|was|were|has|have|had|will|must|might|can)$/.test(w1) && !mainHave && (verb.base === "be" || others.length || glued);
   const from = glued ? next : i;
   const rest = plain(s.parts.slice(i + 1)).replace(/[.!]$/, "");
   const tail = plain(s.parts.slice(from + 1)).replace(/[.!]$/, "").replace("sooner or later", "");
@@ -170,17 +227,19 @@ export function transform(s, to, verbs) {
   if (/\b(some(?!times)\w*|a few|never|nobody|nothing|no|hardly|rarely|at all|even|both|probably)\b/i.test(rest)) return null;
   if (to === "neg" && (freq === "sometimes" || /^(every|each)/i.test(subject))) return null;
   if (to === "neg" && /\b(until|a lot of|once|twice|several|ago|already|just|still|sometimes|from time to time|most of the time|sooner or later|one day|more and more|so far)\b/.test(rest)) return null;
+  if (to === "neg" && /\band\b|\bas well\b/.test(rest)) return null;
   if (to === "que" && /^I$/.test(subject)) return null;
   if (to === "neg" && /\b(already|just)\b/.test(verb.form) || /\ba little\b/.test(rest)) return null;
 
   const low = NAMES.test(subject) ? subject : subject[0].toLowerCase() + subject.slice(1);
   const adv = freq ? `${freq} ` : "";
   if (aux) {
+    if (/^(must|might|can)$/.test(w1)) return null; // zgadywanie: przeczenia i pytania piszemy osobno
     const more = (others.length ? " " + others.join(" ") : "") + rest;
     if (to === "que") return `${w1[0].toUpperCase()}${w1.slice(1)} ${low}${freq ? " " + freq : ""}${more}?`;
     return `${w1 === "am" ? "I'm not" : `${subject} ${w1 === "will" ? "won't" : w1 + "n't"}`}${freq ? " " + freq : ""}${more}.`;
   }
-  if (/[/]|\bnot\b/.test(verb.base) || /^(could|can|will|would|should|must|may|might)\b/.test(verb.base)) return null;
+  if (/[/(]|\bnot\b/.test(verb.base) || /^(could|can|will|would|should|must|may|might)\b/.test(verb.base)) return null;
   const known = verbs.get(verb.base.split(" ")[0]) ?? verbs.get(verb.base);
   if (!known || known.v1 === "be") return null;
   const word = verb.form.split(" ")[0], third = thirdPerson(known.v1);
@@ -193,13 +252,18 @@ export function transform(s, to, verbs) {
 // Określenia o prawie tym samym znaczeniu: nie stoją obok siebie w zadaniu z wyborem
 const SAME = [
   ["now", "right now", "at the moment", "currently", "these days"], ["while", "as", "when", "whenever"], ["finally", "in the end"], ["before", "by the time", "until"],
-  ["soon", "later", "one day"], ["often", "usually", "always", "most of the time"], ["sometimes", "from time to time"], ["recently", "just", "already"], ["after", "as soon as", "when"], ["still", "always"], ["the whole time", "the whole way", "the whole evening"]
+  ["soon", "later", "one day"], ["often", "usually", "always", "most of the time"], ["sometimes", "from time to time"], ["recently", "just", "already"], ["after", "as soon as", "when"], ["still", "always"], ["the whole time", "the whole way", "the whole evening"],
+  ["must", "have to", "has to", "need to", "needs to"], ["can't", "mustn't", "couldn't"], ["can", "could", "might"], ["don't have to", "doesn't have to", "don't need to", "doesn't need to", "needn't"], ["had to", "must"],
+  ["and", "as well", "too"], ["but", "however", "although", "instead"], ["so", "that's why", "is that why"], ["unless", "if", "in case"],
+  ["well", "you know", "i guess"], ["to be honest", "actually"], ["by the way", "anyway"], ["really?", "me too", "me neither"],
+  ["i think", "in my opinion", "if you ask me", "i guess"], ["first", "first of all"], ["the thing is", "another thing is"]
 ];
 
 export function makeTask(s, type, { verbs, options = [] } = {}) {
   if (type === "neg" || type === "que") {
-    const answer = s.parts ? transform(s, type, verbs) : null;
-    return answer && { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: "", source: s.text, answer, accepted: [answer] };
+    const from = s.parts && kindOf(s) === "pos" && single(s) ? shorten(s) : null;
+    const answer = from && transform(from, type, verbs);
+    return answer && { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: "", source: from.text, answer, accepted: [answer] };
   }
   if (type === "forms" || type === "mean") {
     const v = s.verb;
@@ -210,10 +274,15 @@ export function makeTask(s, type, { verbs, options = [] } = {}) {
       : { ...own, answer: v.v1, accepted: [v.v1, ...v.same] };
   }
   if (!s.parts || (type === "order" && s.reading)) return null; // bez tłumaczenia układanka miewa kilka rozwiązań
-  const base = { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: s.pl, answer: s.text, accepted: [s.text, ...s.alts] };
+  const base = { id: `${s.id}:${type}`, sid: s.id, word: s.word, type, pl: s.pl, answer: s.text, accepted: [s.text, ...s.alts], ...(s.ctx ? { ctx: s.ctx } : {}) };
   if (type === "gap") {
+    if (/^modal-/.test(s.word ?? "")) { // w lukach jest też sam zwrot modalny, a tłumaczenie mówi, jaki ma być sens
+      const hint = s.word.slice(6).replace(/-/g, " ");
+      const parts = s.parts.map(p => (isMark(p) && p.k === "add" ? { k: "both", form: p.form, base: hint } : p));
+      return { ...base, showPl: true, parts, gaps: parts.filter(hasVerb).map(p => ({ form: p.form, base: p.base })) };
+    }
     if (!s.parts.some(hasVerb)) return null;
-    return { ...base, parts: s.parts, gaps: s.parts.filter(hasVerb).map(p => ({ form: p.form, base: p.base })) };
+    return { ...base, ...(s.own === "any" ? { showPl: true } : {}), parts: s.parts, gaps: s.parts.filter(hasVerb).map(p => ({ form: p.form, base: p.base })) };
   }
   if (type === "order") {
     if (!single(s)) return null;
@@ -225,6 +294,8 @@ export function makeTask(s, type, { verbs, options = [] } = {}) {
   }
   if (type === "join") return s.join ? { ...base, source: s.join } : null;
   if (type === "fix") {
+    const bad = s.bad ?? wrongModal(s);
+    if (bad) return bad === s.text ? null : { ...base, wrong: bad };
     const i = s.parts.findIndex(p => hasVerb(p) && wrongForm(p, verbs, s.st, s.reading));
     if (i < 0) return null;
     const wrong = plain(s.parts.map((p, k) => (k === i ? { form: wrongForm(p, verbs, s.st, s.reading) } : p)));
@@ -232,7 +303,7 @@ export function makeTask(s, type, { verbs, options = [] } = {}) {
   }
   if (type === "choice") {
     const at = s.parts.findLastIndex(p => isMark(p) && p.k !== "verb");
-    if (at < 0) return null;
+    if (at < 0 || (s.parts[at].k === "both" && /^(modal|cons)-/.test(s.word ?? ""))) return null; // te formy ćwiczą luki i poprawianie błędów
     const right = s.parts[at].form;
     const upper = /^[A-Z]/.test(right) && !/^I\b/.test(right);
     const fit = o => (/^I\b/.test(o) ? o : upper ? o[0].toUpperCase() + o.slice(1) : o[0].toLowerCase() + o.slice(1));
@@ -455,18 +526,30 @@ const PAIRS = { ps_vs_pc: ["present_simple", "present_continuous"], past_s_vs_c:
 // Bank czasu na tym poziomie albo najbliższym niższym (na B2 służą słowa z B1)
 export const bankFor = (banks, structure, level) => banks.filter(b => b.structure === structure && LEVELS.indexOf(b.level) <= LEVELS.indexOf(level)).sort((a, b) => LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level))[0];
 
-// Porównania dwóch czasów biorą określenia obu, Mega Mix po dwa z każdego czasu
-export function timeWords(banks, structure, level) {
-  const out = [];
-  for (const id of PAIRS[structure] ?? [structure]) {
-    const mine = (bankFor(banks, id, level)?.words ?? []).filter(w => w.addon === "time" && !out.some(o => o.label === w.label));
-    out.push(...(structure === "mix" ? mine.slice(0, 2) : mine));
+const wordsIn = (banks, structure, level, addon) => bankFor(banks.filter(b => b.words.some(w => w.addon === addon)), structure, level);
+const byLabel = list => list.filter((w, i) => list.findIndex(o => o.label === w.label) === i);
+// Słowa dodatku do wybranego czasu. Najpierw z tego poziomu, a w modalnych, if, spójnikach i zwrotach do rozmowy potem też łatwiejsze.
+// Porównania dwóch czasów biorą słowa z obu, Mega Mix po dwa z każdego czasu, a spójniki i zwroty do rozmowy są ze wspólnego banku.
+export function addonWords(banks, structure, level, addon) {
+  if (isOwnTopic(addon, structure)) return [];
+  const upTo = id => banks.filter(b => b.structure === id && LEVELS.indexOf(b.level) <= LEVELS.indexOf(level)).sort((a, b) => LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level)).flatMap(b => b.words.filter(w => w.addon === addon));
+  const exact = () => banks.find(b => b.structure === structure && b.level === level)?.words.filter(w => w.addon === addon) ?? [];
+  if (FREE.includes(addon)) {
+    const shared = upTo("any").map(w => ({ ...w, sentences: w.sentences.map(s => ({ ...s, late: (PAIRS[structure] ?? [structure]).includes(s.st) ? 0 : 1.5 })) })); // najpierw zdania w wybranym czasie
+    return byLabel([...exact(), ...shared]);
   }
-  return out;
+  if (!["time", "modal", "cons"].includes(addon)) return exact();
+  const all = [];
+  for (const id of PAIRS[structure] ?? [structure]) {
+    const mine = (addon === "time" ? wordsIn(banks, id, level, addon)?.words ?? [] : byLabel(upTo(id))).filter(w => w.addon === addon && !all.some(o => o.label === w.label));
+    all.push(...(structure === "mix" ? mine.slice(0, 2) : mine));
+  }
+  return all;
 }
+export const timeWords = (banks, structure, level) => addonWords(banks, structure, level, "time");
 // „Sam czas”: własne zdania czasu, a gdy ich nie ma, zdania z określeniami czasu. Pusta lista = zadania z generatora.
 export function tenseSentences(banks, structure, level) {
-  const bank = bankFor(banks, structure, level);
+  const bank = wordsIn(banks, structure, level, "time") ?? bankFor(banks, structure, level);
   return bank?.tense.length ? bank.tense : (bank?.words ?? []).filter(w => w.addon === "time").flatMap(w => w.sentences);
 }
 
@@ -485,10 +568,10 @@ export function buildLesson({ structure, level, size = 25, tense = [], words = {
   }
   if (chosen.length) steps.push({ id: "all", kind: "tasks", name: "Wszystko razem", blocks: [one("all", "all")] });
   if (reading) steps.push({ id: "reading", kind: "reading", name: "Czytanka", reading: reading.id }, { id: "verbs" });
-  steps.push({ id: "summary", kind: "summary", name: "Podsumowanie" });
+  steps.push({ id: "speak", kind: "speak", name: "Mów" }, { id: "summary", kind: "summary", name: "Podsumowanie" });
 
   // Lekcja nosi własne słowa i zdania, więc działa po odświeżeniu i po zmianie banku.
-  let lesson = { ...EMPTY, v: 3, id: Date.now().toString(36), structure, level, size, steps, tense, words: Object.fromEntries(chosen.map(w => [w.id, w])) };
+  let lesson = { ...EMPTY, v: 3, id: Date.now().toString(36), structure, level, size, steps, speak: { topic: Math.floor(Math.random() * 1000), used: {} }, tense, words: Object.fromEntries(chosen.map(w => [w.id, w])) };
   for (const step of steps) for (const b of step.blocks ?? []) if (b.sections.some(s => s.want)) lesson = redraw(lesson, step.id, b.id, null, verbs);
   return reading ? addVerbs(lesson, reading, verbs, banks) : lesson;
 }
@@ -525,7 +608,7 @@ export function cleanWords(data, { structure, level, addon, labels, stamp = "" }
       const text = plain(parts);
       const good = parts.some(hasVerb) && parts.some(p => isMark(p) && p.k !== "verb") && !/[{}[\]<>|]/.test(text) && str(x?.pl, 250) && !seen.has(text);
       seen.add(text);
-      return good ? { id: `c${stamp}-${structure}-${level}-${id}-${i}`, word: id, st: structure, parts, text, pl: str(x.pl, 250), alts: (Array.isArray(x.alt) ? x.alt : []).map(a => strip(str(a, 200))).filter(Boolean) } : null;
+      return good ? { id: `c${stamp}-${structure}-${level}-${id}-${i}`, word: id, st: structure, own: structure, parts, text, ...(str(x.ask, 150) ? { ctx: str(x.ask, 150) } : {}), pl: str(x.pl, 250), alts: (Array.isArray(x.alt) ? x.alt : []).map(a => strip(str(a, 200))).filter(Boolean) } : null;
     }).filter(Boolean);
     if (sentences.length < 6 || new Set(sentences.map(kindOf)).size < 2) return null;
     const first = sentences.findIndex(x => kindOf(x) === "pos");

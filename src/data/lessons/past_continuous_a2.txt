@@ -63,3 +63,40 @@ The sun {wasn't shining|not shine} [all day]. = Słońce nie świeciło cały dz
 {Were you working|you / work} [all night]? = Pracowałeś całą noc?
 Why {was he crying|he / cry} [all morning]? = Dlaczego płakał cały ranek?
 What {was the dog eating|the dog / eat} [all day]? = Co ten pies jadł cały dzień?
+
+## modal | could | mógł, umiał
+? Przeszłość od can. Przeczenie: couldn't.
+! I [couldn't] hear the film because you {were eating|eat} crisps.
+We [could] see the stage while the band {was playing|play}. = Widzieliśmy scenę, kiedy grał zespół.
+She [could] smell the bread while it {was baking|bake}. = Czuła zapach chleba, kiedy się piekł.
+x She could smelled the bread while it was baking.
+They [could] rest while the train {was waiting|wait}. = Mogli odpocząć, kiedy pociąg czekał.
+You [could] hear music when we {were walking|walk} past. = Było słychać muzykę, kiedy przechodziliśmy obok.
+He [could] read while his brother {was driving|drive}. = Mógł czytać, kiedy jego brat prowadził.
+I [couldn't] sleep because they {were drilling|drill} next door. = Nie mogłem spać, bo wiercili obok.
+x I didn't can sleep because they were drilling next door.
+We [couldn't] land because the wind {was blowing|blow} too hard. = Nie mogliśmy wylądować, bo wiał zbyt silny wiatr.
+She [couldn't] answer because she {was eating|eat}. = Nie mogła odpowiedzieć, bo jadła.
+[Could] you see anything while you {were driving|drive}? = Widziałeś cokolwiek, kiedy prowadziłeś?
+[Could] he hear us when we {were talking|talk}? = Słyszał nas, kiedy rozmawialiśmy?
+What [could] you do while you {were waiting|wait}? = Co mogłeś robić, kiedy czekałeś?
+She [could] watch the birds while she {was resting|rest}. = Mogła oglądać ptaki, kiedy odpoczywała.
+
+## modal | had to | musiał
+? Przeszłość od must i have to. Past Continuous podaje, co wtedy trwało.
+! I [had to] stand up because the chair {was burning|burn}.
+We [had to] stop because the engine {was smoking|smoke}. = Musieliśmy się zatrzymać, bo silnik dymił.
+x We must stop because the engine was smoking.
+She [had to] shout because the machines {were working|work}. = Musiała krzyczeć, bo pracowały maszyny.
+They [had to] wait while the doctor {was operating|operate}. = Musieli czekać, kiedy lekarz operował.
+He [had to] hold the map while I {was driving|drive}. = Musiał trzymać mapę, kiedy prowadziłem.
+You [had to] whisper because everyone {was sleeping|sleep}. = Musiałeś szeptać, bo wszyscy spali.
+I [didn't have to] cook because we {were staying|stay} in a hotel. = Nie musiałem gotować, bo mieszkaliśmy w hotelu.
+We [didn't have to] walk because a taxi {was waiting|wait}. = Nie musieliśmy iść, bo czekała taksówka.
+x We hadn't to walk because a taxi was waiting.
+She [didn't have to] pay because her uncle {was working|work} there. = Nie musiała płacić, bo pracował tam jej wujek.
+[Did you have to] help while they {were moving|move}? = Musiałeś pomagać, kiedy się przeprowadzali?
+Why [did he have to] leave while we {were eating|eat}? = Dlaczego musiał wyjść, kiedy jedliśmy?
+x Why he had to leave while we were eating?
+[Did she have to] stand while she {was singing|sing}? = Czy musiała stać, kiedy śpiewała?
+She [had to] hold my hand while the plane {was landing|land}. = Musiała trzymać mnie za rękę, kiedy samolot lądował.

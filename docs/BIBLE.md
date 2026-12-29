@@ -12,9 +12,12 @@ Zasady, którymi kierujemy się przy każdej zmianie w aplikacji. Jeśli pomysł
 6. **Jedna rzecz naraz.** Najpierw „but”, potem „because”, dopiero na końcu razem.
 7. **Zdania są życiowe i różne.** Żadnych szablonów w rodzaju „every day” i „yesterday” w każdym zdaniu.
 8. **Każdy czas ma swoje określenia czasu.** „Before school”, „as soon as”, „already”, „by Friday”: to osobny dodatek „Określenia czasu” w każdym czasie, a każde słowo ma pełną listę zadań.
-9. **Czasowniki z czytanki to też pełna lista.** Nie pojedyncza karta, tylko wiele zadań pod sobą.
-10. **Uczymy całego języka.** Gramatyka czasu idzie razem ze słownictwem, spójnikami, idiomami i czytaniem.
-11. **Na lekcji widać, co było.** Lista kroków i podsumowanie są czytelne, ale historii nie zapisujemy.
+9. **Modalne, if, stronę bierną i have got ćwiczymy w czasach.** „Will have to”, „was made”, „if it rains”: to dodatki do czasu, a nie tylko osobne tematy.
+10. **Zwroty do rozmowy ćwiczymy w rozmowie.** Uczeń widzi kwestię rozmówcy i odpowiada, a nie uczy się zwrotu w oderwaniu.
+11. **Lekcja kończy się mówieniem.** Minuta na temat, a druga osoba odhacza użyte zwroty.
+12. **Czasowniki z czytanki to też pełna lista.** Nie pojedyncza karta, tylko wiele zadań pod sobą.
+13. **Uczymy całego języka.** Gramatyka czasu idzie razem ze słownictwem, spójnikami, idiomami i czytaniem.
+14. **Na lekcji widać, co było.** Lista kroków i podsumowanie są czytelne, ale historii nie zapisujemy.
 
 ## Jak wygląda lista
 
@@ -30,9 +33,25 @@ Kolejność działów jest zawsze ta sama, po 5 zadań w dziale.
 
 - Długość do wyboru: **25 zadań** (wszystkie działy) albo **15 zadań** (działy 1–3).
 - Po słowach z jednego dodatku jest lista „wszystkie razem”, a po wszystkich dodatkach „Wszystko razem”, po 10 zadań.
-- Dział znika tylko wtedy, gdy wymusza to język: „never”, „rarely”, „hardly ever”, „just” i „already” nie mają przeczeń, „any” i „yet” nie mają twierdzeń.
+- Dział znika tylko wtedy, gdy wymusza to język: „never”, „rarely”, „hardly ever”, „just” i „already” nie mają przeczeń, „any” i „yet” nie mają twierdzeń, a „To be honest”, „You know”, „I guess”, „Unfortunately”, „The thing is”, „If you ask me”, „Another thing is” i „In short” nie mają pytań.
 - „Sam czas” bierze własne zdania czasu, a gdy ich nie ma, zdania z określeniami czasu.
 - W strukturach bez własnego banku działy i tytuły są takie jak w Szybkim arkuszu.
+
+## Dodatki w czasach
+
+| Dodatek | Skąd są zdania | Przykłady |
+| --- | --- | --- |
+| Określenia czasu | osobno dla każdego czasu | ago, by Friday, already |
+| Can, must, should, would like | osobno dla każdego czasu | can, had to, will be able to, must be sleeping |
+| If, strona bierna, have got | osobno dla każdego czasu | if it rains, is being made, will have |
+| Spójniki | wspólny bank na poziom | that's why, instead, although |
+| Naturalna rozmowa | wspólny bank na poziom | Actually, Well, By the way |
+| Budowanie wypowiedzi | wspólny bank na poziom | First of all, For example, The thing is |
+
+- Są tylko połączenia, które naprawdę istnieją. „Must” w przyszłości to „will have to”, a „have got” w przeszłości to „had”.
+- Na wyższym poziomie są też słowa z niższych. Te z wybranego poziomu stoją pierwsze.
+- Ze wspólnego banku najpierw losują się zdania w wybranym czasie, a przy lukach jest tłumaczenie.
+- Zdania z „because” i „so” przy zamianie na przeczenie i pytanie są skracane do pierwszej części, żeby wynik miał sens.
 
 ## Czasowniki z czytanki
 

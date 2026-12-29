@@ -64,3 +64,43 @@ I {wasn't paying|not pay} attention [the whole time]. = Nie przez cały czas uwa
 {Were they watching|they / watch} us [the whole time]? = Obserwowali nas przez cały czas?
 {Was it raining|it / rain} [the whole way]? = Padało przez całą drogę?
 Who {was holding|hold} the ladder [the whole time]? = Kto przez cały czas trzymał drabinę?
+
+## modal | must have been | na pewno (wtedy coś robił)
+? Zgadujemy, co ktoś wtedy robił: must have been + -ing. Przeczenie: can't have been.
+! He didn't hear the alarm. He <must have been sleeping|must + sleep>.
+She <must have been joking|must + joke>. = Na pewno żartowała.
+x She must have been joke.
+They <must have been waiting|must + wait> for hours. = Na pewno czekali godzinami.
+You <must have been driving|must + drive> too fast. = Na pewno jechałeś za szybko.
+x You must had been driving too fast.
+The boys <must have been playing|must + play> here. = Chłopcy na pewno się tu bawili.
+I <must have been dreaming|must + dream>. = Chyba mi się to śniło.
+He <can't have been telling|can + not tell> the truth. = Na pewno nie mówił prawdy.
+x He can't have been tell the truth.
+They <can't have been listening|can + not listen>. = Na pewno nie słuchali.
+You <can't have been looking|can + not look> properly. = Na pewno nie patrzyłeś uważnie.
+She <can't have been working|can + not work> all night. = Na pewno nie pracowała całą noc.
+We <can't have been going|can + not go> that fast. = Na pewno nie jechaliśmy tak szybko.
+What <can he have been thinking|he / can + think>? = Co on sobie mógł myśleć?
+Who <can they have been calling|they / can + call>? = Do kogo oni mogli dzwonić?
+Where <can she have been going|she / can + go> at night? = Dokąd ona mogła iść w nocy?
+Why <can he have been hiding|he / can + hide>? = Dlaczego on mógł się ukrywać?
+<Can they have been watching|they / can + watch> us? = Czy oni mogli nas obserwować?
+
+## cons | was being made | był właśnie robiony (strona bierna)
+? Was, were + being + III forma: coś było w trakcie robienia.
+! We got lost because the signs <were being changed|change (passive)>.
+The house <was being painted|paint (passive)> when I arrived. = Dom był malowany, kiedy przyjechałem.
+x The house was painting when I arrived.
+My car <was being repaired|repair (passive)> at that time. = Mój samochód był wtedy w naprawie.
+The guests <were being served|serve (passive)> when the lights went out. = Goście byli właśnie obsługiwani, kiedy zgasło światło.
+He <was being followed|follow (passive)> by a journalist. = Śledził go dziennikarz.
+x He was being follow by a journalist.
+The new road <was being built|build (passive)> when we moved here. = Budowano nową drogę, kiedy się tu wprowadziliśmy.
+We <weren't being told|not tell (passive)> the truth. = Nie mówiono nam prawdy.
+The dogs <weren't being fed|not feed (passive)> properly. = Psy nie były dobrze karmione.
+The room <wasn't being used|not use (passive)> then. = Pokój nie był wtedy używany.
+<Were you being paid|you / pay (passive)> for that work? = Czy płacono ci za tę pracę?
+What <was being said|say (passive)> when you walked in? = Co mówiono, kiedy wszedłeś?
+Why <was the bridge being closed|the bridge / close (passive)>? = Dlaczego zamykano most?
+The tree <was being cut|cut (passive)> down when I got home. = Drzewo było ścinane, kiedy wróciłem do domu.

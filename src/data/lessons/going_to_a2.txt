@@ -63,3 +63,41 @@ He {isn't going to change|not change} [in] a week. = On się nie zmieni za tydzi
 {Are you going to be|you / be} ready [in] an hour? = Będziesz gotowy za godzinę?
 What {is she going to do|she / do} [in] a month? = Co ona zamierza robić za miesiąc?
 I {am not going to remember|not remember} this word [in] a week. = Za tydzień nie będę pamiętać tego słowa.
+
+## modal | have to | musieć
+? Going to mówi o planie, a have to o tym, co trzeba w związku z nim zrobić.
+! I [have to] hide because Grandma {is going to kiss|kiss} everybody.
+We [have to] clean because guests {are going to come|come}. = Musimy posprzątać, bo przyjdą goście.
+She [has to] study because she {is going to take|take} an exam. = Musi się uczyć, bo będzie zdawać egzamin.
+x She have to study because she is going to take an exam.
+He [has to] save money because he {is going to travel|travel}. = Musi oszczędzać, bo będzie podróżować.
+You [have to] move your car because they {are going to close|close} the street. = Musisz przestawić samochód, bo zamkną ulicę.
+They [have to] buy a cot because they {are going to have|have} a baby. = Muszą kupić łóżeczko, bo będą mieć dziecko.
+You [don't have to] cook because we {are going to eat|eat} out. = Nie musisz gotować, bo zjemy na mieście.
+I [don't have to] hurry because the film {is going to start|start} late. = Nie muszę się spieszyć, bo film zacznie się później.
+x I haven't to hurry because the film is going to start late.
+She [doesn't have to] drive because her son {is going to pick|pick} her up. = Nie musi prowadzić, bo odbierze ją syn.
+[Do you have to] shout? You {are going to wake|wake} the baby. = Musisz krzyczeć? Obudzisz dziecko.
+[Do we have to] book, or {are we going to pay|we / pay} there? = Musimy rezerwować, czy zapłacimy na miejscu?
+Why [does he have to] pack now if he {is going to leave|leave} on Friday? = Dlaczego musi się pakować teraz, jeśli wyjeżdża w piątek?
+x Why he has to pack now if he is going to leave on Friday?
+[Does she have to] know? She {is going to be|be} upset. = Czy ona musi wiedzieć? Będzie jej przykro.
+
+## cons | if | jeśli
+? Po if stoi Present Simple, a going to w drugiej części zdania.
+! I {am going to scream|scream} [if] he {tells|tell} that joke again.
+We {are going to be|be} late [if] you {don't hurry|not hurry}. = Spóźnimy się, jeśli się nie pospieszysz.
+She {is going to cry|cry} [if] we {lose|lose}. = Rozpłacze się, jeśli przegramy.
+x She is going to cry if we will lose.
+They {are going to move|move} [if] he {gets|get} the job. = Przeprowadzą się, jeśli dostanie tę pracę.
+You {are going to fall|fall} [if] you {stand|stand} on that chair. = Spadniesz, jeśli staniesz na tym krześle.
+The dog {is going to bite|bite} you [if] you {pull|pull} its tail. = Pies cię ugryzie, jeśli pociągniesz go za ogon.
+x The dog is going to bite you if you will pull its tail.
+I {am not going to pay|not pay} [if] the food {is|be} cold. = Nie zapłacę, jeśli jedzenie będzie zimne.
+We {aren't going to wait|not wait} [if] he {is|be} late again. = Nie będziemy czekać, jeśli znów się spóźni.
+She {isn't going to stay|not stay} [if] you {shout|shout}. = Ona nie zostanie, jeśli będziesz krzyczeć.
+What {are you going to do|you / do} [if] they {say|say} no? = Co zrobisz, jeśli odmówią?
+{Are you going to swim|you / swim} [if] it {is|be} cold? = Będziesz pływać, jeśli będzie zimno?
+x Are you going to swim if it will be cold?
+{Is he going to tell|he / tell} her [if] she {asks|ask}? = Czy on jej powie, jeśli zapyta?
+He {is going to sell|sell} the car [if] it {breaks|break} down again. = Sprzeda samochód, jeśli znów się zepsuje.

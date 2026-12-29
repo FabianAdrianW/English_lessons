@@ -101,3 +101,82 @@ We {don't swim|not swim} [after] we {have|have} lunch. = Nie pływamy, gdy już 
 What {do you do|you / do} [after] you {finish|finish} school? = Co robisz, gdy skończysz lekcje?
 {Does he call|he / call} you [after] he {lands|land}? = Dzwoni do ciebie, gdy wyląduje?
 They {don't wash|not wash} their hands [after] they {touch|touch} the dog. = Nie myją rąk po tym, jak dotkną psa.
+
+## modal | have to | musieć (z konieczności)
+? He, she, it: has to. Don't have to znaczy „nie musisz”.
+! My mum [has to] sing at work. She {is|be} an opera singer.
+I [have to] take two buses to school. = Muszę jechać do szkoły dwoma autobusami.
+She [has to] get up at five. = Ona musi wstawać o piątej.
+x She have to get up at five.
+We [have to] clean the cage every Sunday. = Musimy czyścić klatkę w każdą niedzielę.
+Firefighters [have to] be strong. = Strażacy muszą być silni.
+My dad [has to] speak German at work. = Mój tata musi mówić w pracy po niemiecku.
+You [have to] show your ticket at the door. = Musisz pokazać przy wejściu bilet.
+He [doesn't have to] wear a tie. = On nie musi nosić krawata.
+x He hasn't to wear a tie.
+You [don't have to] finish the soup. = Nie musisz kończyć zupy.
+We [don't have to] pay for parking here. = Nie musimy tu płacić za parkowanie.
+[Do you have to] shout? = Musisz krzyczeć?
+x Have you to shout?
+[Does she have to] work on Saturdays? = Czy ona musi pracować w soboty?
+Why [do we have to] wear badges? = Dlaczego musimy nosić identyfikatory?
+
+## modal | should | powinien
+? Rada. Dalej czasownik bez to.
+! You [should] talk to him before he {buys|buy} the motorbike.
+You [should] drink more water. = Powinieneś pić więcej wody.
+x You should to drink more water.
+She [should] see a doctor. = Ona powinna iść do lekarza.
+x She shoulds see a doctor.
+We [should] leave before it {gets|get} dark. = Powinniśmy wyjść, zanim zrobi się ciemno.
+They [should] paint this door. = Powinni pomalować te drzwi.
+Your brother [should] say sorry. = Twój brat powinien przeprosić.
+Drivers [should] stop here. = Kierowcy powinni się tu zatrzymywać.
+You [shouldn't] eat so late. = Nie powinieneś jeść tak późno.
+x You don't should eat so late.
+We [shouldn't] laugh at him. = Nie powinniśmy się z niego śmiać.
+He [shouldn't] drive without glasses. = Nie powinien prowadzić bez okularów.
+[Should] I call her? = Powinienem do niej zadzwonić?
+What [should] we wear? = Co powinniśmy założyć?
+x What we should wear?
+[Should] children have phones? = Czy dzieci powinny mieć telefony?
+
+## cons | if | jeśli (zawsze tak jest)
+? Zawsze prawdziwe: w obu częściach Present Simple.
+! The alarm {goes|go} off [if] you {open|open} this window.
+I {get|get} a headache [if] I {read|read} in the car. = Boli mnie głowa, jeśli czytam w samochodzie.
+Plants {die|die} [if] they {don't get|not get} water. = Rośliny umierają, jeśli nie dostają wody.
+The dog {hides|hide} [if] it {hears|hear} thunder. = Pies się chowa, jeśli usłyszy grzmot.
+Ice {melts|melt} [if] you {heat|heat} it. = Lód topnieje, jeśli się go podgrzeje.
+x Ice melts if you will heat it.
+My father {walks|walk} to work [if] the car {doesn't start|not start}. = Mój tata idzie do pracy pieszo, jeśli samochód nie zapali.
+We {eat|eat} outside [if] the sun {shines|shine}. = Jemy na dworze, jeśli świeci słońce.
+She {gets|get} angry [if] you {call|call} her Kate. = Ona się złości, jeśli mówi się do niej Kate.
+I {don't sleep|not sleep} well [if] I {drink|drink} coffee. = Nie śpię dobrze, jeśli piję kawę.
+x I don't sleep well if I will drink coffee.
+The machine {doesn't work|not work} [if] you {forget|forget} the filter. = Maszyna nie działa, jeśli zapomnisz o filtrze.
+They {don't open|not open} the pool [if] it {is|be} cold. = Nie otwierają basenu, jeśli jest zimno.
+What {happens|happen} [if] you {press|press} this button? = Co się dzieje, jeśli naciśniesz ten przycisk?
+What {do you do|you / do} [if] you {miss|miss} the bus? = Co robisz, jeśli spóźnisz się na autobus?
+x What do you do if you will miss the bus?
+{Does it hurt|it / hurt} [if] I {touch|touch} it? = Czy to boli, jeśli tego dotknę?
+
+## cons | is made | jest robiony (strona bierna)
+? Am, is, are + III forma. Mówimy, co się robi, a nie kto to robi.
+! This cheese <is made|make (passive)> in a cave.
+The rooms <are cleaned|clean (passive)> every morning. = Pokoje są sprzątane codziennie rano.
+x The rooms are cleaning every morning.
+Breakfast <is served|serve (passive)> at eight. = Śniadanie jest podawane o ósmej.
+Rice <is grown|grow (passive)> in Asia. = Ryż uprawia się w Azji.
+x Rice is grew in Asia.
+These boots <are sold|sell (passive)> only online. = Te buty są sprzedawane tylko w internecie.
+The bridge <is closed|close (passive)> at night. = Most jest zamykany na noc.
+The letters <are written|write (passive)> by hand. = Te listy są pisane ręcznie.
+x The letters are wrote by hand.
+Milk <isn't kept|not keep (passive)> here. = Mleka się tu nie trzyma.
+The cars <aren't built|not build (passive)> in Poland. = Te samochody nie są budowane w Polsce.
+Phones <aren't allowed|not allow (passive)> in class. = Telefony nie są dozwolone na lekcji.
+<Is this bread baked|this bread / bake (passive)> here? = Czy ten chleb jest tu pieczony?
+Where <are these toys made|these toys / make (passive)>? = Gdzie robi się te zabawki?
+x Where these toys are made?
+<Is English spoken|English / speak (passive)> in Malta? = Czy na Malcie mówi się po angielsku?

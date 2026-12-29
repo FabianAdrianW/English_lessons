@@ -849,3 +849,23 @@ Nobody {came|come} [the next day], and we {didn't open|not open} the shop. = Nas
 What {happened|happen} [the next day]? = Co się stało następnego dnia?
 {Did he apologise|he / apologise} [the next morning]? = Czy przeprosił następnego ranka?
 She {didn't remember|not remember} me [the next day]. = Następnego dnia mnie nie pamiętała.
+
+## cons | was made | został zrobiony (strona bierna)
+? Was, were + III forma. Kto to zrobił, dodajemy po by.
+! The sofa <was eaten|eat (passive)> by our dog.
+The window <was broken|break (passive)> by a snowball. = Okno zostało rozbite śnieżką.
+x The window was broke by a snowball.
+This castle <was built|build (passive)> in 1420. = Ten zamek został zbudowany w 1420 roku.
+My bike <was stolen|steal (passive)> last week. = Mój rower został skradziony w zeszłym tygodniu.
+x My bike stole last week.
+The songs <were written|write (passive)> by a teenager. = Piosenki zostały napisane przez nastolatkę.
+The thieves <were caught|catch (passive)> in Kalisz. = Złodziei złapano w Kaliszu.
+x The thieves was caught in Kalisz.
+The match <was cancelled|cancel (passive)>. = Mecz został odwołany.
+We <weren't invited|not invite (passive)>. = Nie zostaliśmy zaproszeni.
+The door <wasn't locked|not lock (passive)>. = Drzwi nie były zamknięte na klucz.
+The money <wasn't found|not find (passive)>. = Pieniędzy nie znaleziono.
+When <was this photo taken|this photo / take (passive)>? = Kiedy zrobiono to zdjęcie?
+x When was taken this photo?
+<Were you born|you / born (passive)> in Poland? = Urodziłeś się w Polsce?
+<Was the cake made|the cake / make (passive)> by your mum? = Czy ciasto upiekła twoja mama?

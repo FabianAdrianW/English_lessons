@@ -65,3 +65,61 @@ He {isn't helping|not help} [while] we {are cleaning|clean}. = On nie pomaga, po
 They {aren't talking|not talk} [while] the teacher {is explaining|explain}. = Nie rozmawiają, podczas gdy nauczycielka tłumaczy.
 What {are you doing|you / do} [while] I {am working|work}? = Co robisz, podczas gdy ja pracuję?
 Who {is watching|watch} the shop [while] you {are having|have} lunch? = Kto pilnuje sklepu, podczas gdy jesz obiad?
+
+## modal | have to | musieć
+? Have to stoi w Present Simple, a Present Continuous opisuje, co się teraz dzieje.
+! I [have to] whisper because my boss {is standing|stand} behind me.
+We [have to] walk because the lift {is making|make} strange noises. = Musimy iść schodami, bo winda wydaje dziwne dźwięki.
+She [has to] stay because her son {is having|have} a lesson. = Ona musi zostać, bo jej syn ma lekcję.
+x She have to stay because her son is having a lesson.
+You [have to] hold the ladder while he {is climbing|climb}. = Musisz trzymać drabinę, kiedy on się wspina.
+He [has to] sleep on the sofa while we {are painting|paint} his room. = Musi spać na kanapie, dopóki malujemy jego pokój.
+They [have to] wait while the pilot {is checking|check} the engine. = Muszą czekać, kiedy pilot sprawdza silnik.
+You [don't have to] help while you {are eating|eat}. = Nie musisz pomagać, kiedy jesz.
+He [doesn't have to] wait because the kids {are walking|walk} home today. = Nie musi czekać, bo dzieci wracają dziś pieszo.
+x He hasn't to wait because the kids are walking home today.
+I [don't have to] cook because my dad {is making|make} pizza. = Nie muszę gotować, bo tata robi pizzę.
+[Do you have to] talk while I {am counting|count}? = Musisz mówić, kiedy liczę?
+Why [do we have to] stand while the king {is speaking|speak}? = Dlaczego musimy stać, kiedy przemawia król?
+x Why we have to stand while the king is speaking?
+[Does she have to] sit there while we {are filming|film}? = Czy ona musi tam siedzieć, kiedy filmujemy?
+She [has to] hold the baby while he {is cooking|cook}. = Musi trzymać dziecko, kiedy on gotuje.
+
+## modal | should | powinien
+? Rada w sytuacji, która właśnie trwa.
+! You [should] move. That bull {is looking|look} at you.
+We [should] leave because the ice {is breaking|break}. = Powinniśmy odejść, bo lód pęka.
+x We should to leave because the ice is breaking.
+You [should] call him because he {is waiting|wait} for news. = Powinieneś do niego zadzwonić, bo czeka na wiadomość.
+She [should] rest while the baby {is sleeping|sleep}. = Powinna odpocząć, kiedy dziecko śpi.
+They [should] slow down because it {is snowing|snow}. = Powinni zwolnić, bo pada śnieg.
+He [should] see a dentist because his tooth {is hurting|hurt}. = Powinien iść do dentysty, bo boli go ząb.
+You [shouldn't] interrupt when people {are talking|talk}. = Nie powinieneś przerywać, kiedy ludzie rozmawiają.
+We [shouldn't] swim while the red flag {is flying|fly}. = Nie powinniśmy pływać, kiedy wisi czerwona flaga.
+He [shouldn't] text while he {is driving|drive}. = Nie powinien pisać wiadomości, kiedy prowadzi.
+x He doesn't should text while he is driving.
+[Should] I wake him? He {is snoring|snore}. = Powinienem go obudzić? Chrapie.
+What [should] we do while they {are fixing|fix} the car? = Co powinniśmy robić, kiedy naprawiają samochód?
+[Should] we help? That man {is carrying|carry} a piano. = Czy powinniśmy pomóc? Ten człowiek niesie pianino.
+You [should] take a photo while they {are dancing|dance}. = Powinieneś zrobić zdjęcie, kiedy tańczą.
+
+## cons | if | jeśli (akurat teraz)
+? If + Present Continuous mówi o tym, co trwa: If you're going out, take the dog.
+! Turn it down [if] you {are watching|watch} that awful show.
+You can sit here [if] you {are waiting|wait} for the doctor. = Możesz tu usiąść, jeśli czekasz na lekarza.
+x You can sit here if you waiting for the doctor.
+Take an umbrella [if] it {is raining|rain}. = Weź parasol, jeśli pada.
+We can play inside [if] the baby {is sleeping|sleep} upstairs. = Możemy bawić się w domu, jeśli dziecko śpi na górze.
+Wake me up [if] I {am snoring|snore}. = Obudź mnie, jeśli chrapię.
+Buy some milk [if] you {are going|go} to the shop. = Kup mleko, jeśli idziesz do sklepu.
+Turn off the TV [if] you {aren't watching|not watch} it. = Wyłącz telewizor, jeśli go nie oglądasz.
+x Turn off the TV if you don't watching it.
+Give me the ball [if] you {aren't playing|not play}. = Daj mi piłkę, jeśli nie grasz.
+Go to the doctor [if] you {aren't feeling|not feel} better. = Idź do lekarza, jeśli nie czujesz się lepiej.
+We can use his bike [if] he {isn't riding|not ride} it. = Możemy użyć jego roweru, jeśli on na nim nie jeździ.
+Move your car [if] you {aren't staying|not stay}. = Przestaw samochód, jeśli nie zostajesz.
+Can I borrow the pen [if] you {aren't using|not use} it? = Mogę pożyczyć długopis, jeśli go nie używasz?
+What should I say [if] she {is crying|cry}? = Co mam powiedzieć, jeśli ona płacze?
+Can we come in [if] they {are sleeping|sleep}? = Możemy wejść, jeśli oni śpią?
+Is it safe [if] the wind {is blowing|blow} like this? = Czy to bezpieczne, jeśli wieje taki wiatr?
+Do you mind [if] I {am working|work} here? = Nie przeszkadza ci, jeśli tu pracuję?

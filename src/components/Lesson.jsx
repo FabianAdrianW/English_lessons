@@ -7,6 +7,7 @@ import { blockDone, blockMastered, blockTasks, canDraw, checkTask, cleanWords, i
 import { useCustomWords } from "../lib/store.js";
 import { speak } from "../lib/speech.js";
 import { ReadingView } from "./Readings.jsx";
+import { Speak } from "./Speak.jsx";
 import { Chip, Marked } from "./marks.jsx";
 import { plainInput } from "./ui.jsx";
 
@@ -109,6 +110,7 @@ export function LessonRun({ lesson, update, at, readings, stats, updateStats, ve
         {step.kind === "reading" && (reading
           ? <ReadingView key={reading.id} embedded reading={reading} readings={readings} stats={stats} updateStats={updateStats} verbs={verbs} onVerbs={next} />
           : <Missing next={next} />)}
+        {step.kind === "speak" && <Speak lesson={lesson} update={update} next={next} tense={tenseName(lesson.structure)} />}
         {step.kind === "summary" && <Summary lesson={lesson} update={update} reading={readings.find(r => lesson.steps.some(s => s.reading === r.id))} />}
       </main>
     </div>
@@ -206,7 +208,7 @@ export function Block({ lesson, update, step, block, next, nextName, verbs }) {
     setNote("");
     try {
       const { structure, level } = lesson;
-      const [got] = cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: addonById(word.addon).name, labels: [word.label], avoid: word.sentences.map(x => x.text).slice(-40) })), { structure, level, addon: word.addon, labels: [word.label], stamp: Date.now().toString(36) });
+      const [got] = cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: addonById(word.addon).name, labels: [word.label], dialogue: ["talk", "build"].includes(word.addon), avoid: word.sentences.map(x => x.text).slice(-40) })), { structure, level, addon: word.addon, labels: [word.label], stamp: Date.now().toString(36) });
       const have = new Set(word.sentences.map(x => x.text));
       const fresh = (got?.sentences ?? []).filter(x => !have.has(x.text));
       if (!fresh.length) throw new Error("Tym razem nie wyszły żadne nowe zdania. Spróbuj jeszcze raz.");
@@ -255,11 +257,12 @@ export function Block({ lesson, update, step, block, next, nextName, verbs }) {
                           <h3 className={`pt-0.5 text-sm font-semibold text-slate-600 ${row && t.v1 ? "sr-only" : ""}`}>{HEAD(t, word)}</h3>
                           {!state && <button type="button" className={`${small} -my-2 shrink-0 font-medium`} onClick={() => settle([t], "reveal")}><Eye className="h-4 w-4" />Pokaż<span className="sr-only"> odpowiedź</span></button>}
                         </div>
+                        {t.ctx && <p className="w-fit max-w-full rounded-lg rounded-bl-none bg-slate-100 px-3.5 py-2 font-en text-lg text-slate-900" lang="en"><span className="sr-only" lang="pl">Rozmówca: </span>{t.ctx}</p>}
                         <Task task={t} v={v} state={state} onChange={y => type(t, y)} />
                         {state && (
                           <div role="status">
                             {state === "bad" && <p className="font-semibold text-bad">Poprawnie: <span className="ml-1 font-en text-lg font-normal text-slate-900" lang="en">{t.answer}</span></p>}
-                            {t.type === "gap" && t.pl && <p className="text-slate-600">{t.pl}</p>}
+                            {t.type === "gap" && t.pl && !t.showPl && <p className="text-slate-600">{t.pl}</p>}
                             {why[t.id] && <p className="my-1.5 max-w-[65ch] rounded-lg bg-indigo-50 px-3 py-2 text-slate-800">{why[t.id]}</p>}
                             <div className="-ml-2 flex flex-wrap items-center">
                               {state === "ok" && <span className="inline-flex items-center gap-1.5 px-2 text-sm font-semibold text-ok"><Check className="h-4 w-4" />Dobrze</span>}
@@ -338,8 +341,8 @@ function Intro({ word, tense, step, block, lesson }) {
   );
 }
 
-const HEAD = (t, word) => ({
-  gap: t.gaps?.length > 1 ? "Wpisz czasowniki w dobrej formie" : "Wpisz czasownik w dobrej formie",
+const HEAD = (t, word) => (t.ctx && t.type === "translate" ? "Odpowiedz po angielsku" : {
+  gap: t.showPl ? "Uzupełnij zdanie w dobrej formie" : t.gaps?.length > 1 ? "Wpisz czasowniki w dobrej formie" : "Wpisz czasownik w dobrej formie",
   order: "Ułóż zdanie, klikając słowa",
   neg: "Zamień na przeczenie",
   que: "Zamień na pytanie",
@@ -361,6 +364,8 @@ function Task({ task: t, v, state, onChange }) {
   if (t.type === "gap") {
     let n = 0;
     return (
+      <>
+      {t.showPl && <p className="text-lg text-slate-900">{t.pl}</p>}
       <p className="font-en text-xl leading-[2.5] text-slate-900" lang="en">
         {t.parts.map((p, k) => {
           if (typeof p === "string") return p;
@@ -375,6 +380,7 @@ function Task({ task: t, v, state, onChange }) {
           );
         })}
       </p>
+      </>
     );
   }
 
@@ -448,6 +454,9 @@ function Summary({ lesson, update, reading }) {
     }
     rows.push(s.id === "tense" ? ["Czas", tenseName(lesson.structure) + (blockMastered(lesson, s.blocks[0]) ? " ✓" : "")] : [s.name, done.filter(b => b.word).map(b => lesson.words[b.word].label + (blockMastered(lesson, b) ? " ✓" : "")).join(", "), true]);
   }
+
+  const said = Object.values(lesson.words).filter(w => lesson.speak?.used[w.id]);
+  if (said.length) rows.push(["Użyte w rozmowie", said.map(w => w.label).join(", "), true]);
 
   const wrong = Object.values(lesson.mistakes).filter(m => m.task).map(m => [m.task, m]);
 

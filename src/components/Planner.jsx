@@ -1,9 +1,9 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { ADDONS, addonById, EXAMPLES, FITS, isModalTense, TENSE_GROUPS, TENSES } from "../data/addons.js";
+import { ADDONS, EXAMPLES, FITS, isOwnTopic, TENSE_GROUPS, TENSES } from "../data/addons.js";
 import { askJson, sentencesPrompt, useClaude } from "../lib/claude.js";
 import { LEVELS } from "../lib/content.js";
-import { addonTasks, ALL_TASKS, buildLesson, cleanWords, plTasks, SIZES, stepDone, tenseSentences, timeWords, verbTasks } from "../lib/lesson.js";
+import { addonTasks, ALL_TASKS, buildLesson, cleanWords, plTasks, SIZES, stepDone, tenseSentences, addonWords, verbTasks } from "../lib/lesson.js";
 import { readLocal, useCustomWords, writeLocal } from "../lib/store.js";
 import { Marked } from "./marks.jsx";
 import { Notice } from "./ui.jsx";
@@ -27,17 +27,20 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
 
   const { level, structure, size } = plan;
   const tense = TENSES.find(t => t.id === structure);
-  const bank = banks.find(b => b.structure === structure && b.level === level);
 
   // Słowa dodatku: z banku, od Claude (zapisane wcześniej) albo same nazwy, do których zdania dopiero powstaną
-  const rows = useMemo(() => ADDONS.filter(a => !(a.id === "modal" && isModalTense(structure))).map(a => {
-    const own = a.id === "time" ? timeWords(banks, structure, level) : bank?.words.filter(w => w.addon === a.id) ?? [];
+  const rows = useMemo(() => ADDONS.filter(a => !isOwnTopic(a.id, structure)).map(a => {
     const made = wordsFor(`${structure}-${level}-${a.id}`);
-    const words = own.length
-      ? own.map(w => ({ ...w, sentences: [...w.sentences, ...(made.find(m => m.label === w.label)?.sentences ?? [])] })) // dopisane przez Claude
-      : a.words[level].map(label => made.find(w => w.label === label && !w.extra) ?? { label, missing: true });
+    const own = addonWords(banks, structure, level, a.id);
+    // Na wyższym poziomie działają gotowe słowa z niższego, a trudniejsze dopisuje Claude
+    const lower = own.length > 0 && !banks.some(b => b.level === level && b.words.some(w => w.id === own[0].id && w.sentences[0].id === own[0].sentences[0].id));
+    const more = !own.length || (lower && ai.sample) ? a.words[level].filter(label => !own.some(w => w.label === label)) : [];
+    const words = [
+      ...own.map(w => ({ ...w, sentences: [...w.sentences, ...(made.find(m => m.label === w.label)?.sentences ?? [])] })), // dopisane przez Claude
+      ...more.map(label => made.find(w => w.label === label && !w.extra) ?? { label, missing: true })
+    ];
     return { ...a, words, open: own.length > 0 || Boolean(ai.sample) || words.some(w => !w.missing) };
-  }), [banks, bank, structure, level, wordsFor, ai.sample]);
+  }).filter(a => a.words.some(w => !w.missing) || !banks.some(b => b.structure === structure && b.words.some(w => w.addon === a.id))), [banks, structure, level, wordsFor, ai.sample]); // np. strona bierna w Past Continuous dopiero od B1
 
   const pickKey = id => `${structure}|${level}|${id}`;
   const picksOf = a => plan.picks[pickKey(a.id)] ?? a.words.slice(0, FIRST).map(w => w.label);
@@ -50,6 +53,8 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
   const steps = [["Sam czas", plTasks(size)], ...active.map(a => [a.name, plTasks(addonTasks(a.picked.length, size))])];
   if (active.length) steps.push(["Wszystko razem", plTasks(ALL_TASKS)]);
   if (pool.length) steps.push(["Czytanka", "1 tekst"], ["Czasowniki z czytanki", plTasks(verbTasks(size))]);
+
+  steps.push(["Mów", "1 minuta"]);
 
   const pickLevel = l => setPlan(p => ({ ...p, level: l, structure: rank(TENSES.find(t => t.id === p.structure).from) <= rank(l) ? p.structure : "past_simple" }));
   const toggle = id => setPlan(p => (onIds.includes(id) ? { ...p, on: p.on.filter(x => x !== id) } : onIds.length < LIMIT ? { ...p, on: [...onIds, id] } : p));
@@ -70,7 +75,7 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
         if (need.length) {
           // po dwa słowa na zapytanie, bo każde słowo to 16 zdań
           const pairs = need.flatMap((_, i) => (i % 2 ? [] : [need.slice(i, i + 2)]));
-          const got = (await Promise.all(pairs.map(async labels => cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: a.name, labels })), { structure, level, addon: a.id, labels })))).flat();
+          const got = (await Promise.all(pairs.map(async labels => cleanWords(await askJson(sentencesPrompt({ structure, level, addonName: a.name, labels, dialogue: ["talk", "build"].includes(a.id) })), { structure, level, addon: a.id, labels })))).flat();
           if (!got.length) throw new Error(`Zdania do „${a.name}” wyszły niekompletne. Spróbuj jeszcze raz albo odznacz ten dodatek.`);
           ready = [...ready, ...got];
           saveWords(`${structure}-${level}-${a.id}`, ready);
@@ -152,7 +157,7 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
           </div>
           {rows.some(a => a.words.some(w => w.missing)) && (
             <p className="flex items-start gap-2 text-slate-700"><Sparkles className="mt-1 h-4 w-4 shrink-0 text-violet-600" />
-              <span>{rows[0].words[0].missing ? "Zdania z dodatkami do tego wyboru" : "Określenia czasu są gotowe. Zdania z pozostałymi dodatkami"} {ai.sample ? "układa Claude przy pierwszej lekcji. Potem zostają na koncie." : "układa Claude, a to działa tylko w artefakcie na claude.ai."}</span>
+<span>{ai.sample ? "Słowa z tą iskierką układa Claude przy pierwszej lekcji. Potem zostają na koncie. Reszta jest gotowa." : "Dodatki z tą iskierką układa Claude, a to działa tylko w artefakcie na claude.ai. Reszta jest gotowa."}</span>
             </p>
           )}
           <ul className="divide-y divide-slate-100 overflow-hidden rounded-xl border border-slate-200 bg-white">
@@ -162,11 +167,11 @@ export default function Planner({ banks, readings, stats, verbs, lesson, update 
                 <li key={a.id} className={`px-3.5 py-2 sm:px-5 ${on ? "bg-[#fff5fa]" : ""}`}>
                   <label className={`flex min-h-11 items-center gap-3 ${a.open && !full ? "cursor-pointer" : "text-slate-500"}`}>
                     <input type="checkbox" checked={on} disabled={!a.open || full} onChange={() => toggle(a.id)} className="h-[22px] w-[22px] shrink-0 accent-extra-ink" />
-                    <span className="flex flex-wrap items-baseline gap-x-3"><span className="text-[17px] font-semibold">{a.name}</span>{(a.id === "time" || FITS[structure].includes(a.id)) && a.open && <span className="text-sm font-medium text-extra-ink">pasuje do {tense.name}</span>}</span>
+                    <span className="flex flex-wrap items-baseline gap-x-3"><span className="text-[17px] font-semibold">{a.name}{a.words.every(w => w.missing) && <Sparkles className="ml-1.5 inline h-4 w-4 text-violet-600" />}</span>{(a.id === "time" || FITS[structure].includes(a.id)) && a.open && <span className="text-sm font-medium text-extra-ink">pasuje do {tense.name}</span>}</span>
                   </label>
                   {on ? (
                     <div role="group" aria-label={`${a.name}: słowa do ćwiczenia`} className="mb-2 ml-[34px] flex flex-wrap gap-2" lang="en">
-                      {a.words.map(w => <button key={w.label} type="button" aria-pressed={picksOf(a).includes(w.label)} title={w.pl} onClick={() => toggleWord(a, w.label)} className={`min-h-11 rounded-md border px-3.5 font-en text-[17px] ${!picksOf(a).includes(w.label) ? "border-slate-400 bg-white text-slate-600" : "border-[#d9679d] bg-extra text-slate-900"}`}>{w.label}</button>)}
+                      {a.words.map(w => <button key={w.label} type="button" aria-pressed={picksOf(a).includes(w.label)} title={w.pl} onClick={() => toggleWord(a, w.label)} className={`min-h-11 rounded-md border px-3.5 font-en text-[17px] ${!picksOf(a).includes(w.label) ? "border-slate-400 bg-white text-slate-600" : "border-[#d9679d] bg-extra text-slate-900"}`}>{w.missing && <Sparkles className="mr-1.5 inline h-4 w-4 text-violet-600" />}{w.label}</button>)}
                     </div>
                   ) : <p className="-mt-1.5 mb-1.5 ml-[34px] font-en text-slate-600" lang="en">{a.words.map(w => w.label).join(", ")}</p>}
                 </li>

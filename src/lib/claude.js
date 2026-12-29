@@ -105,7 +105,7 @@ Reply with only one JSON object. All comments in Polish, short and concrete, add
 If there are no mistakes, return an empty "mistakes" array. If the text is not an attempt at the task, say so in "comment".`;
 }
 
-export function sentencesPrompt({ structure, level, addonName, labels, avoid = [] }) {
+export function sentencesPrompt({ structure, level, addonName, labels, avoid = [], dialogue = false }) {
   const s = structById(structure);
   const forms = structure === "mix"
     ? "various tenses and modals suited to the level"
@@ -120,10 +120,10 @@ For every item write 16 sentences: 6 affirmative, 5 negative and 5 questions, wh
 - Mark every form of the structure like this: {form|base}, for example {is sleeping|sleep}, {doesn't like|not like}, {Have you seen|you / see}.
 - Mark the practised item like this: [but]. If the item is itself the verb in the structure (a phrasal verb or a collocation), mark it only once like this: <is getting up|get up>.
 - For a pair of opposites such as "big – small", use one or both adjectives, each in square brackets.
-- Do not use the characters { } [ ] < > | for anything else.
+${dialogue ? `- These items belong in conversation. "ask" is a short line said by the other person, without marks, and "en" is the natural answer that uses the item.\n` : ""}- Do not use the characters { } [ ] < > | for anything else.
 - "pl" is a natural Polish translation. "alt" lists other correct English translations of that Polish sentence, without marks, or is empty.
 - "rule" is one or two short sentences in Polish on how to use the item. The item's Polish meaning goes in the item's "pl".
 
 Reply with only one JSON object:
-{"words": [{"label": "but", "pl": "ale", "rule": "...", "sentences": [{"en": "The baby {is sleeping|sleep}, [but] the dog {is barking|bark}.", "pl": "Dziecko śpi, ale pies szczeka.", "alt": []}]}]}`;
+{"words": [{"label": "but", "pl": "ale", "rule": "...", "sentences": [{${dialogue ? '"ask": "Is it quiet at home?", ' : ""}"en": "The baby {is sleeping|sleep}, [but] the dog {is barking|bark}.", "pl": "Dziecko śpi, ale pies szczeka.", "alt": []}]}]}`;
 }

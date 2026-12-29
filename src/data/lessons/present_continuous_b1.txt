@@ -67,3 +67,65 @@ We {aren't getting|not get} [younger and younger]. = Nie robimy się coraz młod
 {Is the noise getting|the noise / get} [louder and louder]? = Czy hałas robi się coraz głośniejszy?
 Why {is he getting|he / get} [more and more] nervous? = Dlaczego robi się coraz bardziej nerwowy?
 {Are they winning|they / win} [more and more] matches? = Czy wygrywają coraz więcej meczów?
+
+## modal | must be | na pewno (właśnie coś robi)
+? Zgadujemy, co ktoś teraz robi: must be + -ing. Przeczenie to can't be, a nie mustn't be.
+! The lights are off. They <must be sleeping|must + sleep>.
+She <must be joking|must + joke>. = Ona na pewno żartuje.
+x She must joking.
+The neighbours <must be having|must + have> a party. = Sąsiedzi na pewno mają imprezę.
+Somebody <must be cooking|must + cook> fish. = Ktoś na pewno smaży rybę.
+He <must be working|must + work> late again. = Pewnie znowu pracuje do późna.
+x He must to be working late again.
+You <must be freezing|must + freeze> without a coat! = Na pewno marzniesz bez płaszcza!
+You <can't be leaving|can + not leave> already! = Niemożliwe, że już wychodzisz!
+x You can't leaving already!
+He <can't be telling|can + not tell> the truth. = On na pewno nie mówi prawdy.
+They <can't be playing|can + not play> in this rain. = Na pewno nie grają w takim deszczu.
+She <can't be sleeping|can + not sleep> with this noise. = Na pewno nie śpi przy tym hałasie.
+We <can't be going|can + not go> the right way. = Na pewno nie idziemy w dobrą stronę.
+Who <can be calling|can + call> at midnight? = Kto może dzwonić o północy?
+What <can he be doing|he / can + do> in there? = Co on może tam robić?
+Where <can they be going|they / can + go> so early? = Dokąd oni mogą iść tak wcześnie?
+<Can she be waiting|she / can + wait> for us? = Czy ona może na nas czekać?
+Why <can they be laughing|they / can + laugh>? = Dlaczego oni mogą się śmiać?
+
+## modal | might be | może właśnie coś robi
+? Might be + -ing: nie jesteśmy pewni, co ktoś teraz robi.
+! Knock first. He <might be having|might + have> a bath.
+They <might be watching|might + watch> us. = Może nas obserwują.
+x They might watching us.
+She <might be driving|might + drive>, so don't call. = Ona może prowadzić, więc nie dzwoń.
+The baby <might be getting|might + get> a tooth. = Dziecku może wyrzynać się ząb.
+My phone <might be dying|might + die>. = Mój telefon chyba pada.
+Your parents <might be worrying|might + worry>. = Twoi rodzice mogą się martwić.
+He <might not be telling|might + not tell> us everything. = Może nie mówi nam wszystkiego.
+They <might not be coming|might + not come>. = Mogą nie przyjść.
+x They might not coming.
+She <might not be feeling|might + not feel> well. = Może źle się czuje.
+The heating <might not be working|might + not work>. = Ogrzewanie może nie działać.
+We <might not be listening|might + not listen> carefully enough. = Może nie słuchamy wystarczająco uważnie.
+Do you think they <might be hiding|might + hide>? = Myślisz, że oni mogą się chować?
+Do you think it <might be snowing|might + snow> there? = Myślisz, że może tam padać śnieg?
+Do you think he <might be lying|might + lie>? = Myślisz, że on może kłamać?
+Who <might be using|might + use> my account? = Kto może używać mojego konta?
+What <might she be planning|she / might + plan>? = Co ona może planować?
+
+## cons | is being made | jest właśnie robiony (strona bierna)
+? Am, is, are + being + III forma: ktoś robi to właśnie teraz.
+! Don't sit there. The bench <is being painted|paint (passive)>.
+My car <is being repaired|repair (passive)>. = Mój samochód jest właśnie naprawiany.
+x My car is repairing.
+Dinner <is being prepared|prepare (passive)>. = Kolacja jest właśnie przygotowywana.
+The rooms <are being cleaned|clean (passive)>. = Pokoje są właśnie sprzątane.
+We <are being followed|follow (passive)>! = Ktoś nas śledzi!
+x We are being follow!
+A new bridge <is being built|build (passive)> near here. = Niedaleko budują nowy most.
+The film <isn't being shown|not show (passive)> here. = Tego filmu tu nie grają.
+The walls <aren't being painted|not paint (passive)> today. = Ściany nie są dziś malowane.
+She <isn't being paid|not pay (passive)> for this. = Nikt jej za to nie płaci.
+<Is the road being closed|the road / close (passive)>? = Czy droga jest właśnie zamykana?
+<Are you being served|you / serve (passive)>? = Czy ktoś pana obsługuje?
+x Are you being serve?
+Why <is the tree being cut|the tree / cut (passive)> down? = Dlaczego wycinają to drzewo?
+The thief <is being taken|take (passive)> to the police station. = Złodziej jest właśnie wieziony na komisariat.

@@ -849,3 +849,23 @@ She {didn't call|not call} [after] work. = Nie zadzwoniła po pracy.
 What {did you do|you / do} [after] school? = Co robiłeś po szkole?
 {Were you|you / be} tired [after] the trip? = Byłeś zmęczony po wycieczce?
 Why {did they laugh|they / laugh} [after] the test? = Dlaczego śmiali się po teście?
+
+## cons | had | miał (przeszłość od have got)
+? Przeszłość od have got to had. Pytania i przeczenia z did: did you have, didn't have.
+! My first car <had|have> no roof.
+My grandma <had|have> a pet goose. = Moja babcia miała oswojoną gęś.
+We <had|have> a lot of snow that year. = Mieliśmy tamtego roku dużo śniegu.
+x We haved a lot of snow that year.
+The old house <had|have> a blue door. = Stary dom miał niebieskie drzwi.
+She <had|have> long hair at school. = W szkole miała długie włosy.
+The pirate <had|have> a wooden leg. = Pirat miał drewnianą nogę.
+They <had|have> three boats. = Mieli trzy łodzie.
+I <didn't have|not have> any money. = Nie miałem pieniędzy.
+x I didn't had any money.
+He <didn't have|not have> a phone then. = Nie miał wtedy telefonu.
+x He didn't had a phone then.
+We <didn't have|not have> a garden. = Nie mieliśmy ogrodu.
+<Did you have|you / have> a bike? = Miałeś rower?
+x Did you had a bike?
+<Did the robot have|the robot / have> a name? = Czy robot miał imię?
+What colour <did it have|it / have>? = Jaki to miało kolor?

@@ -1,0 +1,210 @@
+@ any | A1
+
+## conj | and | i
+? Łączy dwie podobne rzeczy. Gdy osoba jest ta sama, nie trzeba jej powtarzać.
+! My aunt {plays|play} chess [and] {boxes|box}.
+I {make|make} the tea, [and] Dad {burns|burn} the toast. = Ja robię herbatę, a tata przypala tosty.
+She {is singing|sing} [and] {washing|wash} the car. = Ona śpiewa i myje samochód.
+The dog {barks|bark} [and] {runs|run} in circles. = Pies szczeka i biega w kółko.
+We {will bring|bring} a cake [and] some balloons. = Przyniesiemy tort i balony.
+They {are going to paint|paint} the door [and] the window. = Pomalują drzwi i okno.
+He {doesn't smoke|not smoke}, [and] he {doesn't drink|not drink} coffee. = On nie pali i nie pije kawy.
+I {am not eating|not eat}, [and] I {am not talking|not talk}. = Nie jem i nie rozmawiam.
+We {don't have|not have} a TV, [and] we {don't want|not want} one. = Nie mamy telewizora i nie chcemy go mieć.
+She {won't call|not call}, [and] she {won't write|not write}. = Ona nie zadzwoni i nie napisze.
+The shop {isn't|not be} big, [and] it {isn't|not be} cheap. = Sklep nie jest duży i nie jest tani.
+{Do you like|you / like} dogs [and] cats? = Lubisz psy i koty?
+{Is he cooking|he / cook} [and] {singing|sing}? = Czy on gotuje i śpiewa?
+{Are they|they / be} brother [and] sister? = Czy to brat i siostra?
+{Will you wash|you / wash} [and] {dry|dry} the plates? = Umyjesz i wytrzesz talerze?
+What {do you eat|you / eat} [and] {drink|drink} at school? = Co jesz i pijesz w szkole?
+
+## conj | but | ale
+? Pokazuje przeciwieństwo. Przed but stawiamy przecinek, gdy łączy dwa zdania.
+! The soup {smells|smell} terrible, [but] it {tastes|taste} great.
+My room {is|be} small, [but] I {love|love} it. = Mój pokój jest mały, ale go uwielbiam.
+It {is raining|rain}, [but] they {are playing|play} golf. = Pada, ale oni grają w golfa.
+The car {looks|look} old, [but] it {goes|go} fast. = Samochód wygląda staro, ale jeździ szybko.
+I {will help|help} you, [but] you {will wash|wash} up. = Pomogę ci, ale ty pozmywasz.
+He {is|be} tired, [but] he {is going to work|work}. = On jest zmęczony, ale będzie pracował.
+I {like|like} fish, [but] I {don't like|not like} prawns. = Lubię ryby, ale nie lubię krewetek.
+She {isn't|not be} tall, [but] she {plays|play} basketball. = Ona nie jest wysoka, ale gra w koszykówkę.
+We {called|call}, [but] nobody {answered|answer}, and he {didn't open|not open} the door. = Dzwoniliśmy, ale nikt nie odbierał, a on nie otworzył drzwi.
+The dog {is looking|look} at the cake, [but] it {isn't eating|not eat}. = Pies patrzy na ciasto, ale go nie je.
+They {won't win|not win}, [but] they {will try|try}. = Nie wygrają, ale spróbują.
+I {know|know} the song, [but] who {sings|sing} it? = Znam tę piosenkę, ale kto ją śpiewa?
+You {are|be} ill, [but] {are you going|you / go} to work? = Jesteś chory, ale idziesz do pracy?
+It {is|be} cheap, [but] {does it work|it / work}? = To jest tanie, ale czy działa?
+He {seems|seem} nice, [but] {do you know|you / know} him? = Wydaje się miły, ale czy go znasz?
+She {is|be} famous, [but] {is she|she / be} happy? = Ona jest sławna, ale czy jest szczęśliwa?
+
+## conj | or | albo, czy
+? Daje wybór. W przeczeniach or znaczy „ani”.
+! We {walk|walk} home, [or] we {sleep|sleep} here.
+We {eat|eat} at home [or] at my aunt's. = Jemy w domu albo u cioci.
+He {is sleeping|sleep} [or] {reading|read} in bed. = On śpi albo czyta w łóżku.
+I {will take|take} the bus [or] the tram. = Pojadę autobusem albo tramwajem.
+They {are going to buy|buy} a boat [or] a tent. = Kupią łódkę albo namiot.
+On Sundays she {swims|swim} [or] {plays|play} tennis. = W niedziele ona pływa albo gra w tenisa.
+I {don't drink|not drink} tea [or] coffee. = Nie piję herbaty ani kawy.
+She {doesn't eat|not eat} meat [or] fish. = Ona nie je mięsa ani ryb.
+We {aren't singing|not sing} [or] {dancing|dance}. = Nie śpiewamy ani nie tańczymy.
+He {isn't|not be} angry [or] sad. = On nie jest zły ani smutny.
+They {didn't say|not say} yes [or] no. = Nie powiedzieli ani tak, ani nie.
+{Is it|it / be} a dog [or] a small bear? = To pies czy mały niedźwiedź?
+{Do you want|you / want} rice [or] potatoes? = Chcesz ryż czy ziemniaki?
+{Are you laughing|you / laugh} [or] {crying|cry}? = Śmiejesz się czy płaczesz?
+{Will you wait|you / wait} [or] {go|go} home? = Zaczekasz czy pójdziesz do domu?
+{Did he walk|he / walk} [or] {take|take} a taxi? = Poszedł pieszo czy wziął taksówkę?
+
+## conj | because | bo, ponieważ
+? Podaje powód. Odpowiada na pytanie Why?
+! I {love|love} winter [because] spiders {hide|hide}.
+She {smiles|smile} [because] she {knows|know} the answer. = Uśmiecha się, bo zna odpowiedź.
+We {are running|run} [because] the bus {is coming|come}. = Biegniemy, bo jedzie autobus.
+He {wears|wear} a hat [because] his ears {are|be} cold. = Nosi czapkę, bo marzną mu uszy.
+I {will stay|stay} at home [because] I {feel|feel} sick. = Zostanę w domu, bo źle się czuję.
+They {are going to move|move} [because] the flat {is|be} too small. = Przeprowadzą się, bo mieszkanie jest za małe.
+I {don't eat|not eat} nuts [because] I {get|get} ill. = Nie jem orzechów, bo po nich choruję.
+She {isn't sleeping|not sleep} [because] the baby {is crying|cry}. = Ona nie śpi, bo dziecko płacze.
+He {doesn't drive|not drive} [because] he {is|be} only twelve. = On nie prowadzi, bo ma dopiero dwanaście lat.
+We {won't swim|not swim} [because] the water {is|be} dirty. = Nie będziemy pływać, bo woda jest brudna.
+They {didn't come|not come} [because] it {was|be} too far. = Nie przyszli, bo było za daleko.
+{Are you laughing|you / laugh} [because] I {fell|fall}? = Śmiejesz się, bo upadłem?
+{Does he shout|he / shout} [because] he {is|be} angry? = Czy on krzyczy, bo jest zły?
+{Is she leaving|she / leave} [because] she {is|be} bored? = Czy ona wychodzi, bo się nudzi?
+{Do you like|you / like} him [because] he {is|be} funny? = Lubisz go, bo jest zabawny?
+{Did they stop|they / stop} [because] the dog {barked|bark}? = Zatrzymali się, bo pies szczekał?
+
+## conj | so | więc
+? Pokazuje skutek: najpierw powód, potem so i wynik.
+! The baby {is sleeping|sleep}, [so] we {are whispering|whisper}.
+I {am|be} hungry, [so] I {am making|make} a sandwich. = Jestem głodny, więc robię kanapkę.
+Dad {works|work} at night, [so] he {sleeps|sleep} all day. = Tata pracuje w nocy, więc śpi cały dzień.
+It {is|be} hot, [so] we {are going to swim|swim}. = Jest gorąco, więc będziemy pływać.
+The bus {is|be} late, [so] I {will walk|walk}. = Autobus się spóźnia, więc pójdę pieszo.
+She {loves|love} animals, [so] she {has|have} six rabbits. = Kocha zwierzęta, więc ma sześć królików.
+He {is|be} ill, [so] he {isn't working|not work}. = On jest chory, więc nie pracuje.
+The milk {smells|smell} bad, [so] we {won't drink|not drink} it. = Mleko brzydko pachnie, więc go nie wypijemy.
+I {know|know} the way, [so] I {don't need|not need} a map. = Znam drogę, więc nie potrzebuję mapy.
+It {was|be} Sunday, [so] we {didn't get|not get} up early. = Była niedziela, więc nie wstaliśmy wcześnie.
+They {are|be} on holiday, [so] they {aren't|not be} at home. = Są na wakacjach, więc nie ma ich w domu.
+It {is snowing|snow}, [so] {are you staying|you / stay} at home? = Pada śnieg, więc zostajesz w domu?
+You {speak|speak} Spanish, [so] what {does this mean|this / mean}? = Mówisz po hiszpańsku, więc co to znaczy?
+The shop {is|be} closed, [so] where {will we buy|we / buy} bread? = Sklep jest zamknięty, więc gdzie kupimy chleb?
+She {is|be} your sister, [so] {do you look|you / look} alike? = To twoja siostra, więc jesteście podobni?
+We {lost|lose} the key, [so] how {did you get|you / get} in? = Zgubiliśmy klucz, więc jak wszedłeś?
+
+## talk | Really? | Naprawdę?
+? Pokazuje, że słuchasz i że coś cię zaskoczyło. Potem zwykle o coś dopytujesz albo komentujesz.
+! I eat snails. >> [Really?] What {do they taste|they / taste} like?
+We have a pig in the house. >> [Really?] That {sounds|sound} fun! = Naprawdę? Brzmi świetnie!
+My brother is a pilot. >> [Really?] My cousin {is|be} a pilot too. = Naprawdę? Mój kuzyn też jest pilotem.
+I'm from Brazil. >> [Really?] You {speak|speak} great Polish. = Naprawdę? Świetnie mówisz po polsku.
+The test is today. >> [Really?] Then I {am going to be|be} ill. = Naprawdę? To ja będę chory.
+There's a bear in the garden. >> [Really?] I {will get|get} my camera. = Naprawdę? Wezmę aparat.
+This cake is from Dad. >> [Really?] He {doesn't cook|not cook}. = Naprawdę? On nie gotuje.
+The party is on Friday. >> [Really?] I {didn't know|not know}. = Naprawdę? Nie wiedziałem.
+Anna is sixty. >> [Really?] She {doesn't look|not look} sixty. = Naprawdę? Nie wygląda na sześćdziesiąt lat.
+The train leaves in five minutes. >> [Really?] We {aren't|not be} ready! = Naprawdę? Nie jesteśmy gotowi!
+Tom is in his room. >> [Really?] He {isn't making|not make} any noise. = Naprawdę? Wcale nie hałasuje.
+I have nine brothers. >> [Really?] Where {do they sleep|they / sleep}? = Naprawdę? Gdzie oni śpią?
+We're moving to Japan. >> [Really?] When {are you leaving|you / leave}? = Naprawdę? Kiedy wyjeżdżacie?
+I met a film star yesterday. >> [Really?] Who {did you meet|you / meet}? = Naprawdę? Kogo spotkałeś?
+My dog can dance. >> [Really?] {Does it like|it / like} music? = Naprawdę? Lubi muzykę?
+I don't have a phone. >> [Really?] How {do you call|you / call} your friends? = Naprawdę? Jak dzwonisz do znajomych?
+
+## talk | Of course | Oczywiście
+? Uprzejma zgoda. Przeczenie: Of course not.
+! Can I sit here? >> [Of course]. I {am leaving|leave} anyway.
+Can you help me? >> [Of course]. I {have|have} time now. = Oczywiście. Mam teraz czas.
+Do you know this song? >> [Of course]. Everybody {knows|know} it. = Oczywiście. Wszyscy ją znają.
+Is the baby OK? >> [Of course]. She {is sleeping|sleep}. = Oczywiście. Śpi.
+Will you come? >> [Of course]. I {will bring|bring} a salad. = Oczywiście. Przyniosę sałatkę.
+Can I use your pen? >> [Of course]. It {is|be} on the desk. = Oczywiście. Jest na biurku.
+Are you angry? >> [Of course not]. I {am not|not be} angry with you. = Oczywiście, że nie. Nie jestem na ciebie zły.
+Do snakes have legs? >> [Of course not]. They {don't have|not have} legs. = Oczywiście, że nie. Nie mają nóg.
+Did you eat my cake? >> [Of course not]. I {didn't touch|not touch} it. = Oczywiście, że nie. Nie dotknąłem go.
+Will you tell Mum? >> [Of course not]. I {won't say|not say} a word. = Oczywiście, że nie. Nie powiem ani słowa.
+Is he sleeping at work? >> [Of course not]. He {isn't sleeping|not sleep}, he's thinking. = Oczywiście, że nie. On nie śpi, on myśli.
+Can you feed my cat? >> [Of course]. What {does it eat|it / eat}? = Oczywiście. Co on je?
+Can I have some help? >> [Of course]. What {do you need|you / need}? = Oczywiście. Czego potrzebujesz?
+Can we stay with you? >> [Of course]. When {are you coming|you / come}? = Oczywiście. Kiedy przyjeżdżacie?
+Can you fix my bike? >> [Of course]. How {did you break|you / break} it? = Oczywiście. Jak go zepsułeś?
+Can Ola come too? >> [Of course]. {Does she like|she / like} pizza? = Oczywiście. Lubi pizzę?
+
+## talk | Well | No cóż, no więc
+? Daje chwilę na myślenie i łagodzi odpowiedź. Stoi na początku, po nim przecinek.
+! Is he a good singer? >> [Well], he {is|be} loud.
+Do you like my hat? >> [Well], it {is|be} very big. = No cóż, jest bardzo duży.
+What do you do at weekends? >> [Well], I usually {sleep|sleep}. = No więc zwykle śpię.
+Where's Dad? >> [Well], he {is hiding|hide} in the garage. = No cóż, chowa się w garażu.
+Can you dance? >> [Well], I {will try|try}. = No cóż, spróbuję.
+How was the film? >> [Well], my dog {liked|like} it. = No cóż, mojemu psu się podobał.
+Is the soup good? >> [Well], it {isn't|not be} bad. = No cóż, nie jest zła.
+Do you speak French? >> [Well], I {don't speak|not speak} it well. = No cóż, nie mówię dobrze.
+Did you win? >> [Well], we {didn't lose|not lose}. = No cóż, nie przegraliśmy.
+Is he working? >> [Well], he {isn't sleeping|not sleep}. = No cóż, nie śpi.
+Will it be fun? >> [Well], it {won't be|not be} boring. = No cóż, nudno nie będzie.
+I need a new phone. >> [Well], what {is|be} wrong with this one? = No cóż, a co jest nie tak z tym?
+I'm bored. >> [Well], {do you want|you / want} to play cards? = No to może chcesz zagrać w karty?
+We missed the bus. >> [Well], when {does the next one come|the next one / come}? = No cóż, kiedy przyjeżdża następny?
+She's crying. >> [Well], what {did you say|you / say} to her? = No cóż, a co jej powiedziałeś?
+I can't find my keys. >> [Well], where {did you put|you / put} them? = No cóż, a gdzie je położyłeś?
+
+## talk | Me too | Ja też
+? Zgoda z twierdzeniem: Me too. Zgoda z przeczeniem: Me neither.
+! I love pancakes. >> [Me too]. I {eat|eat} them every day.
+I'm tired. >> [Me too]. I {need|need} a bed. = Ja też. Potrzebuję łóżka.
+I like rainy days. >> [Me too]. I {read|read} all day. = Ja też. Czytam cały dzień.
+I'm waiting for the doctor. >> [Me too]. I {am sitting|sit} next to you! = Ja też. Siedzę obok ciebie!
+I want ice cream. >> [Me too]. I {will pay|pay}. = Ja też. Ja zapłacę.
+I hate Mondays. >> [Me too]. Mondays {are|be} terrible. = Ja też. Poniedziałki są okropne.
+I don't like spiders. >> [Me neither]. I {don't touch|not touch} them. = Ja też nie. Nie dotykam ich.
+I'm not hungry. >> [Me neither]. I {am not eating|not eat} now. = Ja też nie. Teraz nie jem.
+I can't swim. >> [Me neither]. I {don't go|not go} in the water. = Ja też nie. Nie wchodzę do wody.
+I didn't sleep. >> [Me neither]. The dog {didn't stop|not stop} barking. = Ja też nie. Pies nie przestawał szczekać.
+I'm not going to the party. >> [Me neither]. It {won't be|not be} fun. = Ja też nie. Nie będzie fajnie.
+I love old films. >> [Me too]. What {do you watch|you / watch}? = Ja też. Co oglądasz?
+I'm learning English. >> [Me too]. {Are you having|you / have} lessons? = Ja też. Chodzisz na lekcje?
+I'm cold. >> [Me too]. {Is the window|the window / be} open? = Mnie też. Czy okno jest otwarte?
+I'm from Wrocław. >> [Me too]. Where {do you live|you / live}? = Ja też. Gdzie mieszkasz?
+I lost my ticket. >> [Me too]. What {will we do|we / do}? = Ja też. Co zrobimy?
+
+## build | I think | myślę, że
+? Zaczyna opinię. Przeczenie przenosimy na początek: I don't think it's true.
+! Is that a cat? >> [I think] it {is|be} a very small tiger.
+Where's Ola? >> [I think] she {is reading|read} in the garden. = Myślę, że czyta w ogrodzie.
+Is the shop open? >> [I think] it {closes|close} at six. = Myślę, że zamykają o szóstej.
+What about the weather? >> [I think] it {will rain|rain}. = Myślę, że będzie padać.
+Who is that man? >> [I think] he {works|work} here. = Myślę, że on tu pracuje.
+What's for dinner? >> [I think] Dad {is making|make} soup. = Myślę, że tata robi zupę.
+Is he right? >> [I don't think] he {is|be} right. = Nie sądzę, żeby miał rację.
+Do they know? >> [I don't think] they {know|know}. = Nie sądzę, żeby wiedzieli.
+Is she coming? >> [I don't think] she {is coming|come}. = Nie sądzę, żeby przyszła.
+Will we win? >> [I don't think] we {will win|win}. = Nie sądzę, żebyśmy wygrali.
+Does he like cats? >> [I don't think] he {likes|like} them. = Nie sądzę, żeby je lubił.
+My hair is green now. >> [Do you think] Mum {will like|like} it? = Myślisz, że mamie się spodoba?
+There's a light in the window. >> [Do you think] they {are sleeping|sleep}? = Myślisz, że śpią?
+He's very quiet. >> [Do you think] he {is|be} ill? = Myślisz, że jest chory?
+I sent her a letter. >> [Do you think] she {reads|read} letters? = Myślisz, że ona czyta listy?
+The bus isn't here. >> What [do you think] {happened|happen}? = Jak myślisz, co się stało?
+
+## build | First | najpierw
+? Ustawia kolejność: First…, then…, and then…
+! How do you make tea? >> [First] you {boil|boil} the water, and then you {forget|forget} about it.
+What do you do in the morning? >> [First] I {wash|wash} my face, and then I {eat|eat}. = Najpierw myję twarz, a potem jem.
+How do I get to the zoo? >> [First] you {go|go} left, and then you {cross|cross} the bridge. = Najpierw idziesz w lewo, a potem przechodzisz przez most.
+What's the plan? >> [First] we {will buy|buy} food, and then we {will cook|cook}. = Najpierw kupimy jedzenie, a potem ugotujemy.
+What are they doing? >> [First] they {are cleaning|clean}, and then they're going out. = Najpierw sprzątają, a potem wychodzą.
+What happened? >> [First] the cup {fell|fall}, and then the plate. = Najpierw spadł kubek, a potem talerz.
+Is breakfast ready? >> [First] I {eat|eat}. I {don't cook|not cook} hungry. = Najpierw jem. Nie gotuję głodny.
+Can I play now? >> No, you {don't play|not play} [first]. Do your homework! = Nie, najpierw się nie gra. Odrób lekcje!
+Did you go home? >> No, we {didn't go|not go} home [first]. We ate. = Nie, najpierw nie poszliśmy do domu. Zjedliśmy.
+Shall we paint now? >> No, we {won't paint|not paint} [first]. We'll wash the wall. = Nie, najpierw nie będziemy malować. Umyjemy ścianę.
+Is she singing now? >> No, she {isn't singing|not sing} [first]. Tom is. = Nie, ona nie śpiewa pierwsza. Tomek śpiewa.
+I need your help. >> What {do we do|we / do} [first]? = Co robimy najpierw?
+We have three jobs. >> Which one {will you do|you / do} [first]? = Którą zrobisz najpierw?
+We're in London! >> Where {are we going|we / go} [first]? = Dokąd najpierw idziemy?
+I ate two cakes. >> Which one {did you eat|you / eat} [first]? = Które zjadłeś najpierw?
+Let's make pizza. >> {Do I cut|I / cut} the cheese [first]? = Najpierw kroję ser?

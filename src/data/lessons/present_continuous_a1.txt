@@ -67,3 +67,65 @@ What {are you eating|you / eat} [today]? = Co dzisiaj jesz?
 [Look!] {Are they dancing|they / dance}? = Patrz! Czy oni tańczą?
 [Listen!] Who {is playing|play} the piano? = Posłuchaj! Kto gra na pianinie?
 [Look!] Where {is the cat going|the cat / go}? = Patrz! Dokąd idzie kot?
+
+## modal | can | móc
+? Can mówi, co możesz, a Present Continuous, co się teraz dzieje.
+! I [can't] talk. I {am eating|eat} a very hot pepper!
+You [can] watch TV while I {am cooking|cook}. = Możesz oglądać telewizję, kiedy gotuję.
+x You can to watch TV while I am cooking.
+We [can] go out because the sun {is shining|shine}. = Możemy wyjść, bo świeci słońce.
+She [can] help you because she {is waiting|wait} too. = Ona może ci pomóc, bo też czeka.
+x She cans help you because she is waiting too.
+They [can] play here while we {are talking|talk}. = Mogą się tu bawić, kiedy rozmawiamy.
+You [can] have my seat because I {am leaving|leave}. = Możesz zająć moje miejsce, bo wychodzę.
+I [can't] hear you because the dog {is barking|bark}. = Nie słyszę cię, bo pies szczeka.
+We [can't] use the bathroom because Dad {is painting|paint} it. = Nie możemy korzystać z łazienki, bo tata ją maluje.
+He [can't] come because he {is working|work}. = On nie może przyjść, bo pracuje.
+[Can] you wait? I {am looking|look} for my shoes. = Możesz zaczekać? Szukam butów.
+[Can] you see what he {is doing|do}? = Widzisz, co on robi?
+Who [can] tell me why she {is crying|cry}? = Kto mi powie, dlaczego ona płacze?
+You [can] play the drums while Grandma {is shopping|shop}. = Możesz grać na perkusji, kiedy babcia robi zakupy.
+
+## modal | must | musieć
+? Must mówi o obowiązku, a Present Continuous podaje powód albo sytuację.
+! You [must] be quiet. The lion {is sleeping|sleep}.
+We [must] go because the bus {is coming|come}. = Musimy iść, bo jedzie autobus.
+x We must to go because the bus is coming.
+You [must] help me because the boat {is moving|move}! = Musisz mi pomóc, bo łódka się rusza!
+I [must] close the window because it {is raining|rain}. = Muszę zamknąć okno, bo pada.
+She [must] stop because the light {is changing|change}. = Ona musi się zatrzymać, bo zmieniają się światła.
+x She musts stop because the light is changing.
+They [must] wait while the doctor {is talking|talk}. = Muszą czekać, kiedy lekarz rozmawia.
+You [mustn't] shout because the baby {is sleeping|sleep}. = Nie wolno ci krzyczeć, bo dziecko śpi.
+We [mustn't] talk while he {is driving|drive}. = Nie wolno nam rozmawiać, kiedy on prowadzi.
+You [mustn't] open the door while I {am changing|change}. = Nie wolno ci otwierać drzwi, kiedy się przebieram.
+He [mustn't] eat while he {is running|run}. = Nie wolno mu jeść, kiedy biega.
+You [mustn't] touch it while it {is cooking|cook}. = Nie wolno tego dotykać, kiedy się gotuje.
+x You don't must touch it while it is cooking.
+[Must] you sing while I {am reading|read}? = Musisz śpiewać, kiedy czytam?
+[Must] we stay here while they {are playing|play}? = Czy musimy tu zostać, kiedy oni grają?
+Why [must] I be quiet when you {are shouting|shout}? = Dlaczego muszę być cicho, kiedy ty krzyczysz?
+[Must] he drum while the baby {is resting|rest}? = Czy on musi bębnić, kiedy dziecko odpoczywa?
+What [must] I do while the soup {is boiling|boil}? = Co muszę robić, kiedy zupa się gotuje?
+
+## cons | have got | mieć
+? Have got nie ma formy z -ing. Obok może stać Present Continuous: I've got a map, I'm looking at it.
+! He <has got|have got> a snake, and it {is sleeping|sleep} in his hat.
+She <has got|have got> a cold and {is staying|stay} in bed. = Ona jest przeziębiona i leży w łóżku.
+x She is having got a cold and is staying in bed.
+We <have got|have got> a guest and {are making|make} tea. = Mamy gościa i robimy herbatę.
+I <have got|have got> a new game and {am playing|play} it now. = Mam nową grę i właśnie w nią gram.
+They <have got|have got> a big dog that {is eating|eat} my shoe. = Mają dużego psa, który je mój but.
+The man who {is dancing|dance} <has got|have got> a red beard. = Mężczyzna, który tańczy, ma rudą brodę.
+I <haven't got|not have got> an umbrella, and it {is raining|rain}. = Nie mam parasola, a pada.
+x I amn't having an umbrella, and it is raining.
+He <hasn't got|not have got> a coat, and it {is snowing|snow}. = On nie ma płaszcza, a pada śnieg.
+We <haven't got|not have got> a car, so we {are walking|walk}. = Nie mamy samochodu, więc idziemy pieszo.
+She <hasn't got|not have got> a chair, so she {is standing|stand}. = Ona nie ma krzesła, więc stoi.
+They <haven't got|not have got> a ball, so they {are kicking|kick} a can. = Nie mają piłki, więc kopią puszkę.
+<Have you got|you / have got> a pen? The teacher {is waiting|wait}. = Masz długopis? Nauczycielka czeka.
+x Are you having a pen? The teacher is waiting.
+<Has she got|she / have got> a ticket, or {is she waiting|she / wait} for one? = Czy ona ma bilet, czy na niego czeka?
+What <have you got|you / have got> in that box? It {is moving|move}! = Co masz w tym pudełku? Rusza się!
+<Has he got|he / have got> a problem? He {is looking|look} at us. = Czy on ma jakiś problem? Patrzy na nas.
+<Have they got|they / have got> a map? They {are going|go} the wrong way. = Czy oni mają mapę? Idą w złą stronę.

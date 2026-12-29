@@ -1,10 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { ADDONS, EXAMPLES, FITS, TENSES } from "../src/data/addons.js";
+import { ADDONS, EXAMPLES, FITS, FREE, TENSES } from "../src/data/addons.js";
+import { TOPICS } from "../src/data/topics.js";
 import { GRAMMAR_STRUCTURES } from "../src/data/grammar.js";
 import { parseReadings } from "../src/lib/content.js";
-import { blockTasks, buildLesson, checkTask, chunksOf, cleanWords, fromGenerator, isFilled, kindOf, makeTask, parseBank, parseSentence, plain, redraw, sectionState, stepTasks, tenseSentences, timeWords, transform, verbsLesson } from "../src/lib/lesson.js";
+import { addonWords, blockTasks, buildLesson, checkTask, chunksOf, cleanWords, fromGenerator, isFilled, kindOf, makeTask, parseBank, parseSentence, plain, redraw, sectionState, stepTasks, tenseSentences, timeWords, transform, verbsLesson } from "../src/lib/lesson.js";
 import { baseVerb, verbIndex, verbsFromReading } from "../src/lib/verbs.js";
 
 const file = p => readFileSync(new URL(p, import.meta.url), "utf8");
@@ -47,10 +48,33 @@ test("Past Simple ma wszystkie dodatki, a każdy z 8 czasów określenia czasu n
   }
 });
 
+test("każdy z 8 czasów ma modalne, if, stronę bierną i have got tam, gdzie język na to pozwala", () => {
+  const labels = (id, addon) => ["A1", "A2", "B1", "B2"].flatMap(l => addonWords(banks, id, l, addon).map(w => w.label));
+  for (const id of ["present_simple", "present_continuous", "past_simple", "past_continuous", "present_perfect", "past_perfect", "future_simple", "going_to"]) {
+    assert.ok(new Set(labels(id, "modal")).size >= 2, id);
+    const cons = labels(id, "cons");
+    assert.ok(cons.some(x => /made/.test(x)), `${id}: strona bierna`);
+    if (id !== "past_continuous") assert.ok(cons.includes("if"), `${id}: if`);
+    for (const a of FREE) for (const l of ["A1", "A2", "B1", "B2"]) assert.ok(addonWords(banks, id, l, a).length >= 2, `${id} ${l} ${a}`);
+  }
+  for (const id of ["present_simple", "present_continuous", "going_to"]) assert.ok(labels(id, "cons").includes("have got"), id);
+  assert.deepEqual(addonWords(banks, "passive", "A2", "cons"), []);
+  assert.deepEqual(addonWords(banks, "should", "A2", "modal"), []);
+});
+
+test("zwroty do rozmowy mają kwestię rozmówcy, a zadanie ją pokazuje", () => {
+  const talk = banks.filter(b => b.structure === "any").flatMap(b => b.words.filter(w => w.addon === "talk"));
+  const all = talk.flatMap(w => w.sentences);
+  assert.ok(talk.length >= 12 && all.filter(s => s.ctx).length / all.length > 0.9);
+  const s = all.find(x => x.ctx);
+  assert.equal(makeTask(s, "translate", { verbs }).ctx, s.ctx);
+  assert.ok(!s.text.includes(s.ctx));
+});
+
 test("każde słowo w banku ma zasadę, przykład i co najmniej 12 zdań", () => {
   for (const b of banks) {
     if (full.includes(b)) {
-      for (const a of ADDONS) assert.ok(b.words.filter(w => w.addon === a.id).length >= 3, `${b.level} ${a.id}`);
+      for (const a of ADDONS.filter(x => !["cons", "talk", "build"].includes(x.id))) assert.ok(b.words.filter(w => w.addon === a.id).length >= 3, `${b.level} ${a.id}`);
       assert.ok(b.tense.length >= 40, b.level);
     }
     for (const w of b.words) {
@@ -112,22 +136,25 @@ test("typowe błędy w zadaniach „popraw”", () => {
 
 // Biblia: każdy temat to pełna lista. Wyjątki wynikają z języka: never, rarely, hardly ever, just i already nie mają przeczeń, any i yet nie mają twierdzeń.
 const NO_NEG = ["adv-never", "adv-hardly-ever", "time-never", "time-rarely", "time-just", "time-already"], NO_POS = ["adv-any", "time-yet"];
+// Tymi zwrotami nie zaczyna się pytań
+const NO_QUE = ["talk-unfortunately", "talk-i-guess", "talk-to-be-honest", "talk-you-know", "build-the-thing-is", "build-if-you-ask-me", "build-another-thing-is", "build-in-short"];
 
 test("każdy temat ma pełną listę: twierdzenia, przeczenia, pytania, pułapki i tłumaczenia po 5", () => {
   for (const b of banks) {
+    const st = b.structure === "any" ? "present_simple" : b.structure;
     const words = Object.fromEntries(ADDONS.map(a => [a.id, b.words.filter(w => w.addon === a.id)]));
     for (const size of [15, 25]) {
-      const lesson = buildLesson({ structure: b.structure, level: b.level, size, tense: tenseSentences(banks, b.structure, b.level), words, reading: readings.find(x => x.structure === b.structure), verbs, banks });
+      const lesson = buildLesson({ structure: st, level: b.level, size, tense: tenseSentences(banks, st, b.level), words, reading: readings.find(x => x.structure === st), verbs, banks });
       const lists = lesson.steps.flatMap(s => s.blocks ?? []).filter(x => x.word || x.id === "tense");
       assert.equal(lists.length, b.words.length + 1);
       for (const x of lists) {
-        const want = ["pos", "neg", "que", "trap", "pl"].slice(0, size / 5).filter(k => !(k === "neg" && NO_NEG.includes(x.word)) && !(k === "pos" && NO_POS.includes(x.word)));
+        const want = ["pos", "neg", "que", "trap", "pl"].slice(0, size / 5).filter(k => !(k === "neg" && NO_NEG.includes(x.word)) && !(k === "pos" && NO_POS.includes(x.word)) && !(k === "que" && NO_QUE.includes(x.word)));
         assert.deepEqual(x.sections.map(s => s.id), want, `${b.level} ${x.id}`);
         for (const s of x.sections) {
           assert.equal(s.tasks.length, 5, `${b.level} ${x.id} ${s.id}: ${s.tasks.map(t => t.type)}`);
           assert.equal(new Set(s.tasks.map(t => t.sid)).size, 5, "zdanie powtarza się w dziale");
         }
-        const byId = new Map(allOf(b).map(s => [s.id, s]));
+        const byId = new Map([...tenseSentences(banks, st, b.level), ...allOf(b)].map(s => [s.id, s]));
         for (const k of ["pos", "neg", "que"]) for (const t of x.sections.find(s => s.id === k)?.tasks ?? []) assert.ok(t.type === k || kindOf(byId.get(t.sid)) === k, `${k}: ${t.answer}`);
       }
       const all = lesson.steps.flatMap(stepTasks);
@@ -210,6 +237,25 @@ test("zamiana i typowe błędy w pozostałych czasach", () => {
   assert.deepEqual(all("It {will rain|rain} [tomorrow].", "future_simple"), ["It won't rain tomorrow.", "Will it rain tomorrow?", "It will rains tomorrow."]);
   assert.deepEqual(all("We {are going to swim|swim}.", "going_to"), ["We aren't going to swim.", "Are we going to swim?", "We are going swim."]);
   assert.deepEqual(all("It's the best film I {have|have} [ever] {seen|see}.", "present_perfect").slice(0, 2), [null, null]);
+});
+
+test("modalne: przeczenia, pytania i typowe błędy", () => {
+  const s = (raw, st = "present_simple", word = "modal-x") => ({ parts: parseSentence(raw), text: plain(parseSentence(raw)), word, st, own: st, alts: [], pl: "x", id: "x" });
+  const all = x => ["neg", "que", "fix"].map(k => { const t = makeTask(x, k, { verbs }); return t && (t.wrong ?? t.answer); });
+  assert.deepEqual(all(s("She [can] ride a horse.")), ["She can't ride a horse.", "Can she ride a horse?", "She can to ride a horse."]);
+  assert.deepEqual(all(s("He [has to] get up at five.")), ["He doesn't have to get up at five.", "Does he have to get up at five?", "He have to get up at five."]);
+  assert.deepEqual(all(s("We [can] go out because the sun {is shining|shine}.", "present_continuous")).slice(0, 2), ["We can't go out.", "Can we go out?"]);
+  assert.deepEqual(all(s("She <has had to cancel|have to + cancel> the trip.", "present_perfect")), ["She hasn't had to cancel the trip.", "Has she had to cancel the trip?", "She has must cancel the trip."]);
+  assert.deepEqual(all(s("The shop <will be sold|sell (passive)>.", "future_simple", "cons-x")), ["The shop won't be sold.", "Will the shop be sold?", "The shop will be sell."]);
+  assert.deepEqual(all(s("She <has got|have got> green eyes.", "present_simple", "cons-have-got")), ["She hasn't got green eyes.", "Has she got green eyes?", "She have got green eyes."]);
+  assert.deepEqual(all(s("We {will stay|stay} at home [if] it {rains|rain}.", "future_simple", "cons-if")).slice(0, 2), ["We won't stay at home if it rains.", "Will we stay at home if it rains?"]);
+  assert.deepEqual(all(s("The dog {barks|bark} [and] {runs|run} in circles.", "present_simple", "conj-and")).slice(0, 2), [null, null]);
+});
+
+test("lekcja kończy się mówieniem", () => {
+  for (const t of TENSES) assert.ok(TOPICS[t.id].length >= 5, t.id);
+  const lesson = buildLesson({ structure: "going_to", level: "A1", tense: tenseSentences(banks, "going_to", "A1"), verbs });
+  assert.deepEqual(lesson.steps.slice(-2).map(x => x.id), ["speak", "summary"]);
 });
 
 test("czasowniki z czytanki to pełna lista", () => {

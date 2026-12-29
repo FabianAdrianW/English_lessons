@@ -63,3 +63,45 @@ I {won't make|not make} that mistake [in the future]. = W przyszłości nie pope
 {Will schools have|schools / have} teachers [in the future]? = Czy w przyszłości w szkołach będą nauczyciele?
 How {will we travel|we / travel} [in the future]? = Jak będziemy podróżować w przyszłości?
 Nobody will write letters, and we {won't need|not need} stamps [in the future]. = W przyszłości nikt nie będzie pisał listów i nie będziemy potrzebować znaczków.
+
+## modal | might | może, być może
+? Mniej pewne niż will. Dalej czasownik bez to: It might snow.
+! I [might] dye my hair green, but my boss {won't like|not like} it.
+We [might] move, but the kids {will stay|stay} at the same school. = Może się przeprowadzimy, ale dzieci zostaną w tej samej szkole.
+She [might] be late, so we {will start|start} without her. = Może się spóźnić, więc zaczniemy bez niej.
+x She might will be late, so we will start without her.
+They [might] cancel the flight. = Mogą odwołać lot.
+x They might to cancel the flight.
+You [might] change your mind one day. = Możesz kiedyś zmienić zdanie.
+The price [might] go up in spring. = Cena może wzrosnąć na wiosnę.
+He [might not] come, but he {will call|call}. = Może nie przyjdzie, ale zadzwoni.
+We [might not] have time, but we {will try|try}. = Możemy nie mieć czasu, ale spróbujemy.
+It [might not] work the first time. = Za pierwszym razem może się nie udać.
+You [might not] recognise the town. = Możesz nie poznać tego miasta.
+They [might not] let us in. = Mogą nas nie wpuścić.
+x They might don't let us in.
+Do you think prices [might] fall, or {will they rise|they / rise}? = Myślisz, że ceny mogą spaść, czy wzrosną?
+What [might] go wrong, and who {will fix|fix} it? = Co może pójść źle i kto to naprawi?
+Do you think she [might] say no? = Myślisz, że ona może odmówić?
+Who [might] know, and {will they tell|they / tell} us? = Kto może wiedzieć i czy nam powie?
+Do you think it [might] snow at Christmas? = Myślisz, że na święta może spaść śnieg?
+
+## cons | will be made | zostanie zrobiony (strona bierna)
+? Will be + III forma: co zostanie zrobione.
+! The winner <will be kissed|kiss (passive)> by a camel.
+The results <will be announced|announce (passive)> on Friday. = Wyniki zostaną ogłoszone w piątek.
+x The results will announce on Friday.
+Your order <will be delivered|deliver (passive)> tomorrow. = Twoje zamówienie zostanie dostarczone jutro.
+The old cinema <will be sold|sell (passive)>. = Stare kino zostanie sprzedane.
+x The old cinema will be sell.
+You <will be met|meet (passive)> at the airport. = Ktoś odbierze cię z lotniska.
+Two hundred trees <will be planted|plant (passive)>. = Zostanie posadzonych dwieście drzew.
+The meeting <won't be recorded|not record (passive)>. = Zebranie nie będzie nagrywane.
+You <won't be asked|not ask (passive)> about it. = Nikt cię o to nie zapyta.
+x You won't be ask about it.
+The road <won't be finished|not finish (passive)> this year. = Droga nie zostanie ukończona w tym roku.
+<Will lunch be included|lunch / include (passive)>? = Czy obiad będzie w cenie?
+When <will the letters be sent|the letters / send (passive)>? = Kiedy listy zostaną wysłane?
+x When will be sent the letters?
+<Will we be paid|we / pay (passive)> for this? = Czy nam za to zapłacą?
+The roads <will be cleared|clear (passive)> before six. = Drogi zostaną odśnieżone przed szóstą.

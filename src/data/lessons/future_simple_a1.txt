@@ -63,3 +63,61 @@ He {won't remember|not remember} this [later]. = Później nie będzie tego pami
 {Will you call|you / call} me [later]? = Zadzwonisz do mnie później?
 What {will we eat|we / eat} [later]? = Co zjemy później?
 Where {will they sleep|they / sleep} [later]? = Gdzie oni będą później spać?
+
+## modal | can | móc
+? Will mówi, co zrobisz, a can, co jest możliwe.
+! You [can] sit on my shoulders and you {will see|see} everything.
+You [can] sleep here because it {will be|be} late. = Możesz tu spać, bo będzie późno.
+x You can to sleep here because it will be late.
+We [can] take my car because Dad {will drive|drive}. = Możemy wziąć mój samochód, bo tata poprowadzi.
+She [can] sit with us because Tom {will be|be} late. = Może usiąść z nami, bo Tomek się spóźni.
+They [can] stay because we {will have|have} enough food. = Mogą zostać, bo będziemy mieć dość jedzenia.
+He [can] borrow my boots because he {will need|need} them. = Może pożyczyć moje buty, bo będą mu potrzebne.
+You [can't] wear that because you {will be|be} cold. = Nie możesz tego założyć, bo będzie ci zimno.
+We [can't] stop now because we {will miss|miss} the train. = Nie możemy teraz stanąć, bo ucieknie nam pociąg.
+x We don't can stop now because we will miss the train.
+I [can't] tell you because you {will laugh|laugh}. = Nie mogę ci powiedzieć, bo będziesz się śmiać.
+[Can] I use your phone? I {will be|be} quick. = Mogę skorzystać z twojego telefonu? Szybko skończę.
+[Can] we swim there, or {will it be|it / be} too cold? = Możemy tam pływać, czy będzie za zimno?
+Who [can] help? It {will take|take} five minutes. = Kto może pomóc? To zajmie pięć minut.
+You [can] stand on this chair. = Możesz stanąć na tym krześle.
+
+## modal | must | musieć
+? Must mówi, co trzeba, a will, co się stanie albo co obiecujemy.
+! You [must] run, or the goose {will catch|catch} you!
+We [must] hurry because the shop {will close|close} soon. = Musimy się pospieszyć, bo sklep niedługo się zamknie.
+You [must] eat something because it {will be|be} a long day. = Musisz coś zjeść, bo to będzie długi dzień.
+x You must to eat something because it will be a long day.
+She [must] take a hat because it {will be|be} hot. = Musi wziąć kapelusz, bo będzie gorąco.
+I [must] tell her because she {will find|find} out. = Muszę jej powiedzieć, bo się dowie.
+They [must] train hard because the match {will be|be} difficult. = Muszą dużo trenować, bo mecz będzie trudny.
+You [mustn't] open it because the bird {will escape|escape}. = Nie wolno ci tego otwierać, bo ptak ucieknie.
+We [mustn't] be late because they {won't wait|not wait}. = Nie wolno nam się spóźnić, bo nie zaczekają.
+You [mustn't] tell him because he {will cry|cry}. = Nie wolno ci mu mówić, bo się rozpłacze.
+He [mustn't] eat it because he {will feel|feel} sick. = Nie wolno mu tego jeść, bo zrobi mu się niedobrze.
+You [mustn't] pull that because the shelf {will fall|fall}. = Nie wolno ci za to ciągnąć, bo półka spadnie.
+x You don't must pull that because the shelf will fall.
+[Must] I come, or {will you go|you / go} alone? = Muszę iść, czy pójdziesz sam?
+[Must] we pay now, or {will they send|they / send} a bill? = Musimy zapłacić teraz, czy przyślą rachunek?
+[Must] you leave? It {will be|be} boring without you. = Musisz iść? Bez ciebie będzie nudno.
+What [must] I bring? I {will write|write} a list. = Co muszę zabrać? Zrobię listę.
+[Must] she wait? The doctor {will be|be} busy all day. = Czy ona musi czekać? Lekarz będzie zajęty cały dzień.
+
+## cons | will have | będę miał (przyszłość od have got)
+? Have got nie ma przyszłości. Mówimy will have.
+! In ten years I <will have|have> a house on wheels.
+You <will have|have> a sister soon. = Niedługo będziesz miał siostrę.
+x You will has a sister soon.
+We <will have|have> pizza for dinner. = Na kolację będziemy mieć pizzę.
+My cousin <will have|have> a room near the beach. = Mój kuzyn będzie miał pokój blisko plaży.
+They <will have|have> new uniforms next year. = W przyszłym roku będą mieć nowe stroje.
+The new school <will have|have> a big library. = Nowa szkoła będzie miała dużą bibliotekę.
+She <will have|have> long legs like her dad. = Będzie miała długie nogi jak jej tata.
+I <won't have|not have> time tomorrow. = Jutro nie będę mieć czasu.
+x I won't has time tomorrow.
+We <won't have|not have> any lessons on Monday. = W poniedziałek nie będziemy mieć lekcji.
+He <won't have|not have> a chance. = On nie będzie miał szans.
+<Will you have|you / have> a party? = Zrobisz imprezę?
+x Will you have got a party?
+<Will the hotel have|the hotel / have> a pool? = Czy hotel będzie miał basen?
+What <will we have|we / have> for lunch? = Co będziemy mieć na obiad?

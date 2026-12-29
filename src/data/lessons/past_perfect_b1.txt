@@ -79,3 +79,81 @@ You {had|have} [just] {gone|go} out when she called. = Dopiero co wyszedłeś, k
 {Had the plane|the plane / have} [just] {landed|land} when it happened? = Czy samolot dopiero co wylądował, kiedy to się stało?
 {Had she|she / have} [just] {arrived|arrive} when you left? = Czy ona dopiero co przyjechała, kiedy wyszedłeś?
 What {had he|he / have} [just] {heard|hear} when he went pale? = Co dopiero co usłyszał, kiedy zbladł?
+
+## modal | could | mógł, umiał
+? Past Perfect podaje przyczynę, która była wcześniej, a could lub couldn't skutek.
+! We [couldn't] pay because Dad {had left|leave} his wallet in the fridge.
+She [could] relax because she {had finished|finish} everything. = Mogła odpocząć, bo wszystko skończyła.
+x She could relaxed because she had finished everything.
+We [could] go in because he {had found|find} the key. = Mogliśmy wejść, bo znalazł klucz.
+They [could] understand us because they {had studied|study} Polish. = Rozumieli nas, bo uczyli się polskiego.
+He [could] buy the boat because he {had sold|sell} his flat. = Mógł kupić łódź, bo sprzedał mieszkanie.
+You [could] sleep because the noise {had stopped|stop}. = Mogłeś spać, bo hałas ustał.
+I [couldn't] open the file because I {had forgotten|forget} the password. = Nie mogłem otworzyć pliku, bo zapomniałem hasła.
+We [couldn't] get home because the last train {had gone|go}. = Nie mogliśmy wrócić do domu, bo odjechał ostatni pociąg.
+x We didn't could get home because the last train had gone.
+She [couldn't] play because she {had broken|break} her wrist. = Nie mogła grać, bo złamała nadgarstek.
+[Could] you see anything after the lights {had gone|go} out? = Widziałeś cokolwiek, gdy zgasły światła?
+How [could] he know if nobody {had told|tell} him? = Skąd mógł wiedzieć, skoro nikt mu nie powiedział?
+x How he could know if nobody had told him?
+[Could] they leave before they {had paid|pay}? = Czy mogli wyjść, zanim zapłacili?
+I [could] pay because I {had found|find} some coins. = Mogłem zapłacić, bo znalazłem trochę monet.
+
+## modal | had to | musiał
+? Najpierw coś się wydarzyło (Past Perfect), dlatego potem trzeba było działać (had to).
+! I [had to] go back because I {had left|leave} the baby's toy on the bus.
+We [had to] walk because we {had missed|miss} the bus. = Musieliśmy iść pieszo, bo uciekł nam autobus.
+x We must walk because we had missed the bus.
+She [had to] borrow a dress because she {had lost|lose} her suitcase. = Musiała pożyczyć sukienkę, bo zgubiła walizkę.
+He [had to] apologise because he {had shouted|shout} at her. = Musiał przeprosić, bo na nią nakrzyczał.
+They [had to] start again because the computer {had crashed|crash}. = Musieli zacząć od nowa, bo komputer się zawiesił.
+You [had to] pay because you {had broken|break} it. = Musiałeś zapłacić, bo to zepsułeś.
+I [didn't have to] cook because my wife {had ordered|order} sushi. = Nie musiałem gotować, bo żona zamówiła sushi.
+We [didn't have to] wait because he {had booked|book} a table. = Nie musieliśmy czekać, bo zarezerwował stolik.
+x We hadn't to wait because he had booked a table.
+She [didn't have to] study because she {had passed|pass} the exam. = Nie musiała się uczyć, bo zdała egzamin.
+[Did you have to] pay after they {had cancelled|cancel} the flight? = Musiałeś zapłacić, gdy odwołali lot?
+Why [did he have to] leave after he {had just arrived|just / arrive}? = Dlaczego musiał wyjść, skoro dopiero przyjechał?
+x Why he had to leave after he had just arrived?
+[Did they have to] move after they {had sold|sell} the farm? = Czy musieli się przeprowadzić, gdy sprzedali gospodarstwo?
+They [had to] walk home because somebody {had stolen|steal} their bikes. = Musieli wracać pieszo, bo ktoś ukradł im rowery.
+
+## cons | if | gdyby (w przeszłości)
+? Już za późno na zmianę: If + Past Perfect, a w drugiej części would have + III forma.
+! I would have baked a cake [if] you {had told|tell} me about the party.
+We would have won [if] he {had scored|score}. = Wygralibyśmy, gdyby strzelił.
+x We would have won if he would have scored.
+She would have passed [if] she {had studied|study}. = Zdałaby, gdyby się uczyła.
+I would have called [if] I {had known|know}. = Zadzwoniłbym, gdybym wiedział.
+x I would have called if I would have known.
+They would have come [if] we {had invited|invite} them. = Przyszliby, gdybyśmy ich zaprosili.
+He would have survived [if] they {had found|find} him earlier. = Przeżyłby, gdyby znaleziono go wcześniej.
+We would have been late [if] you {hadn't driven|not drive} so fast. = Spóźnilibyśmy się, gdybyś nie jechał tak szybko.
+I would have slept [if] they {hadn't argued|not argue} all night. = Spałbym, gdyby nie kłócili się całą noc.
+x I would have slept if they didn't argued all night.
+She would have stayed [if] he {hadn't lied|not lie}. = Zostałaby, gdyby nie skłamał.
+The cake would have been perfect [if] I {hadn't forgotten|not forget} the sugar. = Ciasto byłoby idealne, gdybym nie zapomniał o cukrze.
+Nobody would have noticed [if] you {hadn't laughed|not laugh}. = Nikt by nie zauważył, gdybyś się nie zaśmiał.
+What would you have done [if] the plane {had left|leave}? = Co byś zrobił, gdyby samolot odleciał?
+Would you have helped [if] I {had asked|ask}? = Pomógłbyś, gdybym poprosił?
+Where would they have slept [if] the hotel {had been|be} full? = Gdzie by spali, gdyby hotel był pełny?
+Would she have come [if] you {had paid|pay} for her ticket? = Czy przyjechałaby, gdybyś zapłacił za jej bilet?
+Who would have known [if] he {had kept|keep} quiet? = Kto by wiedział, gdyby siedział cicho?
+
+## cons | had been made | został (wcześniej) zrobiony (strona bierna)
+? Had been + III forma: coś zrobiono wcześniej niż inne zdarzenie w przeszłości.
+! When I opened the box, the cookies <had been eaten|eat (passive)>.
+The car <had been sold|sell (passive)> before we called. = Samochód sprzedano, zanim zadzwoniliśmy.
+x The car had sold before we called.
+The door <had been left|leave (passive)> open. = Drzwi zostawiono otwarte.
+They <had been warned|warn (passive)> about the storm. = Ostrzeżono ich przed burzą.
+The money <had been hidden|hide (passive)> under the floor. = Pieniądze ukryto pod podłogą.
+x The money had been hid under the floor.
+The village <had been destroyed|destroy (passive)> before help arrived. = Wioska została zniszczona, zanim nadeszła pomoc.
+We <hadn't been told|not tell (passive)> about the change. = Nie powiedziano nam o zmianie.
+The house <hadn't been cleaned|not clean (passive)> for years. = Domu nie sprzątano od lat.
+He <hadn't been paid|not pay (passive)>, so he left. = Nie zapłacono mu, więc odszedł.
+<Had the alarm been turned|the alarm / turn (passive)> off? = Czy alarm został wcześniej wyłączony?
+Why <hadn't she been invited|she / not invite (passive)>? = Dlaczego jej nie zaproszono?
+<Had they been introduced|they / introduce (passive)> before? = Czy przedstawiono ich sobie wcześniej?
+Where <had the key been kept|the key / keep (passive)>? = Gdzie trzymano klucz?

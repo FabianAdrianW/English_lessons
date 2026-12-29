@@ -129,3 +129,83 @@ I {don't like|not like} milk [in the morning]. = Rano nie lubię mleka.
 The bus {doesn't run|not run} [at night]. = Autobus nie jeździ w nocy.
 {Do you have|you / have} lessons [on Saturdays]? = Masz lekcje w soboty?
 What {does he do|he / do} [in the evening]? = Co on robi wieczorem?
+
+## modal | can | umieć, móc
+? Can jest takie samo dla każdej osoby. Dalej czasownik bez to i bez -s.
+! My parrot [can] say three words.
+She [can] ride a horse. = Ona umie jeździć konno.
+x She can rides a horse.
+My brother [can] cook pasta. = Mój brat umie gotować makaron.
+You [can] sit here. = Możesz tu usiąść.
+x You can to sit here.
+Penguins [can] swim very fast. = Pingwiny umieją bardzo szybko pływać.
+We [can] play in the garden after lunch. = Po obiedzie możemy bawić się w ogrodzie.
+Grandpa [can] fix old clocks. = Dziadek umie naprawiać stare zegary.
+I [can't] find my glasses. = Nie mogę znaleźć okularów.
+Snakes [can't] hear music. = Węże nie słyszą muzyki.
+He [can't] swim, so he {stays|stay} on the beach. = On nie umie pływać, więc zostaje na plaży.
+[Can] you open this jar? = Możesz otworzyć ten słoik?
+[Can] your dog open doors? = Czy twój pies umie otwierać drzwi?
+Where [can] I buy a ticket? = Gdzie mogę kupić bilet?
+x Where I can buy a ticket?
+
+## modal | must | musieć
+? Must to silny obowiązek. Mustn't znaczy „nie wolno”, a nie „nie musisz”.
+! You [must] be quiet in the library.
+I [must] feed the fish. = Muszę nakarmić rybki.
+x I must to feed the fish.
+You [must] see this film! = Musisz zobaczyć ten film!
+We [must] hurry because the shop {closes|close} at five. = Musimy się pospieszyć, bo sklep zamyka się o piątej.
+She [must] wear a helmet at work. = Ona musi nosić w pracy kask.
+x She musts wear a helmet at work.
+The players [must] listen to the coach. = Zawodnicy muszą słuchać trenera.
+You [mustn't] touch the oven. = Nie wolno ci dotykać piekarnika.
+We [mustn't] feed the monkeys. = Nie wolno nam karmić małp.
+Children [mustn't] play with matches. = Dzieciom nie wolno bawić się zapałkami.
+You [mustn't] run in the corridor. = Nie wolno biegać po korytarzu.
+He [mustn't] eat nuts. = Jemu nie wolno jeść orzechów.
+x He doesn't must eat nuts.
+[Must] you sing so loudly? = Musisz tak głośno śpiewać?
+[Must] we wait here? = Czy musimy tu czekać?
+Why [must] I go to bed now? = Dlaczego muszę teraz iść spać?
+[Must] she wear a uniform? = Czy ona musi nosić mundurek?
+What [must] I bring? = Co muszę przynieść?
+
+## modal | would like | chciałbym
+? Uprzejme „chcę”. Skrót: I'd like. Przed czasownikiem dodajemy to.
+! I [would like] to be a pilot.
+My sister [would like] to have a snake. = Moja siostra chciałaby mieć węża.
+x My sister would like have a snake.
+We [would like] two hot chocolates, please. = Poprosimy dwie gorące czekolady.
+He [would like] to learn magic. = On chciałby nauczyć się magii.
+They [would like] to live by the sea. = Oni chcieliby mieszkać nad morzem.
+My parents [would like] a bigger kitchen. = Moi rodzice chcieliby większą kuchnię.
+She [would like] to meet your cat. = Ona chciałaby poznać twojego kota.
+I [wouldn't like] to be a dentist. = Nie chciałbym być dentystą.
+We [wouldn't like] to live in a castle. = Nie chcielibyśmy mieszkać w zamku.
+Tom [wouldn't like] to have five brothers. = Tomek nie chciałby mieć pięciu braci.
+x Tom doesn't would like to have five brothers.
+[Would you like] some soup? = Masz ochotę na zupę?
+x Do you would like some soup?
+What [would you like] to drink? = Czego chciałbyś się napić?
+[Would your mum like] to see it? = Czy twoja mama chciałaby to zobaczyć?
+
+## cons | have got | mieć
+? Have got znaczy to samo co have. Pytanie bez do: Have you got…?
+! My uncle <has got|have got> eleven cats.
+She <has got|have got> green eyes. = Ona ma zielone oczy.
+We <have got|have got> a hole in the roof. = Mamy dziurę w dachu.
+x We has got a hole in the roof.
+My teacher <has got|have got> a funny hat. = Moja nauczycielka ma śmieszny kapelusz.
+They <have got|have got> a farm near Opole. = Oni mają gospodarstwo pod Opolem.
+Spiders <have got|have got> eight legs. = Pająki mają osiem nóg.
+Our school <has got|have got> a swimming pool. = Nasza szkoła ma basen.
+I <haven't got|not have got> a pen. = Nie mam długopisu.
+x I don't have got a pen.
+He <hasn't got|not have got> any sisters. = On nie ma sióstr.
+x He haven't got any sisters.
+We <haven't got|not have got> time today. = Nie mamy dziś czasu.
+<Have you got|you / have got> a map? = Masz mapę?
+x Do you have got a map?
+<Has your phone got|your phone / have got> a torch? = Czy twój telefon ma latarkę?
+How many cousins <have you got|you / have got>? = Ilu masz kuzynów?

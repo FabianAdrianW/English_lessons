@@ -1,0 +1,255 @@
+@ any | B1
+
+## conj | although | chociaż
+? Łączy dwa sprzeczne fakty. Nie dodajemy już but.
+! [Although] he {is|be} a chef, he {eats|eat} only toast.
+[Although] it {is|be} cold, they {are swimming|swim}. = Chociaż jest zimno, oni pływają.
+x Although it is cold, but they are swimming.
+She {works|work} every day [although] she {is|be} rich. = Pracuje codziennie, chociaż jest bogata.
+We {enjoyed|enjoy} the trip [although] it {rained|rain}. = Podobał nam się wyjazd, chociaż padało.
+I {will come|come} [although] I {am|be} tired. = Przyjdę, chociaż jestem zmęczony.
+[Although] he {has lived|live} here for years, he {gets|get} lost. = Chociaż mieszka tu od lat, gubi się.
+He {doesn't wear|not wear} a coat [although] it {is snowing|snow}. = Nie nosi płaszcza, chociaż pada śnieg.
+[Although] we {left|leave} early, we {didn't arrive|not arrive} on time. = Chociaż wyjechaliśmy wcześnie, nie dotarliśmy na czas.
+x Although we left early, but we didn't arrive on time.
+She {hasn't called|not call} [although] she {promised|promise}. = Nie zadzwoniła, chociaż obiecała.
+I {am not|not be} angry [although] you {broke|break} my phone. = Nie jestem zły, chociaż zepsułeś mi telefon.
+They {won't sell|not sell} the house [although] they {need|need} money. = Nie sprzedadzą domu, chociaż potrzebują pieniędzy.
+{Do you go|you / go} there [although] it {is|be} dangerous? = Chodzisz tam, chociaż to niebezpieczne?
+{Did you buy|you / buy} it [although] it {was|be} broken? = Kupiłeś to, chociaż było zepsute?
+{Is he working|he / work} [although] he {has|have} a fever? = Czy on pracuje, chociaż ma gorączkę?
+Why {does she stay|she / stay} [although] she {hates|hate} it? = Dlaczego zostaje, chociaż tego nie znosi?
+{Will you go|you / go} [although] they {didn't invite|not invite} you? = Pójdziesz, chociaż cię nie zaprosili?
+
+## conj | however | jednak
+? Bardziej oficjalne niż but. Zaczyna nowe zdanie, a po nim stawiamy przecinek.
+! The hotel {has|have} five stars. [However], it {doesn't have|not have} a roof.
+The plan {looks|look} good. [However], it {costs|cost} too much. = Plan wygląda dobrze. Jednak kosztuje za dużo.
+He {is|be} very young. [However], he {has written|write} two books. = Jest bardzo młody. Napisał jednak dwie książki.
+We {wanted|want} to stay. [However], the owner {came|come} back. = Chcieliśmy zostać. Jednak wrócił właściciel.
+It {is getting|get} late. [However], we {will finish|finish} this. = Robi się późno. Skończymy to jednak.
+The flat {is|be} small. [However], the view {is|be} fantastic. = Mieszkanie jest małe. Widok jest jednak fantastyczny.
+I like the idea. [However], I {don't have|not have} time. = Pomysł mi się podoba. Nie mam jednak czasu.
+She applied for the job. [However], she {didn't get|not get} it. = Złożyła podanie o pracę. Jednak jej nie dostała.
+The car is new. [However], it {isn't running|not run} well. = Samochód jest nowy. Jednak nie działa dobrze.
+They promised to pay. [However], they {haven't sent|not send} the money. = Obiecali zapłacić. Nie przysłali jednak pieniędzy.
+The storm is over. [However], the ferry {won't leave|not leave} today. = Burza minęła. Prom jednak dziś nie wypłynie.
+Your offer is good. [However], {does it include|it / include} food? = Oferta jest dobra. Czy obejmuje jednak wyżywienie?
+He says he's sorry. [However], {is he telling|he / tell} the truth? = Mówi, że mu przykro. Czy jednak mówi prawdę?
+We have enough money. [However], {do we need|we / need} this? = Mamy dość pieniędzy. Czy jednak tego potrzebujemy?
+The results are great. [However], who {checked|check} them? = Wyniki są świetne. Kto je jednak sprawdził?
+It's a nice house. [However], how {will we get|we / get} to work? = To ładny dom. Jak jednak będziemy dojeżdżać do pracy?
+
+## conj | unless | chyba że, jeśli nie
+? Znaczy „if not”. Po unless nie dajemy już przeczenia ani will.
+! The dog {bites|bite} [unless] you {give|give} it cheese.
+We {will miss|miss} the train [unless] we {run|run}. = Spóźnimy się na pociąg, jeśli nie pobiegniemy.
+x We will miss the train unless we don't run.
+I {eat|eat} at home [unless] a friend {invites|invite} me. = Jem w domu, chyba że zaprosi mnie znajomy.
+She {is going to leave|leave} [unless] you {apologise|apologise}. = Ona odejdzie, jeśli nie przeprosisz.
+x She is going to leave unless you will apologise.
+They {will cancel|cancel} the match [unless] the rain {stops|stop}. = Odwołają mecz, jeśli nie przestanie padać.
+He {gets|get} up late [unless] he {has|have} a lesson. = Wstaje późno, chyba że ma lekcję.
+I {won't go|not go} [unless] you {come|come} with me. = Nie pójdę, chyba że pójdziesz ze mną.
+The machine {doesn't start|not start} [unless] you {close|close} the door. = Maszyna nie ruszy, jeśli nie zamkniesz drzwi.
+You {won't learn|not learn} it [unless] you {practise|practise}. = Nie nauczysz się tego, jeśli nie będziesz ćwiczyć.
+He {doesn't talk|not talk} [unless] somebody {asks|ask} him. = On się nie odzywa, chyba że ktoś go zapyta.
+We {aren't going to pay|not pay} [unless] they {fix|fix} it. = Nie zapłacimy, chyba że to naprawią.
+How {will he know|he / know} [unless] you {tell|tell} him? = Skąd będzie wiedział, jeśli mu nie powiesz?
+{Will they come|they / come} [unless] we {pay|pay} them? = Czy przyjdą, jeśli im nie zapłacimy?
+How {will we get|we / get} there [unless] somebody {drives|drive}? = Jak tam dotrzemy, jeśli nikt nie poprowadzi?
+Why {are you|you / be} here [unless] you {want|want} something? = Po co tu jesteś, jeśli czegoś nie chcesz?
+Who {will believe|believe} you [unless] you {have|have} proof? = Kto ci uwierzy, jeśli nie masz dowodu?
+
+## conj | otherwise | w przeciwnym razie, bo inaczej
+? Ostrzega, co się stanie, jeśli czegoś nie zrobimy.
+! Hide the cake. [Otherwise], Grandpa {will find|find} it.
+Write it down. [Otherwise], you {will forget|forget}. = Zapisz to. Inaczej zapomnisz.
+Take a coat. [Otherwise], you {will be|be} cold. = Weź płaszcz. Inaczej będzie ci zimno.
+I set two alarms. [Otherwise], I {sleep|sleep} until ten. = Nastawiam dwa budziki. Inaczej śpię do dziesiątej.
+Close the gate. [Otherwise], the sheep {run|run} away. = Zamknij bramę. Inaczej owce uciekają.
+We must leave now. [Otherwise], we {are going to be|be} late. = Musimy teraz wyjść. Inaczej się spóźnimy.
+Speak up. [Otherwise], he {won't hear|not hear} you. = Mów głośniej. Inaczej cię nie usłyszy.
+Pay today. [Otherwise], they {won't send|not send} it. = Zapłać dzisiaj. Inaczej tego nie wyślą.
+Bring your card. [Otherwise], they {don't let|not let} you in. = Weź kartę. Inaczej cię nie wpuszczą.
+Turn it off first. [Otherwise], it {isn't|not be} safe. = Najpierw to wyłącz. Inaczej nie jest bezpiecznie.
+Read the rules. [Otherwise], the game {doesn't make|not make} sense. = Przeczytaj zasady. Inaczej gra nie ma sensu.
+You need a map. [Otherwise], how {will you find|you / find} us? = Potrzebujesz mapy. Inaczej jak nas znajdziesz?
+She must know him. [Otherwise], why {is she smiling|she / smile}? = Musi go znać. Inaczej dlaczego się uśmiecha?
+They must be rich. [Otherwise], how {did they buy|they / buy} that boat? = Muszą być bogaci. Inaczej jak kupili tę łódź?
+He must be ill. [Otherwise], where {is he|he / be}? = Musi być chory. Inaczej gdzie jest?
+You must like it. [Otherwise], why {do you come|you / come} here? = Musi ci się tu podobać. Inaczej po co tu przychodzisz?
+We need a plan. [Otherwise], what {do we tell|we / tell} them? = Potrzebujemy planu. Inaczej co im powiemy?
+
+## conj | in case | na wypadek gdyby
+? Robimy coś wcześniej, żeby się zabezpieczyć. Po in case nie ma will.
+! I always {carry|carry} a spoon [in case] somebody {has|have} ice cream.
+Take some water [in case] you {get|get} thirsty. = Weź wodę na wypadek, gdyby chciało ci się pić.
+x Take some water in case you will get thirsty.
+She {keeps|keep} a torch by the bed [in case] the lights {go|go} out. = Trzyma latarkę przy łóżku na wypadek, gdyby zgasło światło.
+We {are leaving|leave} early [in case] there {is|be} traffic. = Wyjeżdżamy wcześnie na wypadek korków.
+I {will write|write} the number down [in case] I {lose|lose} my phone. = Zapiszę numer na wypadek, gdybym zgubił telefon.
+He {bought|buy} two tickets [in case] she {wanted|want} to come. = Kupił dwa bilety na wypadek, gdyby chciała iść.
+I {won't lock|not lock} the door [in case] you {come|come} back. = Nie zamknę drzwi na wypadek, gdybyś wrócił.
+We {didn't wait|not wait} outside [in case] it {rained|rain}. = Nie czekaliśmy na dworze na wypadek, gdyby padało.
+He {doesn't swim|not swim} alone [in case] he {gets|get} tired. = Nie pływa sam na wypadek, gdyby się zmęczył.
+They {aren't telling|not tell} her [in case] she {gets|get} upset. = Nie mówią jej na wypadek, gdyby miała się zdenerwować.
+I {haven't sold|not sell} it [in case] we {need|need} it again. = Nie sprzedałem tego na wypadek, gdybyśmy znów tego potrzebowali.
+{Do you have|you / have} a plan [in case] something {goes|go} wrong? = Masz plan na wypadek, gdyby coś poszło źle?
+{Did you make|you / make} a copy [in case] they {lose|lose} it? = Zrobiłeś kopię na wypadek, gdyby to zgubili?
+{Are you staying|you / stay} at home [in case] he {calls|call}? = Zostajesz w domu na wypadek, gdyby zadzwonił?
+{Will you leave|you / leave} a key [in case] we {arrive|arrive} late? = Zostawisz klucz na wypadek, gdybyśmy przyjechali późno?
+{Have you packed|you / pack} a jumper [in case] it {gets|get} cold? = Spakowałeś sweter na wypadek, gdyby zrobiło się zimno?
+
+## talk | I mean | to znaczy, chodzi mi o to
+? Poprawiasz się albo wyjaśniasz, o co ci chodziło.
+! He's a bit difficult. >> [I mean], he {bites|bite}.
+Is she nice? >> Yes. [I mean], she {helps|help} everybody. = Tak. To znaczy, pomaga wszystkim.
+Was it a good concert? >> It was loud. [I mean], my ears {are ringing|ring}. = Było głośno. To znaczy, dzwoni mi w uszach.
+Is he rich? >> Very. [I mean], he {has bought|buy} an island. = Bardzo. To znaczy, kupił wyspę.
+Will you help? >> Maybe. [I mean], I {will try|try}. = Może. To znaczy, spróbuję.
+How was the exam? >> Strange. [I mean], the first question {was|be} about bananas. = Dziwny. To znaczy, pierwsze pytanie było o banany.
+Is the job hard? >> No. [I mean], I {don't do|not do} much. = Nie. To znaczy, nie robię zbyt wiele.
+Do you like him? >> He's OK. [I mean], he {isn't|not be} my best friend. = Jest w porządku. To znaczy, nie jest moim najlepszym przyjacielem.
+Is it far? >> A bit. [I mean], we {won't walk|not walk} there. = Trochę. To znaczy, nie pójdziemy tam pieszo.
+Have they finished? >> No. [I mean], they {haven't started|not start}. = Nie. To znaczy, nie zaczęli.
+Did you enjoy it? >> Not really. [I mean], I {didn't understand|not understand} it. = Niezbyt. To znaczy, nie zrozumiałem tego.
+I don't trust him. >> Why? [I mean], what {did he do|he / do}? = Dlaczego? To znaczy, co zrobił?
+I'm getting married. >> Wow! [I mean], who {is|be} she? = O rany! To znaczy, kim ona jest?
+I live on a boat. >> How? [I mean], where {do you wash|you / wash}? = Jak to? To znaczy, gdzie się myjesz?
+We're moving. >> Already? [I mean], {have you found|you / find} a flat? = Już? To znaczy, znaleźliście mieszkanie?
+I quit my job. >> Really? [I mean], what {will you do|you / do} now? = Naprawdę? To znaczy, co teraz zrobisz?
+
+## talk | Anyway | w każdym razie, tak czy inaczej
+? Wraca do głównego tematu albo kończy rozmowę.
+! And then the goat sat down. [Anyway], that {is|be} why I {am|be} late.
+Sorry about the noise. [Anyway], where {were we|we / be}? = Przepraszam za hałas. W każdym razie, na czym skończyliśmy?
+It's a long story. [Anyway], we {got|get} home at five. = To długa historia. W każdym razie dotarliśmy do domu o piątej.
+The food was awful. [Anyway], the music {was|be} good. = Jedzenie było okropne. Tak czy inaczej muzyka była dobra.
+He never says thanks. [Anyway], I {will help|help} him. = Nigdy nie dziękuje. Tak czy inaczej mu pomogę.
+I could talk for hours. [Anyway], my bus {is coming|come}. = Mógłbym mówić godzinami. W każdym razie jedzie mój autobus.
+That's what she told me. [Anyway], I {have|have} to go. = Tak mi powiedziała. W każdym razie muszę lecieć.
+He shouted a lot. [Anyway], I {didn't listen|not listen}. = Dużo krzyczał. W każdym razie nie słuchałem.
+The car is expensive. [Anyway], we {don't need|not need} it. = Samochód jest drogi. Tak czy inaczej go nie potrzebujemy.
+They blamed me. [Anyway], it {wasn't|not be} my fault. = Obwinili mnie. Tak czy inaczej to nie była moja wina.
+She may be angry. [Anyway], I {won't apologise|not apologise}. = Może jest zła. Tak czy inaczej nie przeproszę.
+It was a nice idea. [Anyway], it {hasn't worked|not work}. = To był miły pomysł. W każdym razie się nie udał.
+Enough about me. [Anyway], how {are you|you / be}? = Dość o mnie. W każdym razie, co u ciebie?
+I hate this weather. [Anyway], what {are you doing|you / do} tonight? = Nie znoszę tej pogody. W każdym razie, co robisz wieczorem?
+That was years ago. [Anyway], {do you want|you / want} some coffee? = To było lata temu. Tak czy inaczej, chcesz kawy?
+He's fine now. [Anyway], {have you heard|you / hear} about Ola? = Już mu lepiej. W każdym razie, słyszałeś o Oli?
+
+## talk | To be honest | szczerze mówiąc
+? Zapowiada szczerą, czasem niemiłą opinię.
+! What did you think of my poem? >> [To be honest], I {fell|fall} asleep.
+Do you like her new boyfriend? >> [To be honest], he {scares|scare} me. = Szczerze mówiąc, przeraża mnie.
+How's the new job? >> [To be honest], it {is getting|get} boring. = Szczerze mówiąc, robi się nudna.
+Shall we go out? >> [To be honest], I {prefer|prefer} the sofa. = Szczerze mówiąc, wolę kanapę.
+How was the restaurant? >> [To be honest], we {left|leave} after the soup. = Szczerze mówiąc, wyszliśmy po zupie.
+Are you ready? >> [To be honest], I {have forgotten|forget} everything. = Szczerze mówiąc, wszystko zapomniałem.
+Is it a good school? >> [To be honest], I {don't know|not know}. = Szczerze mówiąc, nie wiem.
+Did you read my email? >> [To be honest], I {didn't open|not open} it. = Szczerze mówiąc, nie otworzyłem go.
+Do you like my haircut? >> [To be honest], it {doesn't suit|not suit} you. = Szczerze mówiąc, nie pasuje ci.
+Have you started? >> [To be honest], I {haven't had|not have} time. = Szczerze mówiąc, nie miałem czasu.
+Will he pass? >> [To be honest], he {won't pass|not pass}. = Szczerze mówiąc, nie zda.
+Why did you come? >> [To be honest], I {came|come} for the food. = Szczerze mówiąc, przyszedłem dla jedzenia.
+Do you miss your old flat? >> [To be honest], I {don't miss|not miss} it. = Szczerze mówiąc, nie tęsknię za nim.
+
+## talk | You know | no wiesz
+? Pokazuje, że rozmówca wie, o czym mówisz. Naturalne w rozmowie, ale nie w wypracowaniu.
+! Who was there? >> [You know], the man who {talks|talk} to his car.
+Why are you sad? >> [You know], it {is|be} Sunday evening. = No wiesz, jest niedzielny wieczór.
+What's he like? >> [You know], he {laughs|laugh} at his own jokes. = No wiesz, śmieje się z własnych żartów.
+Why did you stay? >> [You know], I {wanted|want} to see the end. = No wiesz, chciałem zobaczyć koniec.
+How are the kids? >> [You know], they {are growing|grow} so fast. = No wiesz, tak szybko rosną.
+Why are you shouting? >> [You know], I {have told|tell} you twice. = No wiesz, mówiłem ci już dwa razy.
+Why don't you ask him? >> [You know], he {doesn't like|not like} questions. = No wiesz, on nie lubi pytań.
+Why did you say no? >> [You know], I {didn't feel|not feel} ready. = No wiesz, nie czułem się gotowy.
+Are you OK? >> [You know], I {haven't slept|not sleep} much. = No wiesz, mało spałem.
+Is it expensive? >> [You know], it {isn't|not be} for people like us. = No wiesz, to nie jest dla takich jak my.
+Will they change it? >> [You know], they {won't listen|not listen}. = No wiesz, nie posłuchają.
+Why do you like her? >> [You know], she {listens|listen}. = No wiesz, ona słucha.
+Why did they leave? >> [You know], they {weren't|not be} happy here. = No wiesz, nie byli tu szczęśliwi.
+
+## talk | It depends | to zależy
+? Gdy nie ma jednej odpowiedzi. Dalej: It depends on the weather. Mówimy „depends on”, nie „depends from”.
+! Do you like children? >> [It depends]. {Are they|they / be} asleep?
+Is the bus fast? >> [It depends]. In the morning it {takes|take} an hour. = To zależy. Rano zajmuje to godzinę.
+Do you sleep well? >> [It depends]. I {wake|wake} up when it {is|be} hot. = To zależy. Budzę się, kiedy jest gorąco.
+Will you come? >> [It depends]. I {will ask|ask} my boss. = To zależy. Zapytam szefa.
+Is he always so rude? >> [It depends]. Today he {is having|have} a bad day. = To zależy. Dziś ma zły dzień.
+Was school fun? >> [It depends]. I {loved|love} the breaks. = To zależy. Uwielbiałem przerwy.
+Do you eat meat? >> [It depends]. I {don't eat|not eat} pork. = To zależy. Nie jem wieprzowiny.
+Is it dangerous? >> [It depends]. It {isn't|not be} safe at night. = To zależy. W nocy nie jest bezpiecznie.
+Will it hurt? >> [It depends]. It {won't hurt|not hurt} if you {relax|relax}. = To zależy. Nie będzie bolało, jeśli się rozluźnisz.
+Are they friends? >> [It depends]. They {haven't spoken|not speak} since May. = To zależy. Nie rozmawiali od maja.
+Did you like it? >> [It depends]. I {didn't like|not like} the ending. = To zależy. Nie podobało mi się zakończenie.
+Can you help me? >> [It depends]. What {do you want|you / want}? = To zależy. Czego chcesz?
+Is it a good price? >> [It depends]. How old {is|be} the car? = To zależy. Ile lat ma samochód?
+Can I borrow your bike? >> [It depends]. Where {are you going|you / go}? = To zależy. Dokąd jedziesz?
+Should I call him? >> [It depends]. What {did he say|he / say} last time? = To zależy. Co powiedział ostatnio?
+Can we stay longer? >> [It depends]. {Have you finished|you / finish} the work? = To zależy. Skończyliście pracę?
+
+## build | The thing is | rzecz w tym, że
+? Wprowadza sedno sprawy albo problem.
+! You could take the car. >> [The thing is], it {is|be} in the lake.
+Why don't you move? >> [The thing is], I {love|love} my neighbours. = Rzecz w tym, że uwielbiam sąsiadów.
+Just call her. >> [The thing is], she {has changed|change} her number. = Rzecz w tym, że zmieniła numer.
+Let's have a barbecue. >> [The thing is], it {is going to rain|rain}. = Rzecz w tym, że będzie padać.
+Tell him to stop. >> [The thing is], he {is|be} my boss. = Rzecz w tym, że to mój szef.
+You promised! >> [The thing is], I {forgot|forget}. = Rzecz w tym, że zapomniałem.
+Why don't you drive? >> [The thing is], I {don't have|not have} a licence. = Rzecz w tym, że nie mam prawa jazdy.
+Come to the party! >> [The thing is], they {didn't invite|not invite} me. = Rzecz w tym, że mnie nie zaprosili.
+Eat something. >> [The thing is], I {am not|not be} hungry. = Rzecz w tym, że nie jestem głodny.
+Let's sell it. >> [The thing is], we {haven't paid|not pay} for it yet. = Rzecz w tym, że jeszcze za to nie zapłaciliśmy.
+Ask the neighbours. >> [The thing is], they {won't open|not open} the door. = Rzecz w tym, że nie otworzą drzwi.
+Let's take a taxi. >> [The thing is], I {have spent|spend} all my money. = Rzecz w tym, że wydałem wszystkie pieniądze.
+Just say yes. >> [The thing is], I {don't trust|not trust} them. = Rzecz w tym, że im nie ufam.
+
+## build | If you ask me | jeśli chcesz znać moje zdanie
+? Swobodny sposób na opinię w rozmowie. W wypracowaniu lepiej: in my opinion.
+! Why did they lose? >> [If you ask me], the goalkeeper {was sleeping|sleep}.
+Is he telling the truth? >> [If you ask me], he {is hiding|hide} something. = Moim zdaniem on coś ukrywa.
+Which dress is better? >> [If you ask me], the red one {looks|look} better. = Moim zdaniem lepiej wygląda czerwona.
+Who broke it? >> [If you ask me], the cat {did|do} it. = Moim zdaniem zrobił to kot.
+Will they get married? >> [If you ask me], they {will wait|wait}. = Moim zdaniem poczekają.
+What about the new road? >> [If you ask me], it {has made|make} things worse. = Moim zdaniem pogorszyła sprawę.
+Is it worth the money? >> [If you ask me], it {isn't|not be} worth it. = Moim zdaniem nie jest tego warte.
+Do they love each other? >> [If you ask me], they {don't even like|not / even like} each other. = Moim zdaniem nawet się nie lubią.
+Did she forget? >> [If you ask me], she {didn't want|not want} to come. = Moim zdaniem nie chciała przyjść.
+Is he learning anything? >> [If you ask me], he {isn't trying|not try}. = Moim zdaniem się nie stara.
+Has it changed? >> [If you ask me], nothing {has changed|change}, and it {won't change|not change}. = Moim zdaniem nic się nie zmieniło i się nie zmieni.
+Why is he so tired? >> [If you ask me], he {works|work} too much. = Moim zdaniem za dużo pracuje.
+Should we buy it? >> [If you ask me], we {don't need|not need} another car. = Moim zdaniem nie potrzebujemy kolejnego samochodu.
+
+## build | Another thing is | kolejna sprawa to
+? Dodaje następny argument. Przed całym zdaniem: Another thing is that…
+! He's late, and [another thing is] that he {smells|smell} of fish.
+The flat is small. [Another thing is] that it {costs|cost} a fortune. = Mieszkanie jest małe. Kolejna sprawa to, że kosztuje majątek.
+I'm tired. [Another thing is] that my head {hurts|hurt}. = Jestem zmęczony. Kolejna sprawa to, że boli mnie głowa.
+It's far. [Another thing is] that it {is snowing|snow}. = To daleko. Kolejna sprawa to, że pada śnieg.
+He lied to us. [Another thing is] that he {took|take} the money. = Okłamał nas. Kolejna sprawa to, że wziął pieniądze.
+The car is old. [Another thing is] that prices {will go|go} up. = Samochód jest stary. Kolejna sprawa to, że ceny wzrosną.
+The job is hard. [Another thing is] that they {don't pay|not pay} well. = Praca jest ciężka. Kolejna sprawa to, że słabo płacą.
+We're lost. [Another thing is] that my phone {isn't working|not work}. = Zgubiliśmy się. Kolejna sprawa to, że nie działa mi telefon.
+He was rude. [Another thing is] that he {didn't apologise|not apologise}. = Był niegrzeczny. Kolejna sprawa to, że nie przeprosił.
+It's late. [Another thing is] that we {haven't eaten|not eat}. = Jest późno. Kolejna sprawa to, że nic nie jedliśmy.
+The plan is risky. [Another thing is] that it {won't save|not save} time. = Plan jest ryzykowny. Kolejna sprawa to, że nie oszczędzi czasu.
+The hotel is ugly. [Another thing is] that the beach {is|be} miles away. = Hotel jest brzydki. Kolejna sprawa to, że plaża jest bardzo daleko.
+She's always busy. [Another thing is] that she {doesn't answer|not answer} messages. = Jest ciągle zajęta. Kolejna sprawa to, że nie odpowiada na wiadomości.
+
+## build | In short | krótko mówiąc
+? Podsumowuje to, co powiedziałeś, w jednym zdaniu.
+! No water, no light and a snake in the bath. [In short], we {are going|go} home.
+We ate, sang and danced. [In short], it {was|be} a great night. = Jedliśmy, śpiewaliśmy i tańczyliśmy. Krótko mówiąc, to była świetna noc.
+He's kind, clever and funny. [In short], I {like|like} him. = Jest miły, mądry i zabawny. Krótko mówiąc, lubię go.
+Prices are rising, and shops are closing. [In short], things {are getting|get} worse. = Ceny rosną, a sklepy się zamykają. Krótko mówiąc, jest coraz gorzej.
+We've tried everything. [In short], we {have failed|fail}. = Próbowaliśmy wszystkiego. Krótko mówiąc, nie udało się.
+It's cheap, safe and quick. [In short], you {will love|love} it. = Jest tanie, bezpieczne i szybkie. Krótko mówiąc, spodoba ci się.
+No tickets, no hotel, no plan. [In short], we {aren't|not be} ready. = Bez biletów, hotelu i planu. Krótko mówiąc, nie jesteśmy gotowi.
+It's noisy and dirty. [In short], I {don't want|not want} to live there. = Jest głośno i brudno. Krótko mówiąc, nie chcę tam mieszkać.
+The battery died and it rained. [In short], we {didn't have|not have} fun. = Padła bateria i padało. Krótko mówiąc, nie bawiliśmy się dobrze.
+They argued for hours. [In short], they {haven't decided|not decide} anything. = Kłócili się godzinami. Krótko mówiąc, nic nie postanowili.
+He's lazy and rude. [In short], he {won't get|not get} the job. = Jest leniwy i niegrzeczny. Krótko mówiąc, nie dostanie tej pracy.
+He missed the bus, the train and the plane. [In short], he {stayed|stay} at home. = Uciekł mu autobus, pociąg i samolot. Krótko mówiąc, został w domu.
+The film is long and slow. [In short], it {isn't|not be} for me. = Film jest długi i powolny. Krótko mówiąc, to nie dla mnie.
